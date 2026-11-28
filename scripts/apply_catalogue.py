@@ -10,19 +10,52 @@ DATA = json.loads((ROOT / "assets/catalogue.json").read_text())
 COUNT = len(DATA)
 
 
-def cover_src(slug: str, width: int = 1800) -> str:
-    return f"/assets/images/catalogues/{slug}-cover-{width}.webp"
+IMG_DIR = ROOT / "assets" / "images" / "catalogues"
 
 
-def img(slug: str, alt: str, sizes: str, lazy: bool = False, img_class: str = "") -> str:
-    lazy_attr = ' loading="lazy"' if lazy else ' fetchpriority="high"' if "100vw" in sizes and not lazy else (' loading="lazy"' if lazy else "")
+def cover_src(slug: str, width: int = 1800, stem: str = "cover") -> str:
+    return f"/assets/images/catalogues/{slug}-{stem}-{width}.webp"
+
+
+def entry_for(slug_or_item) -> dict:
+    if isinstance(slug_or_item, dict):
+        return slug_or_item
+    return next(c for c in DATA if c["id"] == slug_or_item)
+
+
+def img(
+    slug_or_item,
+    alt: str,
+    sizes: str,
+    lazy: bool = False,
+    img_class: str = "catalogue-img",
+    stem: str = "cover",
+) -> str:
+    c = entry_for(slug_or_item)
+    slug = c["id"]
+    lazy_attr = ' loading="lazy"' if lazy else (' fetchpriority="high"' if "100vw" in sizes else "")
     cls = f' class="{img_class}"' if img_class else ""
-    w = 1800
-    h = 1273
+    w = int(c.get("cover_w") or 1800)
+    h = int(c.get("cover_h") or max(900, round(w * 0.7)))
     return (
-        f'<img src="{cover_src(slug, 1800)}" srcset="{cover_src(slug, 960)} 960w, {cover_src(slug, 1800)} 1800w" '
+        f'<img src="{cover_src(slug, 1800, stem)}" srcset="{cover_src(slug, 960, stem)} 960w, {cover_src(slug, 1800, stem)} 1800w" '
         f'sizes="{sizes}" width="{w}" height="{h}" alt="{alt}"{cls}{lazy_attr}>'
     )
+
+
+def gallery_buttons(c: dict) -> str:
+    stems = [("cover", f'{c["name"]} — catalogue preview')]
+    for i in (2, 3):
+        if (IMG_DIR / f'{c["id"]}-shot-{i:02d}-1800.webp').exists():
+            stems.append((f"shot-{i:02d}", f'{c["name"]} — shade reference {i - 1}'))
+    parts = []
+    for stem, caption in stems:
+        parts.append(
+            f"""            <button type="button" data-lightbox data-caption="{caption}">
+              {img(c, caption, "(min-width: 900px) 62vw, 100vw", stem=stem)}
+            </button>"""
+        )
+    return "\n".join(parts)
 
 
 def wa_text(name: str) -> str:
@@ -123,17 +156,16 @@ def build_panels() -> str:
             f'              <a href="/collections/{oid}">{next(d["name"] for d in DATA if d["id"] == oid)}</a>'
             for oid in others
         )
+        desc = c.get("description") or "Shade codes are listed in the PDF. Availability is confirmed at the Mira Road East showroom."
         parts.append(
             f"""      <article class="collection-panel" id="{c["id"]}" data-name="{c["name"]}">
         <div class="detail-grid">
-          <div class="detail-gallery" data-lightbox-group>
-            <button type="button" data-lightbox data-caption="{c["name"]} catalogue cover">
-              {img(c["id"], c["name"] + " catalogue cover", "(min-width: 900px) 62vw, 100vw")}
-            </button>
+          <div class="detail-gallery detail-gallery--catalogue" data-lightbox-group>
+{gallery_buttons(c)}
           </div>
           <div class="detail-copy">
             <h2 class="collection-name">{c["name"]}</h2>
-            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <p>{desc}</p>
             <dl class="spec-list">
               <div><dt>Format</dt><dd>{c["size"]}</dd></div>
               <div><dt>Catalogue</dt><dd>{c["file"]}</dd></div>
@@ -155,12 +187,33 @@ def build_panels() -> str:
 
 
 def build_css_selectors() -> str:
-    lines = [f'html[data-collection="{c["id"]}"] #{c["id"]},' for c in DATA]
+    # Attribute selectors — IDs such as "3d" are invalid as #3d in CSS.
+    lines = [f'html[data-collection="{c["id"]}"] [id="{c["id"]}"],' for c in DATA]
     block = "".join(lines).rstrip(",")
     return f"""html[data-collection="all"] .collection-panel {{ display: block; }}
 {block} {{ display: block; }}
 html[data-collection="missing"] .collection-missing {{ display: block; }}
 html:not([data-collection="all"]) .collection-name {{ display: none; }}"""
+
+
+def tag_catalogue_images(html: str) -> str:
+    by_id = {c["id"]: c for c in DATA}
+
+    def repl(match: re.Match) -> str:
+        tag = match.group(0)
+        if "catalogue-img" in tag:
+            return tag
+        slug_m = re.search(r"/assets/images/catalogues/([a-z0-9-]+)-(?:cover|shot)", tag)
+        if slug_m and slug_m.group(1) in by_id:
+            c = by_id[slug_m.group(1)]
+            w, h = int(c.get("cover_w") or 1800), int(c.get("cover_h") or 1273)
+            tag = re.sub(r'\swidth="[^"]*"', f' width="{w}"', tag)
+            tag = re.sub(r'\sheight="[^"]*"', f' height="{h}"', tag)
+        if 'class="' in tag:
+            return tag.replace('class="', 'class="catalogue-img ', 1)
+        return tag.replace("<img ", '<img class="catalogue-img" ', 1)
+
+    return re.sub(r'<img[^>]+/assets/images/catalogues/[^>]+>', repl, html)
 
 
 def patch_file(path: Path, start: str, end: str, new: str):
@@ -226,11 +279,13 @@ def main():
     )
 
     cols = ROOT / "collections.html"
-    patch_file(
-        cols,
-        '        <p class="lede">Four demonstration',
-        '        <div class="filter-bar">',
-        f'        <p class="lede">{COUNT} showroom catalogues from Gangavati Tiles. Open a collection to view or download the PDF, then confirm shades in person.</p>\n        ',
+    cols.write_text(
+        re.sub(
+            r'<p class="lede">\d+ showroom catalogues[^<]*</p>',
+            f'<p class="lede">{COUNT} showroom catalogues from Gangavati Tiles. Open a collection to view or download the PDF, then confirm shades in person.</p>',
+            cols.read_text(),
+            count=1,
+        )
     )
     cols.write_text(
         cols.read_text().replace(
@@ -285,7 +340,7 @@ def main():
           <div class="feature__copy">
             <span class="feature__index">{i+1:02d}</span>
             <h3>{c["name"]}</h3>
-            <p>{c["size"]} catalogue. Browse shades in the PDF.</p>
+            <p>{c.get("description") or (c["size"] + " catalogue. Browse shades in the PDF.")}</p>
             <a class="text-link" href="/collections/{c["id"]}">View collection
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
             </a>
@@ -356,7 +411,36 @@ def main():
         t,
         count=1,
     )
+    # Strip stock-photo alts and ensure catalogue images use contain-friendly markup.
+    stock_alt = re.compile(
+        r'alt="(?:Open living|Warm living|Bathroom with|Kitchen island|Indoor living|Long commercial|Sunlit|Kitchen with|Modern house|Commercial corridor|Reference bathroom|Dramatic grey)[^"]*"'
+    )
+    t = stock_alt.sub('alt="Catalogue preview from showroom PDF"', t)
     idx.write_text(t)
+
+    # Hero slides — product previews from PDFs (not cover pages).
+    for slug in hero_slugs:
+        c = entry_for(slug)
+        hero_img = img(
+            c,
+            f'{c["name"]} catalogue — tile preview',
+            "100vw",
+            stem="cover",
+        )
+        t = idx.read_text()
+        pat = rf'(<article class="hero__slide[^"]*"[^>]*>\s*)<img[^>]+/assets/images/catalogues/{re.escape(slug)}-cover[^>]+>'
+        t, n = re.subn(pat, rf"\1{hero_img}", t, count=1)
+        if n:
+            idx.write_text(t)
+
+    for page in (
+        ROOT / "index.html",
+        ROOT / "collections.html",
+        ROOT / "collection.html",
+        ROOT / "inspiration.html",
+        ROOT / "about.html",
+    ):
+        page.write_text(tag_catalogue_images(page.read_text()))
 
     print("applied", COUNT, "collections")
 

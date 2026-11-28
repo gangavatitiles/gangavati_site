@@ -18,8 +18,16 @@
       "grey",
       "beige"
     ],
-    "cover_w": 2315,
-    "cover_h": 1637
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "book-match",
@@ -40,8 +48,16 @@
       "white",
       "grey"
     ],
-    "cover_w": 2315,
-    "cover_h": 1637
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "carving-matt",
@@ -63,8 +79,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "dc-4x2",
@@ -86,8 +110,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2205,
-    "cover_h": 3115
+    "cover_w": 2126,
+    "cover_h": 1202,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "decor",
@@ -108,8 +140,16 @@
       "grey",
       "beige"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "endless-1",
@@ -131,8 +171,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1637
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "endless-2",
@@ -154,8 +202,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1637
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "glame",
@@ -177,8 +233,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "light-dark",
@@ -199,8 +263,16 @@
       "white",
       "grey"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "matt",
@@ -222,8 +294,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "paper-matt",
@@ -245,8 +325,16 @@
       "beige",
       "white"
     ],
-    "cover_w": 2315,
-    "cover_h": 1638
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
     "id": "rico",
@@ -267,7 +355,15 @@
       "grey",
       "beige"
     ],
-    "cover_w": 2315,
-    "cover_h": 1637
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   }
 ]
