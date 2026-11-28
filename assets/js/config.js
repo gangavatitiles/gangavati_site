@@ -1,6 +1,4 @@
-/* Shared business settings and demonstration catalogue.
-   Replace placeholder catalogue entries when real product data is available.
-   productionUrl is a launch placeholder — it was not supplied. */
+/* Shared business settings and showroom catalogue */
 window.GT = {
   name: "Gangavati Tiles",
   productionUrl: "https://www.gangavatitiles.com",
@@ -21,36 +19,121 @@ window.GT = {
   formEndpoint: "",
   catalogue: [
     {
-      id: "marble-look",
-      name: "Marble Look",
-      demo: true,
-      spaces: ["living", "bathroom", "commercial"],
+      id: "3d",
+      name: "3D",
+      pdf: "/assets/tiles_collections/3D.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
       finishes: ["polished"],
-      colours: ["white", "grey"]
-    },
-    {
-      id: "stone-look",
-      name: "Stone Look",
-      demo: true,
-      spaces: ["living", "outdoor", "commercial"],
-      finishes: ["honed"],
       colours: ["grey", "beige"]
     },
     {
-      id: "wood-look",
-      name: "Wood Look",
-      demo: true,
-      spaces: ["living", "kitchen"],
-      finishes: ["matte"],
-      colours: ["brown"]
-    },
-    {
-      id: "contemporary-patterns",
-      name: "Contemporary Patterns",
-      demo: true,
-      spaces: ["bathroom", "kitchen", "living"],
+      id: "book-match",
+      name: "Book Match",
+      pdf: "/assets/tiles_collections/BookMatch.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
       finishes: ["polished"],
       colours: ["white", "grey"]
+    },
+    {
+      id: "carving-matt",
+      name: "Carving Matt",
+      pdf: "/assets/tiles_collections/CarvingMatt.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["matte"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "dc-4x2",
+      name: "DC 4×2",
+      pdf: "/assets/tiles_collections/DC%204x2.pdf",
+      size: "Double charge 2×4",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "decor",
+      name: "Decor",
+      pdf: "/assets/tiles_collections/Decor%20.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige"]
+    },
+    {
+      id: "endless-1",
+      name: "Endless Vol. 1",
+      pdf: "/assets/tiles_collections/Endless%201.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "endless-2",
+      name: "Endless Vol. 2",
+      pdf: "/assets/tiles_collections/Endless%202.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "glame",
+      name: "Glame",
+      pdf: "/assets/tiles_collections/Glame.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "light-dark",
+      name: "Light / Dark",
+      pdf: "/assets/tiles_collections/LightDark.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["white", "grey"]
+    },
+    {
+      id: "marble",
+      name: "Marble",
+      pdf: "/assets/tiles_collections/Marble.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["white", "grey"]
+    },
+    {
+      id: "matt",
+      name: "Matt",
+      pdf: "/assets/tiles_collections/Matt.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["matte"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "paper-matt",
+      name: "Paper Matt",
+      pdf: "/assets/tiles_collections/PaperMatt.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["matte"],
+      colours: ["grey", "beige", "white"]
+    },
+    {
+      id: "rico",
+      name: "Rico",
+      pdf: "/assets/tiles_collections/Rico.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["grey", "beige"]
     }
   ]
 };

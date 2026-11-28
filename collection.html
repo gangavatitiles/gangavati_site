@@ -8,10 +8,19 @@
   <script>
     (function () {
       var known = {
-        "marble-look": "Marble Look",
-        "stone-look": "Stone Look",
-        "wood-look": "Wood Look",
-        "contemporary-patterns": "Contemporary Patterns"
+        "3d": "3D",
+        "book-match": "Book Match",
+        "carving-matt": "Carving Matt",
+        "dc-4x2": "DC 4×2",
+        "decor": "Decor",
+        "endless-1": "Endless Vol. 1",
+        "endless-2": "Endless Vol. 2",
+        "glame": "Glame",
+        "light-dark": "Light / Dark",
+        "marble": "Marble",
+        "matt": "Matt",
+        "paper-matt": "Paper Matt",
+        "rico": "Rico"
       };
       var params = new URLSearchParams(location.search);
       var parts = location.pathname.split("/").filter(Boolean);
@@ -96,27 +105,36 @@
       <div class="wrap">
         <p class="eyebrow">Collection</p>
         <h1 id="collection-heading">Collection</h1>
-        <p class="lede" id="collection-lead">Demonstration category. Ask the showroom for current availability.</p>
+        <p class="lede" id="collection-lead">Open the catalogue PDF or enquire with the showroom for current availability.</p>
         <script>
           (function () {
             var names = {
-              "marble-look": ["Marble Look", "A veined, polished direction for bathrooms, living rooms, and quieter commercial spaces."],
-              "stone-look": ["Stone Look", "A honed, mineral direction for floors, walls, and outdoor-facing rooms."],
-              "wood-look": ["Wood Look", "A timber-coloured direction for living rooms and kitchens."],
-              "contemporary-patterns": ["Contemporary Patterns", "Geometry and repeat for rooms that want a clearer rhythm."]
+              "3d": ["3D", "3D catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "book-match": ["Book Match", "Book Match catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "carving-matt": ["Carving Matt", "Carving Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "dc-4x2": ["DC 4×2", "DC 4×2 catalogue (Double charge 2×4). Open the PDF for shades; confirm stock at the showroom."],
+              "decor": ["Decor", "Decor catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "endless-1": ["Endless Vol. 1", "Endless Vol. 1 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "endless-2": ["Endless Vol. 2", "Endless Vol. 2 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "glame": ["Glame", "Glame catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "light-dark": ["Light / Dark", "Light / Dark catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "marble": ["Marble", "Marble catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "matt": ["Matt", "Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "paper-matt": ["Paper Matt", "Paper Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              "rico": ["Rico", "Rico catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
             };
             var mode = document.documentElement.getAttribute("data-collection");
             var heading = document.getElementById("collection-heading");
             var lead = document.getElementById("collection-lead");
             if (mode === "missing") {
               heading.textContent = "Collection not found";
-              lead.textContent = "That collection is not in the current demonstration catalogue.";
+              lead.textContent = "That collection is not listed on this site.";
             } else if (names[mode]) {
               heading.textContent = names[mode][0];
               lead.textContent = names[mode][1];
             } else {
               heading.textContent = "All collections";
-              lead.textContent = "Every demonstration collection is listed below. Open one for its gallery and enquiry link.";
+              lead.textContent = "Every catalogue is listed below. Open one to view the PDF.";
             }
           })();
         </script>
@@ -124,131 +142,371 @@
     </header>
 
     <div class="wrap">
-      <article class="collection-panel" id="marble-look" data-name="Marble Look">
+      <article class="collection-panel" id="3d" data-name="3D">
         <div class="detail-grid">
           <div class="detail-gallery" data-lightbox-group>
-            <button type="button" data-lightbox data-caption="White marble bathroom — visual reference">
-              <img src="/assets/images/marble-white-1800.webp" srcset="/assets/images/marble-white-960.webp 960w, /assets/images/marble-white-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1200" alt="White marble bathroom">
-            </button>
-            <button type="button" data-lightbox data-caption="Pale marble-look shower floor">
-              <img src="/assets/images/marble-floor-1800.webp" srcset="/assets/images/marble-floor-960.webp 960w, /assets/images/marble-floor-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="1200" alt="Pale marble-look floor tiles">
-            </button>
-            <button type="button" data-lightbox data-caption="Grey marble bathroom">
-              <img src="/assets/images/marble-bath-1800.webp" srcset="/assets/images/marble-bath-960.webp 960w, /assets/images/marble-bath-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="2400" alt="Grey marble bathroom with a freestanding bath">
+            <button type="button" data-lightbox data-caption="3D catalogue cover">
+              <img src="/assets/images/catalogues/3d-cover-1800.webp" srcset="/assets/images/catalogues/3d-cover-960.webp 960w, /assets/images/catalogues/3d-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="3D catalogue cover" fetchpriority="high">
             </button>
           </div>
           <div class="detail-copy">
-            <h2 class="collection-name">Marble Look</h2>
-            <p>A demonstration category for veined surfaces. It is often considered where a room should feel lighter and more formal. Nothing here is a measured product specification.</p>
+            <h2 class="collection-name">3D</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
             <dl class="spec-list">
-              <div><dt>Finish</dt><dd>Polished — demonstration label only</dd></div>
-              <div><dt>Colour</dt><dd>White and grey — demonstration groups</dd></div>
-              <div><dt>Sizes</dt><dd>Not supplied. Ask the showroom for current sizes.</dd></div>
-              <div><dt>Applications</dt><dd>Living rooms, bathrooms, and commercial interiors are the intended starting points.</dd></div>
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>3D.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
             </dl>
-            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Marble%20Look%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/3D.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/3D.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%203D%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
             <div class="related">
-              <a href="/collections/stone-look">Stone Look</a>
-              <a href="/collections/contemporary-patterns">Contemporary Patterns</a>
+              <a href="/collections/book-match">Book Match</a>
+              <a href="/collections/carving-matt">Carving Matt</a>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="collection-panel" id="stone-look" data-name="Stone Look">
+      <article class="collection-panel" id="book-match" data-name="Book Match">
         <div class="detail-grid">
-          <div class="detail-gallery">
-            <button type="button" data-lightbox data-caption="Large grey stone-look tiles">
-              <img src="/assets/images/stone-tiles-1800.webp" srcset="/assets/images/stone-tiles-960.webp 960w, /assets/images/stone-tiles-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1198" alt="Close view of large grey tiles">
-            </button>
-            <button type="button" data-lightbox data-caption="Honed stone wall">
-              <img src="/assets/images/wood-living-1800.webp" srcset="/assets/images/wood-living-960.webp 960w, /assets/images/wood-living-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="2700" alt="Chairs set against a honed stone wall">
-            </button>
-            <button type="button" data-lightbox data-caption="Commercial interior with a broad pale floor">
-              <img src="/assets/images/space-commercial-1800.webp" srcset="/assets/images/space-commercial-960.webp 960w, /assets/images/space-commercial-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="1202" alt="Commercial interior with a large pale floor">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Book Match catalogue cover">
+              <img src="/assets/images/catalogues/book-match-cover-1800.webp" srcset="/assets/images/catalogues/book-match-cover-960.webp 960w, /assets/images/catalogues/book-match-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Book Match catalogue cover" fetchpriority="high">
             </button>
           </div>
           <div class="detail-copy">
-            <h2 class="collection-name">Stone Look</h2>
-            <p>A demonstration category for mineral, honed surfaces. Useful to discuss for floors that should feel quiet rather than glossy.</p>
+            <h2 class="collection-name">Book Match</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
             <dl class="spec-list">
-              <div><dt>Finish</dt><dd>Honed — demonstration label only</dd></div>
-              <div><dt>Colour</dt><dd>Grey and beige — demonstration groups</dd></div>
-              <div><dt>Sizes</dt><dd>Not supplied. Ask the showroom for current sizes.</dd></div>
-              <div><dt>Applications</dt><dd>Living rooms, outdoor-facing spaces, and commercial floors are the intended starting points.</dd></div>
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>BookMatch.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
             </dl>
-            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Stone%20Look%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/BookMatch.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/BookMatch.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Book%20Match%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
             <div class="related">
-              <a href="/collections/marble-look">Marble Look</a>
-              <a href="/collections/wood-look">Wood Look</a>
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/carving-matt">Carving Matt</a>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="collection-panel" id="wood-look" data-name="Wood Look">
+      <article class="collection-panel" id="carving-matt" data-name="Carving Matt">
         <div class="detail-grid">
-          <div class="detail-gallery">
-            <button type="button" data-lightbox data-caption="Living room with a wood floor">
-              <img src="/assets/images/space-living-1800.webp" srcset="/assets/images/space-living-960.webp 960w, /assets/images/space-living-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="950" alt="Living room with a warm wood floor">
-            </button>
-            <button type="button" data-lightbox data-caption="Pale wood-look floor">
-              <img src="/assets/images/wood-planks-1800.webp" srcset="/assets/images/wood-planks-960.webp 960w, /assets/images/wood-planks-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="1202" alt="Pale wood-look floor in a sitting room">
-            </button>
-            <button type="button" data-lightbox data-caption="Kitchen with a wood floor">
-              <img src="/assets/images/inspire-kitchen-1-1800.webp" srcset="/assets/images/inspire-kitchen-1-960.webp 960w, /assets/images/inspire-kitchen-1-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="2400" alt="Kitchen with a wood floor and tiled walls">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Carving Matt catalogue cover">
+              <img src="/assets/images/catalogues/carving-matt-cover-1800.webp" srcset="/assets/images/catalogues/carving-matt-cover-960.webp 960w, /assets/images/catalogues/carving-matt-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Carving Matt catalogue cover" fetchpriority="high">
             </button>
           </div>
           <div class="detail-copy">
-            <h2 class="collection-name">Wood Look</h2>
-            <p>A demonstration category for timber colour and grain. It is a way to talk about warmth in living rooms and kitchens, not a claim about a specific board.</p>
+            <h2 class="collection-name">Carving Matt</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
             <dl class="spec-list">
-              <div><dt>Finish</dt><dd>Matte — demonstration label only</dd></div>
-              <div><dt>Colour</dt><dd>Brown — demonstration group</dd></div>
-              <div><dt>Sizes</dt><dd>Not supplied. Ask the showroom for current sizes.</dd></div>
-              <div><dt>Applications</dt><dd>Living rooms and kitchens are the intended starting points.</dd></div>
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>CarvingMatt.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
             </dl>
-            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Wood%20Look%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/CarvingMatt.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/CarvingMatt.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Carving%20Matt%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
             <div class="related">
-              <a href="/collections/stone-look">Stone Look</a>
-              <a href="/collections/marble-look">Marble Look</a>
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
             </div>
           </div>
         </div>
       </article>
 
-      <article class="collection-panel" id="contemporary-patterns" data-name="Contemporary Patterns">
+      <article class="collection-panel" id="dc-4x2" data-name="DC 4×2">
         <div class="detail-grid">
-          <div class="detail-gallery">
-            <button type="button" data-lightbox data-caption="Geometric marble floor">
-              <img src="/assets/images/pattern-floor-1800.webp" srcset="/assets/images/pattern-floor-960.webp 960w, /assets/images/pattern-floor-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="2400" alt="Geometric pattern in marble and stone">
-            </button>
-            <button type="button" data-lightbox data-caption="Chequered bathroom floor">
-              <img src="/assets/images/hero-bath-1800.webp" srcset="/assets/images/hero-bath-960.webp 960w, /assets/images/hero-bath-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="2698" alt="Bathroom with a black and white chequered floor">
-            </button>
-            <button type="button" data-lightbox data-caption="White tiled shower">
-              <img src="/assets/images/inspire-bath-1-1800.webp" srcset="/assets/images/inspire-bath-1-960.webp 960w, /assets/images/inspire-bath-1-1800.webp 1800w" sizes="(min-width: 900px) 22vw, 100vw" width="1800" height="1200" alt="Bathroom with white wall tile and a glass shower">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="DC 4×2 catalogue cover">
+              <img src="/assets/images/catalogues/dc-4x2-cover-1800.webp" srcset="/assets/images/catalogues/dc-4x2-cover-960.webp 960w, /assets/images/catalogues/dc-4x2-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="DC 4×2 catalogue cover" fetchpriority="high">
             </button>
           </div>
           <div class="detail-copy">
-            <h2 class="collection-name">Contemporary Patterns</h2>
-            <p>A demonstration category for repeat, contrast, and geometry. Use it to start a conversation about floors and walls that need a stronger rhythm.</p>
+            <h2 class="collection-name">DC 4×2</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
             <dl class="spec-list">
-              <div><dt>Finish</dt><dd>Polished — demonstration label only</dd></div>
-              <div><dt>Colour</dt><dd>White and grey — demonstration groups</dd></div>
-              <div><dt>Sizes</dt><dd>Not supplied. Ask the showroom for current sizes.</dd></div>
-              <div><dt>Applications</dt><dd>Bathrooms, kitchens, and living rooms are the intended starting points.</dd></div>
+              <div><dt>Format</dt><dd>Double charge 2×4</dd></div>
+              <div><dt>Catalogue</dt><dd>DC 4x2.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
             </dl>
-            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Contemporary%20Patterns%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/DC%204x2.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/DC%204x2.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20DC%204%C3%972%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
             <div class="related">
-              <a href="/collections/marble-look">Marble Look</a>
-              <a href="/collections/wood-look">Wood Look</a>
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
             </div>
           </div>
         </div>
       </article>
 
-      <section class="collection-missing missing-panel">
+      <article class="collection-panel" id="decor" data-name="Decor">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Decor catalogue cover">
+              <img src="/assets/images/catalogues/decor-cover-1800.webp" srcset="/assets/images/catalogues/decor-cover-960.webp 960w, /assets/images/catalogues/decor-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Decor catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Decor</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Decor .pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Decor%20.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Decor%20.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Decor%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="endless-1" data-name="Endless Vol. 1">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Endless Vol. 1 catalogue cover">
+              <img src="/assets/images/catalogues/endless-1-cover-1800.webp" srcset="/assets/images/catalogues/endless-1-cover-960.webp 960w, /assets/images/catalogues/endless-1-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Endless Vol. 1 catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Endless Vol. 1</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Endless 1.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Endless%201.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Endless%201.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Endless%20Vol.%201%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="endless-2" data-name="Endless Vol. 2">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Endless Vol. 2 catalogue cover">
+              <img src="/assets/images/catalogues/endless-2-cover-1800.webp" srcset="/assets/images/catalogues/endless-2-cover-960.webp 960w, /assets/images/catalogues/endless-2-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Endless Vol. 2 catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Endless Vol. 2</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Endless 2.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Endless%202.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Endless%202.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Endless%20Vol.%202%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="glame" data-name="Glame">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Glame catalogue cover">
+              <img src="/assets/images/catalogues/glame-cover-1800.webp" srcset="/assets/images/catalogues/glame-cover-960.webp 960w, /assets/images/catalogues/glame-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Glame catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Glame</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Glame.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Glame.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Glame.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Glame%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="light-dark" data-name="Light / Dark">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Light / Dark catalogue cover">
+              <img src="/assets/images/catalogues/light-dark-cover-1800.webp" srcset="/assets/images/catalogues/light-dark-cover-960.webp 960w, /assets/images/catalogues/light-dark-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Light / Dark catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Light / Dark</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>LightDark.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/LightDark.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/LightDark.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Light%20/%20Dark%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="marble" data-name="Marble">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Marble catalogue cover">
+              <img src="/assets/images/catalogues/marble-cover-1800.webp" srcset="/assets/images/catalogues/marble-cover-960.webp 960w, /assets/images/catalogues/marble-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Marble catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Marble</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Marble.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Marble.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Marble.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Marble%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="matt" data-name="Matt">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Matt catalogue cover">
+              <img src="/assets/images/catalogues/matt-cover-1800.webp" srcset="/assets/images/catalogues/matt-cover-960.webp 960w, /assets/images/catalogues/matt-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Matt catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Matt</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Matt.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Matt.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Matt.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Matt%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="paper-matt" data-name="Paper Matt">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Paper Matt catalogue cover">
+              <img src="/assets/images/catalogues/paper-matt-cover-1800.webp" srcset="/assets/images/catalogues/paper-matt-cover-960.webp 960w, /assets/images/catalogues/paper-matt-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Paper Matt catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Paper Matt</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>PaperMatt.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/PaperMatt.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/PaperMatt.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Paper%20Matt%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="collection-panel" id="rico" data-name="Rico">
+        <div class="detail-grid">
+          <div class="detail-gallery" data-lightbox-group>
+            <button type="button" data-lightbox data-caption="Rico catalogue cover">
+              <img src="/assets/images/catalogues/rico-cover-1800.webp" srcset="/assets/images/catalogues/rico-cover-960.webp 960w, /assets/images/catalogues/rico-cover-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 100vw" width="1800" height="1273" alt="Rico catalogue cover" fetchpriority="high">
+            </button>
+          </div>
+          <div class="detail-copy">
+            <h2 class="collection-name">Rico</h2>
+            <p>Product listings and shade codes are in the PDF. Availability is confirmed at the Mira Road East showroom.</p>
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>600×1200 mm</dd></div>
+              <div><dt>Catalogue</dt><dd>Rico.pdf</dd></div>
+              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+            </dl>
+            <div class="catalogue-actions">
+              <a class="btn btn--primary" href="/assets/tiles_collections/Rico.pdf" target="_blank" rel="noopener">Open catalogue</a>
+              <a class="btn btn--line" href="/assets/tiles_collections/Rico.pdf" download>Download PDF</a>
+            </div>
+            <a class="btn btn--primary" data-enquire href="https://wa.me/919324210777?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20the%20Rico%20collection." target="_blank" rel="noopener">Enquire About This Collection</a>
+            <div class="related">
+              <a href="/collections/3d">3D</a>
+              <a href="/collections/book-match">Book Match</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+            <section class="collection-missing missing-panel">
         <h2>This collection is not listed.</h2>
         <p class="lede">The link may be out of date, or the catalogue has not been updated yet.</p>
         <a class="btn btn--primary" href="/collections" style="margin-top:1.25rem;">View all collections</a>

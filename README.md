@@ -88,11 +88,16 @@ Images are used under the [Unsplash License](https://unsplash.com/license).
 
 ## Replace the catalogue
 
-Collection copy, filter attributes, and galleries are in `collections.html`, `collection.html`, and the homepage. The same IDs are listed in `assets/js/config.js` under `catalogue`.
+PDFs live in `assets/tiles_collections/`. Cover images are generated into `assets/images/catalogues/`:
 
-Keep `data-spaces`, `data-finishes`, and `data-colours` on each card in sync with the filter buttons. Add a size filter only when real sizes exist.
+```bash
+python3 scripts/build_catalogue.py
+python3 scripts/apply_catalogue.py
+```
 
-`/collections/marble-look` selects a collection. Unknown names such as `/collections/does-not-exist` show a not-found state. The HTML file still has a generic title until the browser reads the address, so social previews use that generic title.
+`assets/catalogue.json` is the source list. `apply_catalogue.py` updates `config.js`, collection pages, filters, and the sitemap. After you add or replace a PDF, run both commands.
+
+Home, inspiration, and about use the same catalogue covers — not stock photography.
 
 ## Theme
 

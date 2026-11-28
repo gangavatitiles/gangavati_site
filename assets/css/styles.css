@@ -1325,10 +1325,7 @@ body.is-locked .whatsapp-float {
 .collection-missing { display: none; }
 
 html[data-collection="all"] .collection-panel { display: block; }
-html[data-collection="marble-look"] #marble-look,
-html[data-collection="stone-look"] #stone-look,
-html[data-collection="wood-look"] #wood-look,
-html[data-collection="contemporary-patterns"] #contemporary-patterns { display: block; }
+html[data-collection="3d"] #3d,html[data-collection="book-match"] #book-match,html[data-collection="carving-matt"] #carving-matt,html[data-collection="dc-4x2"] #dc-4x2,html[data-collection="decor"] #decor,html[data-collection="endless-1"] #endless-1,html[data-collection="endless-2"] #endless-2,html[data-collection="glame"] #glame,html[data-collection="light-dark"] #light-dark,html[data-collection="marble"] #marble,html[data-collection="matt"] #matt,html[data-collection="paper-matt"] #paper-matt,html[data-collection="rico"] #rico { display: block; }
 html[data-collection="missing"] .collection-missing { display: block; }
 html:not([data-collection="all"]) .collection-name { display: none; }
 
@@ -1401,6 +1398,13 @@ address { font-style: normal; }
 .spec-list dd {
   margin: 0;
   color: var(--text-secondary);
+}
+
+.catalogue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.35rem 0 1rem;
 }
 
 .related {

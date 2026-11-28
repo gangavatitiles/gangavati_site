@@ -1,0 +1,295 @@
+[
+  {
+    "id": "3d",
+    "name": "3D",
+    "pdf": "/assets/tiles_collections/3D.pdf",
+    "file": "3D.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1637
+  },
+  {
+    "id": "book-match",
+    "name": "Book Match",
+    "pdf": "/assets/tiles_collections/BookMatch.pdf",
+    "file": "BookMatch.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "white",
+      "grey"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1637
+  },
+  {
+    "id": "carving-matt",
+    "name": "Carving Matt",
+    "pdf": "/assets/tiles_collections/CarvingMatt.pdf",
+    "file": "CarvingMatt.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "dc-4x2",
+    "name": "DC 4\u00d72",
+    "pdf": "/assets/tiles_collections/DC%204x2.pdf",
+    "file": "DC 4x2.pdf",
+    "size": "Double charge 2\u00d74",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2205,
+    "cover_h": 3115
+  },
+  {
+    "id": "decor",
+    "name": "Decor",
+    "pdf": "/assets/tiles_collections/Decor%20.pdf",
+    "file": "Decor .pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "endless-1",
+    "name": "Endless Vol. 1",
+    "pdf": "/assets/tiles_collections/Endless%201.pdf",
+    "file": "Endless 1.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1637
+  },
+  {
+    "id": "endless-2",
+    "name": "Endless Vol. 2",
+    "pdf": "/assets/tiles_collections/Endless%202.pdf",
+    "file": "Endless 2.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1637
+  },
+  {
+    "id": "glame",
+    "name": "Glame",
+    "pdf": "/assets/tiles_collections/Glame.pdf",
+    "file": "Glame.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "light-dark",
+    "name": "Light / Dark",
+    "pdf": "/assets/tiles_collections/LightDark.pdf",
+    "file": "LightDark.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "white",
+      "grey"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "marble",
+    "name": "Marble",
+    "pdf": "/assets/tiles_collections/Marble.pdf",
+    "file": "Marble.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "white",
+      "grey"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "matt",
+    "name": "Matt",
+    "pdf": "/assets/tiles_collections/Matt.pdf",
+    "file": "Matt.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "paper-matt",
+    "name": "Paper Matt",
+    "pdf": "/assets/tiles_collections/PaperMatt.pdf",
+    "file": "PaperMatt.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [
+      "grey",
+      "beige",
+      "white"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1638
+  },
+  {
+    "id": "rico",
+    "name": "Rico",
+    "pdf": "/assets/tiles_collections/Rico.pdf",
+    "file": "Rico.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "grey",
+      "beige"
+    ],
+    "cover_w": 2315,
+    "cover_h": 1637
+  }
+]
