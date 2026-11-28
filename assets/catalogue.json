@@ -203,28 +203,6 @@
     "cover_h": 1638
   },
   {
-    "id": "marble",
-    "name": "Marble",
-    "pdf": "/assets/tiles_collections/Marble.pdf",
-    "file": "Marble.pdf",
-    "size": "600\u00d71200 mm",
-    "spaces": [
-      "living",
-      "bathroom",
-      "kitchen",
-      "commercial"
-    ],
-    "finishes": [
-      "polished"
-    ],
-    "colours": [
-      "white",
-      "grey"
-    ],
-    "cover_w": 2315,
-    "cover_h": 1638
-  },
-  {
     "id": "matt",
     "name": "Matt",
     "pdf": "/assets/tiles_collections/Matt.pdf",

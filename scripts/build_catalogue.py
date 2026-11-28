@@ -40,7 +40,6 @@ def display_name(filename: str, title: str) -> str:
         "Endless 2": "Endless Vol. 2",
         "3D": "3D",
         "Glame": "Glame",
-        "Marble": "Marble",
         "Matt": "Matt",
         "Rico": "Rico",
     }
@@ -74,7 +73,7 @@ def finishes_for(slug: str, name: str) -> list[str]:
 
 
 def colours_for(slug: str) -> list[str]:
-    if slug in ("light-dark", "marble", "book-match"):
+    if slug in ("light-dark", "book-match"):
         return ["white", "grey"]
     if slug in ("rico", "decor", "3d"):
         return ["grey", "beige"]

@@ -100,15 +100,6 @@ window.GT = {
       colours: ["white", "grey"]
     },
     {
-      id: "marble",
-      name: "Marble",
-      pdf: "/assets/tiles_collections/Marble.pdf",
-      size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["white", "grey"]
-    },
-    {
       id: "matt",
       name: "Matt",
       pdf: "/assets/tiles_collections/Matt.pdf",

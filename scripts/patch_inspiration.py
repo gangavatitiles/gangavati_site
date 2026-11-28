@@ -7,7 +7,7 @@ DATA = json.loads((ROOT / "assets/catalogue.json").read_text())
 
 # 12 gallery shots mapped to catalogue covers
 slots = [
-    ("bathroom", "marble", "Marble catalogue"),
+    ("bathroom", "carving-matt", "Carving Matt catalogue"),
     ("bathroom", "book-match", "Book Match catalogue"),
     ("bathroom", "paper-matt", "Paper Matt catalogue"),
     ("living", "book-match", "Book Match catalogue"),
@@ -46,10 +46,10 @@ about = ROOT / "about.html"
 about.write_text(
     about.read_text().replace(
         '/assets/images/marble-floor-1800.webp" srcset="/assets/images/marble-floor-960.webp 960w, /assets/images/marble-floor-1800.webp 1800w',
-        '/assets/images/catalogues/marble-cover-1800.webp" srcset="/assets/images/catalogues/marble-cover-960.webp 960w, /assets/images/catalogues/marble-cover-1800.webp 1800w',
+        '/assets/images/catalogues/light-dark-cover-1800.webp" srcset="/assets/images/catalogues/light-dark-cover-960.webp 960w, /assets/images/catalogues/light-dark-cover-1800.webp 1800w',
     ).replace(
         'alt="Pale marble-look tiles inside a shower"',
-        'alt="Marble catalogue cover"',
+        'alt="Light / Dark catalogue cover"',
     ).replace(
         "These photographs are licensed references for atmosphere and material, not a record of Gangavati installations.",
         "Catalogue imagery comes from the showroom PDFs, not from completed Gangavati installations.",

@@ -304,14 +304,14 @@ def main():
         )
     )
 
-    hero_slugs = ["book-match", "marble", "glame"]
+    hero_slugs = ["book-match", "light-dark", "glame"]
     for slide, slug in zip([90, 102, 114], hero_slugs):
         pass  # manual replacements below
 
     t = idx.read_text()
     replacements = [
         ("marble-white", "book-match", "Book Match catalogue"),
-        ("marble-bath", "marble", "Marble catalogue"),
+        ("marble-bath", "light-dark", "Light / Dark catalogue"),
         ("terrace", "glame", "Glame catalogue"),
         ("hero-interior", "endless-1", "Endless Vol. 1 catalogue"),
         ("space-living", "book-match", "Book Match tile reference"),
@@ -324,7 +324,7 @@ def main():
         ("wood-planks", "matt", "Matt tile reference"),
         ("hero-bath", "endless-2", "Endless Vol. 2 tile reference"),
         ("inspire-kitchen-1", "glame", "Glame tile reference"),
-        ("marble-floor", "marble", "Marble tile detail"),
+        ("marble-floor", "light-dark", "Light / Dark tile detail"),
         ("stone-tiles", "dc-4x2", "DC 4×2 tile detail"),
     ]
     for old, slug, alt_hint in replacements:
@@ -346,7 +346,7 @@ def main():
     )
     t = re.sub(
         r'alt="Grey marble bathroom with a freestanding bath"',
-        'alt="Marble catalogue — tile reference"',
+        'alt="Light / Dark catalogue — tile reference"',
         t,
         count=1,
     )
