@@ -27,8 +27,20 @@ BACK_PHOTO = "../assets/images/collections/marble/room-01-800.webp"
 
 STATS = [("20+", "Years of expertise"), ("12K+", "Sq. ft. display area"), ("200+", "Skilled team members"),
          ("2500+", "Happy customers"), ("1000+", "Design variants available"), ("33+", "Product categories")]
-VALUES = ["Quality first", "Innovation driven", "Customer satisfaction",
-          "Sustainability focus", "Integrity and trust", "Affordability with excellence"]
+VALUES = [("quality", "Quality first", "Crafted with precision, for durability and a flawless finish."),
+          ("innovation", "Innovation driven", "Modern designs and patterns for how spaces are built today."),
+          ("customer", "Customer satisfaction", "A range and a service shaped around what customers need."),
+          ("sustain", "Sustainability focus", "A commitment to eco-friendly practices in how we work."),
+          ("trust", "Integrity and trust", "A name built on trust and craftsmanship."),
+          ("afford", "Affordability with excellence", "Premium quality without compromise on price.")]
+ICONS = {
+    "quality": '<path d="M12 3l2.2 1.6 2.700-.1.900 2.600 2.200 1.600-.800 2.600.800 2.600-2.200 1.600-.900 2.600-2.700-.100L12 21l-2.200-1.600-2.700.100-.900-2.600-2.200-1.600.800-2.600-.800-2.600 2.200-1.600.900-2.600 2.700.100z"/><path d="M9 12l2 2 4-4"/>',
+    "innovation": '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.600.500 1 1.200 1 2V16h5v-.100c0-.800.400-1.500 1-2A6 6 0 0 0 12 3z"/>',
+    "customer": '<path d="M7 11v9H4v-9zM7 11l4-7c1.400 0 2.300 1 2 2.500L12.500 10H18a2 2 0 0 1 2 2.300l-1 6A2 2 0 0 1 17 20H7"/>',
+    "sustain": '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14zM5 19c2-4 5-7 9-9"/>',
+    "trust": '<path d="M12 3l7 3v5c0 4.500-3 8.300-7 10-4-1.700-7-5.500-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
+    "afford": '<circle cx="12" cy="12" r="9"/><path d="M9 8h6M9 11h6M9 8c4 0 4 6 0 6l5 4"/>',
+}
 PRODUCTS = [("vitrified", "Vitrified Tiles", ["1200×1800 mm", "800×1600 mm", "600×1200 mm"]),
             ("full-body", "Full Body", ["600×600 mm"]),
             ("double-charged", "Double Charged", ["600×600 mm"]),
@@ -85,9 +97,10 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 /* covers */
 .cover .floor { position: absolute; left: -60%; right: -60%; bottom: -4%; height: 46%; background-image: linear-gradient(rgba(201, 169, 110, 0.6) 1.6pt, transparent 1.6pt), linear-gradient(90deg, rgba(201, 169, 110, 0.6) 1.2pt, transparent 1.2pt); background-size: 0.95in 0.95in; transform: perspective(5in) rotateX(60deg); transform-origin: center bottom; -webkit-mask-image: linear-gradient(to top, #000, transparent 85%); mask-image: linear-gradient(to top, #000, transparent 85%); opacity: 0.6; }
 .cover .inner { position: absolute; inset: 0; padding: 0.9in 0.95in 0.9in; display: flex; flex-direction: column; }
-.front .logo { width: 2.1in; }
-.front .wall { position: absolute; top: 2.3in; right: 0; width: 6.75in; height: 4.15in; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 36%); mask-image: linear-gradient(90deg, transparent 0%, #000 36%); }
-.front .title { margin-top: auto; }
+.front .inner, .back .inner { align-items: center; text-align: center; }
+.front .logo { width: 2.3in; }
+.front .wall { position: absolute; top: 2.45in; left: 0.95in; right: 0.95in; height: 4.05in; }
+.front .title { margin-top: auto; width: 100%; }
 .front h1 { font-size: 60pt; line-height: 0.96; color: #f4efe6; }
 .front h1 em { font-style: italic; color: var(--gold); }
 .front .sub { margin-top: 14pt; font-size: 8.5pt; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); }
@@ -104,15 +117,21 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 .director .role { margin-top: 4pt; font-size: 7pt; line-height: 1; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-ink); }
 .director p.q { margin-top: 10pt; padding-top: 10pt; border-top: 0.75pt solid var(--line); font-size: 9.2pt; line-height: 1.6; }
 
-/* values */
-.values { list-style: none; margin: 0.26in 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.16in; counter-reset: v; }
-.values li { counter-increment: v; position: relative; display: flex; align-items: flex-end; height: 1.32in; padding: 0.2in; background: #fff; border: 0.75pt solid var(--line); border-radius: 12pt; font-family: var(--serif); font-size: 16pt; line-height: 1.1; }
-.values li::before { content: counter(v, decimal-leading-zero); position: absolute; top: 0.18in; left: 0.2in; font-size: 13pt; line-height: 1; color: var(--gold-ink); }
-.values li::after { content: ""; position: absolute; top: 0.2in; right: 0.24in; width: 0.2in; height: 0.2in; border: 0.75pt solid var(--gold); transform: rotate(45deg); }
+/* values: six tiles laid as a checkerboard, navy and white in turn */
+.values { list-style: none; margin: 0.24in 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5pt; padding: 5pt; background: var(--gold); border-radius: 12pt; counter-reset: v; }
+.values li { counter-increment: v; position: relative; overflow: hidden; height: 1.62in; padding: 0.2in 0.2in 0.18in; display: flex; flex-direction: column; justify-content: flex-end; background: #fff; border-radius: 8pt; }
+.values li:nth-child(odd) { background: radial-gradient(2.4in 1.6in at 100% 0%, rgba(27, 80, 128, 0.8), transparent 70%), var(--navy-deep); }
+.values li::before { content: counter(v, decimal-leading-zero); position: absolute; top: 0.02in; right: 0.14in; font-family: var(--serif); font-size: 46pt; line-height: 1; color: transparent; -webkit-text-stroke: 0.75pt var(--gold); opacity: 0.6; }
+.values svg { position: absolute; top: 0.2in; left: 0.2in; width: 0.34in; height: 0.34in; padding: 0.07in; box-sizing: content-box; border: 0.75pt solid var(--gold); border-radius: 50%; color: var(--gold-ink); }
+.values li:nth-child(odd) svg { color: var(--gold); }
+.values h4 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 15.5pt; line-height: 1.08; color: var(--text); }
+.values li:nth-child(odd) h4 { color: #f4efe6; }
+.values p { margin-top: 4pt; font-size: 7.8pt; line-height: 1.45; color: var(--muted); }
+.values li:nth-child(odd) p { color: #b9c9d8; }
 
 /* navy band that closes an ivory page */
-.close { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.5in var(--mx) 0; }
-.close blockquote { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 27pt; line-height: 1.14; color: #f4efe6; }
+.close { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.42in var(--mx) 0; }
+.close blockquote { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 24pt; line-height: 1.14; color: #f4efe6; }
 .close blockquote em { font-style: italic; color: var(--gold); }
 .close .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4in; align-items: start; }
 .close h3 { font-size: 27pt; color: #f4efe6; }
@@ -138,7 +157,7 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 .product { background: var(--navy-deep); }
 .product img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .product::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 36, 55, 0.55) 0%, rgba(15, 36, 55, 0) 22%, rgba(15, 36, 55, 0) 48%, rgba(15, 36, 55, 0.94) 100%); }
-.product .top { position: absolute; z-index: 1; top: 0.6in; left: var(--mx); right: var(--mx); display: flex; justify-content: space-between; align-items: center; }
+.product .top { position: absolute; z-index: 1; top: 0.6in; left: var(--mx); right: var(--mx); display: flex; flex-direction: column; align-items: center; gap: 9pt; }
 .product .top img { width: 1.25in; }
 .product .top span { font-size: 7.5pt; line-height: 1; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
 .product .row { position: absolute; z-index: 1; left: var(--mx); right: var(--mx); bottom: 1in; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.3in; color: #f4efe6; }
@@ -155,17 +174,18 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 .logos div { display: flex; align-items: center; justify-content: center; height: 1.3in; padding: 0.16in; overflow: hidden; background: #fff; border: 0.75pt solid var(--line); border-radius: 12pt; font-family: var(--serif); font-size: 15pt; color: var(--muted); }
 .logos img { display: block; width: auto; height: auto; max-width: 1.3in; max-height: 0.82in; object-fit: contain; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 7pt; }
+.back .chips { justify-content: center; }
 .chips li { padding: 7pt 14pt; border: 0.75pt solid var(--gold); border-radius: 999pt; font-size: 9pt; line-height: 1; font-weight: 500; color: var(--gold-ink); }
 .navy .chips li { color: var(--gold); }
 
 /* back cover */
-.back .logo { width: 1.9in; }
+.back .logo { width: 2.1in; }
 .back h2 { margin-top: 0.5in; font-size: 42pt; color: #f4efe6; }
-.back .wall { margin: 0.45in -0.95in 0; height: 2.1in; }
-.contact { margin-top: 0.45in; display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
+.back .wall { align-self: stretch; margin: 0.45in -0.95in 0; height: 2.1in; }
+.contact { width: 100%; margin-top: 0.45in; display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
 .label { margin: 0 0 7pt; font-size: 7.5pt; line-height: 1; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
 .contact p:not(.label) { font-size: 10pt; color: #f4efe6; }
-.reach { margin-top: 0.32in; padding-top: 0.24in; border-top: 0.75pt solid rgba(244, 239, 230, 0.16); display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
+.reach { width: 100%; margin-top: 0.32in; padding-top: 0.24in; border-top: 0.75pt solid rgba(244, 239, 230, 0.16); display: grid; grid-template-columns: 1fr 1fr; gap: 0.3in; }
 .reach p { font-family: var(--serif); font-size: 17pt; line-height: 1.2; color: #f4efe6; }
 .reach p.small { margin-top: 4pt; font-family: var(--sans); font-size: 9pt; color: #b9c9d8; }
 .back .assoc { margin-top: auto; }
@@ -236,7 +256,10 @@ def build_html():
   </div>
 </div>{SIDE}{foot(2)}</section>''')
 
-    values = "".join(f"<li>{v}</li>" for v in VALUES)
+    values = "".join(
+        f'<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" '
+        f'stroke-linejoin="round">{ICONS[key]}</svg><h4>{title}</h4><p>{text}</p></li>'
+        for key, title, text in VALUES)
     pages.append(f'''<section class="page"><div class="pad">
   <p class="eyebrow">Why choose us</p>
   <h2>Quality, innovation, and customer satisfaction.</h2>
@@ -246,7 +269,7 @@ def build_html():
   <h2 style="font-size:27pt;">What we stand for</h2>
   <ul class="values">{values}</ul>
 </div>{SIDE}
-<div class="close navy" style="height:2.75in;">
+<div class="close navy" style="height:2.35in;">
   <blockquote>Choose Gangavati Tiles for <em>elegance</em>, reliability, and excellence in every tile.</blockquote>
   {foot(3)}
 </div></section>''')
