@@ -26,11 +26,11 @@ def read(name):
 
 
 def hero_art(text):
-    """Point the three page-top tiles at the current cover of the collection they name."""
+    """Point each page-top mosaic at the current cover of the collection it names."""
     def swap(match):
-        slug = re.search(r'data-img="art-([^"]+)"', match.group(0)).group(1)
-        return re.sub(r'src="[^"]*"', 'src="' + COLLECTIONS[slug]["cover"]["src"] + '-800.webp"', match.group(0))
-    return re.sub(r'<img class="page-hero__tile[^>]*>', swap, text)
+        src = COLLECTIONS[match.group(1)]["cover"]["src"] + "-1600.webp"
+        return f'data-hero-img="{match.group(1)}" style="--hero-img: url(\'{src}\')"'
+    return re.sub(r'data-hero-img="([^"]+)" style="[^"]*"', swap, text)
 
 
 def write(name, text):

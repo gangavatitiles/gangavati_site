@@ -32,6 +32,34 @@
     });
   }
 
+  function initCounters() {
+    /* Numbers such as "2500+" count up from zero when they scroll into view. */
+    var items = document.querySelectorAll("[data-count]");
+    if (!items.length || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        var el = entry.target;
+        var match = /^(\d+)(.*)$/.exec(el.textContent.trim());
+        if (!match) return;
+        var target = parseInt(match[1], 10);
+        var suffix = match[2];
+        var start = null;
+        function step(now) {
+          if (start === null) start = now;
+          var progress = Math.min(1, (now - start) / 1400);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (progress < 1) window.requestAnimationFrame(step);
+        }
+        window.requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    Array.prototype.forEach.call(items, function (el) { observer.observe(el); });
+  }
+
   function initParallax() {
     if (reduce || small) return;
     var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-parallax] img"));
@@ -70,4 +98,5 @@
 
   initReveals();
   initParallax();
+  initCounters();
 })();
