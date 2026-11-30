@@ -29,6 +29,21 @@
     update();
   }
 
+  function initToTop() {
+    /* Round back-to-top button: appears after scrolling down a screen. */
+    var button = document.querySelector("[data-to-top]");
+    if (!button) return;
+    function update() {
+      button.classList.toggle("is-visible", window.scrollY > 600);
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    button.addEventListener("click", function (event) {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    update();
+  }
+
   function initMenu() {
     if (!menuButton || !menu) return;
     var lastFocus = null;
@@ -118,7 +133,7 @@
     function start() {
       stop();
       if (!shouldRun()) return;
-      timer = window.setInterval(function () { show(index + 1); }, 7000);
+      timer = window.setInterval(function () { show(index + 1); }, 6000);
     }
 
     function show(nextIndex) {
@@ -135,20 +150,17 @@
     }
 
     function userMove(delta) {
-      userPaused = true;
-      setPausedClass();
+      /* Jump to a slide, then carry on playing from there. */
       show(index + delta);
-      stop();
+      start();
     }
 
     if (prev) prev.addEventListener("click", function () { userMove(-1); });
     if (next) next.addEventListener("click", function () { userMove(1); });
     dots.forEach(function (dot, i) {
       dot.addEventListener("click", function () {
-        userPaused = true;
-        setPausedClass();
         show(i);
-        stop();
+        start();
       });
     });
     if (play) {
@@ -160,14 +172,6 @@
       });
     }
 
-    hero.addEventListener("mouseenter", function () {
-      hoverPaused = true;
-      stop();
-    });
-    hero.addEventListener("mouseleave", function () {
-      hoverPaused = false;
-      start();
-    });
     hero.addEventListener("focusin", function () {
       focusPaused = true;
       stop();
@@ -300,16 +304,25 @@
         "Message: " + payload.message
       ].filter(Boolean).join("\n");
       var whatsapp = (window.GT.whatsapp || "").replace(/\D/g, "");
-      var link = "";
+      var email = (window.GT.email || "").trim();
+      var buttons = "";
+      if (email) {
+        /* Opens the visitor's own email app with one recipient: the showroom address in config.js. */
+        buttons += '<a class="btn btn--primary" href="mailto:' + email +
+          "?subject=" + encodeURIComponent("Enquiry from " + payload.name) +
+          "&body=" + encodeURIComponent(lines) + '">Send by email</a>';
+      }
       if (whatsapp) {
-        link = '<a class="btn btn--primary" href="https://wa.me/' + whatsapp + "?text=" + encodeURIComponent(lines) + '" target="_blank" rel="noopener">Continue on WhatsApp</a>';
+        buttons += '<a class="btn ' + (email ? "btn--line" : "btn--primary") + '" href="https://wa.me/' + whatsapp +
+          "?text=" + encodeURIComponent(lines) + '" target="_blank" rel="noopener">Send on WhatsApp</a>';
       }
       status.hidden = false;
       status.innerHTML =
-        "<h2>This form is not connected</h2>" +
-        "<p>Your message was not sent or stored. Contact the showroom directly.</p>" +
-        '<p><a href="tel:' + window.GT.phoneTel + '">Call ' + window.GT.phoneDisplay + "</a></p>" +
-        link;
+        "<h2>Your enquiry is ready</h2>" +
+        "<p>Choose how to send it. Nothing has been sent yet." +
+        (email ? " Email goes to " + email + "." : "") + "</p>" +
+        '<div class="form-actions">' + buttons + "</div>" +
+        '<p><a href="tel:' + window.GT.phoneTel + '">Or call ' + window.GT.phoneDisplay + "</a></p>";
       var action = status.querySelector("a");
       if (action) action.focus();
     }
@@ -331,6 +344,7 @@
   }
 
   initHeader();
+  initToTop();
   initMenu();
   initHero();
   initForm();

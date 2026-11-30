@@ -172,13 +172,13 @@ def inspiration():
     figures = []
     for rec in SITE["inspiration"]:
         slug = rec["src"].split("/")[-2]
-        caption = f"{NAMES[slug]} — {SPACE_LABEL[rec['space']]}"
+        caption = f"{NAMES[slug]} — {rec.get('label') or SPACE_LABEL[rec['space']]}"
         figures.append(
             '          <figure class="shot" data-space="{0}">\n'
             '            <button type="button" data-lightbox data-full="{1}">{2}</button>\n'
             '            <figcaption>{3}</figcaption>\n'
             '          </figure>'.format(rec["space"], full(rec),
-                                         img(rec, "(min-width: 1100px) 33vw, (min-width: 720px) 50vw, 100vw", caption),
+                                         img(rec, "(min-width: 1300px) 25vw, (min-width: 900px) 33vw, 50vw", caption),
                                          html.escape(caption)))
     block = '<div class="gallery">\n' + "\n".join(figures) + "\n        </div>"
     text, n = re.subn(r'<div class="gallery">.*?\n        </div>(?=\n      </div>\n    </section>)', lambda m: block, text, flags=re.S)

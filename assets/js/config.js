@@ -5,7 +5,7 @@ window.GT = {
   phoneDisplay: "093242 10777",
   phoneTel: "+919324210777",
   whatsapp: "919167343708",
-  email: "",
+  email: "aditya@gangavatitiles.co.in",
   hours: "",
   hoursLabel: "Opening hours to be confirmed",
   addressLines: [
