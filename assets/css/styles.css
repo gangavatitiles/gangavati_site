@@ -1474,20 +1474,30 @@ img.catalogue-img {
   transform: translateY(-2px);
 }
 
+/* The outlined wordmark sits behind the footer content, not in its own row */
 .footer-wordmark {
-  margin: clamp(2rem, 5vw, 4rem) 0 0;
+  position: absolute;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 0;
+  margin: 0;
   max-width: none !important;
+  transform: translateX(-50%);
   font-family: var(--serif);
   font-weight: 500;
-  font-size: clamp(4.5rem, 20vw, 21rem);
-  line-height: 1.02;
+  font-size: clamp(6rem, 24vw, 26rem);
+  line-height: 0.9;
   letter-spacing: -0.02em;
-  text-align: center;
   white-space: nowrap;
   color: transparent !important;
-  -webkit-text-stroke: 1px rgba(244, 239, 230, 0.16);
+  -webkit-text-stroke: 1px rgba(244, 239, 230, 0.11);
   user-select: none;
   pointer-events: none;
+}
+
+.site-footer > .wrap {
+  position: relative;
+  z-index: 1;
 }
 
 .fine-print {
@@ -1495,7 +1505,7 @@ img.catalogue-img {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
-  margin-top: 0.5rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
   padding: 1rem 7rem 0 0;
   border-top: 1px solid var(--border);
   color: var(--text-secondary);
@@ -2440,4 +2450,8 @@ select[aria-invalid="true"] {
 
 @media (max-width: 720px) {
   .hero__controls { right: auto; left: var(--gutter); }
+}
+
+.map-link {
+  margin-top: 0;
 }
