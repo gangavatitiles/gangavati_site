@@ -4113,3 +4113,187 @@ strong.roll {
 .space__label {
   justify-content: flex-start;
 }
+
+/* Back-to-top sits exactly above the centre of the WhatsApp button */
+.whatsapp-float {
+  width: 5.75rem;
+}
+
+.to-top {
+  right: calc(1.1rem + (5.75rem - 46px) / 2);
+  bottom: 8.6rem;
+}
+
+/* longer client names in text tiles */
+.client--text span,
+.client-run__text {
+  font-size: var(--fs-lg);
+  line-height: 1.15;
+  text-align: center;
+}
+
+/* nine associated brands: a little smaller so they sit on two tidy lines */
+.partner-list {
+  font-size: clamp(1.3rem, 2.1vw, 1.9rem);
+  gap: 0.6rem 2rem;
+}
+
+.partner-list li + li::before { margin-right: 2rem; }
+
+/* Client logos keep moving for every visitor (pauses on hover), including when the
+   device asks for reduced motion: the owner wants this row always rotating. */
+.client-run__track {
+  animation: marquee-left 52s linear infinite;
+}
+
+.client-run:hover .client-run__track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .client-run {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    padding-inline: 0;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  }
+  .client-run__track { flex-wrap: nowrap; justify-content: flex-start; }
+  .client-run__track[aria-hidden="true"] { display: flex; }
+  .hero__dot[aria-selected="true"]::after { animation: hero-progress 6s linear; }
+}
+
+/* About: production figures beside factory photographs */
+.plant {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr) minmax(0, 0.7fr);
+  grid-template-rows: auto auto;
+  gap: 1rem;
+}
+
+.plant__figures {
+  grid-row: 1 / span 2;
+  list-style: none;
+  margin: 0;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  border-radius: var(--radius);
+  background: radial-gradient(26rem 18rem at 100% 0%, rgba(27, 80, 128, 0.7), transparent 70%), var(--navy-deep);
+  box-shadow: var(--shadow);
+}
+
+.plant__figures li + li {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(244, 239, 230, 0.16);
+}
+
+.plant__figures strong {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2.8rem, 4.6vw, 4.6rem);
+  line-height: 1;
+  color: var(--gold);
+}
+
+.plant__figures li > span {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: var(--fs-label);
+  font-weight: 500;
+  letter-spacing: var(--track);
+  text-transform: uppercase;
+  color: #b9c9d8;
+}
+
+.plant__photo {
+  margin: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.plant__photo--main {
+  grid-row: 1 / span 2;
+}
+
+.plant__photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 11rem;
+  object-fit: cover;
+  transition: transform 900ms var(--ease);
+}
+
+.plant__photo:hover img { transform: scale(1.05); }
+
+/* About: who we serve, nine tiles */
+.serve {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.serve__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.5rem 0.5rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-family: var(--serif);
+  font-size: var(--fs-lg);
+  line-height: 1.1;
+  text-align: center;
+  transition: translate 400ms var(--ease), background-color 300ms ease, color 300ms ease, border-color 300ms ease;
+}
+
+.serve__item svg {
+  width: 2.1rem;
+  height: 2.1rem;
+  color: var(--gold-ink);
+  transition: color 300ms ease;
+}
+
+.serve__item:hover {
+  translate: 0 -0.3rem;
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #f4efe6;
+}
+
+.serve__item:hover svg { color: var(--gold); }
+
+@media (max-width: 1100px) {
+  .plant { grid-template-columns: 1fr 1fr; }
+  .plant__figures { grid-row: auto; grid-column: 1 / -1; flex-direction: row; gap: 2rem; }
+  .plant__figures li { flex: 1; }
+  .plant__figures li + li { padding-top: 0; padding-left: 2rem; border-top: 0; border-left: 1px solid rgba(244, 239, 230, 0.16); }
+  .plant__photo--main { grid-row: auto; grid-column: 1 / -1; }
+  .serve { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .plant__figures { flex-direction: column; }
+  .plant__figures li + li { padding: 2rem 0 0; border-left: 0; border-top: 1px solid rgba(244, 239, 230, 0.16); }
+  .serve { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* any rolling figure stays on one line, whatever block it sits in */
+[data-count].roll {
+  display: flex !important;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+@media (max-width: 600px) {
+  .serve__item { font-size: 1.05rem; padding-inline: 0.25rem; }
+}

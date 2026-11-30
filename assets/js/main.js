@@ -104,7 +104,9 @@
     var prev = hero.querySelector("[data-hero-prev]");
     var next = hero.querySelector("[data-hero-next]");
     var play = hero.querySelector("[data-hero-play]");
-    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    /* The owner wants the slideshow to play for everyone, so it no longer waits on the
+       device's reduced-motion setting. It still pauses while a control has keyboard focus. */
+    var reduce = false;
     var index = Math.max(0, slides.findIndex(function (slide) { return slide.classList.contains("is-active"); }));
     var userPaused = reduce;
     var hoverPaused = false;

@@ -37,8 +37,9 @@
        that spins to its number when the figure scrolls into view. */
     var items = document.querySelectorAll("[data-count]");
     if (!items.length) return;
-    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || !("IntersectionObserver" in window)) return;
+    /* The roll is short, runs once and only when scrolled to, so it plays even when
+       the device asks for reduced motion (looping animations elsewhere still stop). */
+    if (!("IntersectionObserver" in window)) return;
 
     Array.prototype.forEach.call(items, function (el) {
       var text = el.textContent.trim();
