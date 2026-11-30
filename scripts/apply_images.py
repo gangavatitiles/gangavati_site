@@ -68,7 +68,9 @@ def replace_slots(text, slots):
         rec, alt = slots[slot]
         sizes = re.search(r'sizes="([^"]*)"', tag)
         eager = 'fetchpriority="high"' in tag and slot.startswith("hero")
-        return img(rec, sizes.group(1) if sizes else "100vw", alt, slot=slot, eager=eager)
+        kept = re.search(r'class="([^"]*)"', tag)
+        cls = " ".join(c for c in (kept.group(1).split() if kept else []) if c != "catalogue-img") or None
+        return img(rec, sizes.group(1) if sizes else "100vw", alt, slot=slot, cls=cls, eager=eager)
 
     out = IMG_TAG.sub(swap, text)
     return out
@@ -95,6 +97,8 @@ def home():
     for i, rec in enumerate(SITE["mosaic"]):
         slots[f"mosaic-{i}"] = (rec, room_alt(rec, SPACE_LABEL[rec["space"]]))
     slots["visit"] = (SITE["visit"], room_alt(SITE["visit"], "reception area"))
+    for i, slug in enumerate(("carving-matt", "marble", "decor", "endless-1")):
+        slots[f"reason-{i}"] = (COLLECTIONS[slug]["cover"], "")
     text = replace_slots(text, slots)
     hero = SITE["hero"][0]
     preload = ('<link rel="preload" as="image" href="{0}-1600.webp" imagesrcset="{1}" imagesizes="100vw" '
