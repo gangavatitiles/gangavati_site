@@ -310,7 +310,7 @@ p {
 
 .site-header::before {
   inset: 0;
-  background: linear-gradient(115deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0.05) 100%);
+  background: linear-gradient(115deg, rgba(116, 172, 217, 0.16), rgba(116, 172, 217, 0) 40%, rgba(201, 169, 110, 0.07) 100%);
 }
 
 .site-header::after {
@@ -322,11 +322,11 @@ p {
 }
 
 .site-header.is-scrolled {
-  background: rgba(15, 36, 55, 0.62);
+  background: linear-gradient(180deg, rgba(18, 40, 61, 0.93), rgba(15, 36, 55, 0.86));
   border-bottom-color: rgba(244, 239, 230, 0.16);
   box-shadow: 0 14px 34px -20px rgba(15, 36, 55, 0.75);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
 }
 
 .site-header.is-scrolled::before,
@@ -2587,4 +2587,12 @@ select[aria-invalid="true"] {
 
 body.is-locked .to-top {
   visibility: hidden;
+}
+
+/* Inspiration tiles show a soft tone, not a white box, while a picture loads */
+.gallery .shot button {
+  border: 0;
+  border-radius: 0;
+  background: var(--surface-2);
+  box-shadow: none;
 }
