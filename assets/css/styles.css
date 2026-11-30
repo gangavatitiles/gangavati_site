@@ -4092,3 +4092,24 @@ strong.roll {
   flex-wrap: nowrap;
   align-items: flex-start;
 }
+
+/* Numbering is kept only on the four "Why Gangavati" tiles. Layouts that used to carry a number: */
+.range-bar__list li {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1.4rem;
+}
+
+.range-bar__list li::before {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.space__label {
+  justify-content: flex-start;
+}

@@ -121,7 +121,6 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 .values { list-style: none; margin: 0.24in 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5pt; padding: 5pt; background: var(--gold); border-radius: 12pt; counter-reset: v; }
 .values li { counter-increment: v; position: relative; overflow: hidden; height: 1.62in; padding: 0.2in 0.2in 0.18in; display: flex; flex-direction: column; justify-content: flex-end; background: #fff; border-radius: 8pt; }
 .values li:nth-child(odd) { background: radial-gradient(2.4in 1.6in at 100% 0%, rgba(27, 80, 128, 0.8), transparent 70%), var(--navy-deep); }
-.values li::before { content: counter(v, decimal-leading-zero); position: absolute; top: 0.02in; right: 0.14in; font-family: var(--serif); font-size: 46pt; line-height: 1; color: transparent; -webkit-text-stroke: 0.75pt var(--gold); opacity: 0.6; }
 .values svg { position: absolute; top: 0.2in; left: 0.2in; width: 0.34in; height: 0.34in; padding: 0.07in; box-sizing: content-box; border: 0.75pt solid var(--gold); border-radius: 50%; color: var(--gold-ink); }
 .values li:nth-child(odd) svg { color: var(--gold); }
 .values h4 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 15.5pt; line-height: 1.08; color: var(--text); }
@@ -277,9 +276,9 @@ def build_html():
     stats = "".join(f"<li><strong>{n}</strong><span>{label}</span></li>" for n, label in STATS)
     pages.append(f'''<section class="page"><div class="pad">
   <div class="duo">
-    <div class="card navy"><span class="n">01</span><p class="eyebrow">Mission</p><h3>Tiles that redefine spaces.</h3>
+    <div class="card navy"><p class="eyebrow">Mission</p><h3>Tiles that redefine spaces.</h3>
       <p>Our mission is to craft high-quality, stylish, and durable tiles that redefine spaces with innovation and excellence. We are committed to modern designs, superior craftsmanship, and affordability, while ensuring customer satisfaction and sustainability.</p></div>
-    <div class="card"><span class="n">02</span><p class="eyebrow">Vision</p><h3>A leading name in ceramics.</h3>
+    <div class="card"><p class="eyebrow">Vision</p><h3>A leading name in ceramics.</h3>
       <p>To be a leading and globally recognised brand in the ceramics industry, setting new benchmarks in quality, design, and innovation, with tiles that blend aesthetics, durability, and sustainability.</p></div>
   </div>
   <p class="eyebrow gap">Tiles crafted for modern living</p>
