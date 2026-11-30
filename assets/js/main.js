@@ -1,36 +1,7 @@
 (function () {
-  var root = document.documentElement;
-  var toggle = document.querySelector("[data-theme-toggle]");
   var menuButton = document.querySelector("[data-menu-toggle]");
   var menu = document.querySelector("[data-mobile-menu]");
   var hero = document.querySelector("[data-hero]");
-
-  function currentTheme() {
-    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
-  }
-
-  function applyTheme(theme) {
-    root.setAttribute("data-theme", theme);
-    var dark = theme === "dark";
-    if (toggle) {
-      toggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
-    }
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#101419" : "#F6F3ED");
-    try {
-      localStorage.setItem("gt-theme", theme);
-    } catch (error) {
-      /* Keep the choice for this page even if storage is unavailable. */
-    }
-  }
-
-  applyTheme(currentTheme());
-
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      applyTheme(currentTheme() === "dark" ? "light" : "dark");
-    });
-  }
 
   function focusable(container) {
     return Array.prototype.slice.call(

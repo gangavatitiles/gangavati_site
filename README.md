@@ -50,7 +50,7 @@ WhatsApp enquiry links turn on only when `whatsapp` contains digits.
 
 ## Replace the logo
 
-`assets/images/logo.png` is the supplied artwork with the original black field removed so the blue mark sits on the ivory navbar. Colours were not recolored.
+`assets/images/logo.png` is the supplied artwork with the original black field removed. The file itself is still the blue mark; the stylesheet displays it in ivory on the dark site with a CSS filter (`.logo img, .footer-logo`). Remove that filter if you supply a logo already drawn for dark backgrounds.
 
 Replace that file with a transparent PNG of the same name, or change the `src` on every `.logo img` and `.footer-logo`. Favicon files are `favicon.png` and `assets/images/apple-touch-icon.png`.
 
@@ -101,7 +101,11 @@ Home, inspiration, and about use the same catalogue covers — not stock photogr
 
 ## Theme
 
-Dark is the default on a first visit. The choice is stored as `gt-theme` in `localStorage`. `assets/js/theme-init.js` runs before CSS so the wrong theme does not flash.
+The site has one dark theme. There is no light mode and no theme switch.
+
+All colours, font sizes, letter spacing, and corner radii are variables at the top of `assets/css/styles.css`. Change a value there and it applies everywhere; do not hardcode sizes or colours in individual rules.
+
+`assets/js/theme-init.js` runs before CSS and only marks that scripts are on.
 
 ## Missing real assets
 

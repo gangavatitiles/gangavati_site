@@ -1,15 +1,9 @@
-/* Apply the saved theme before first paint. Default is dark. */
+/* The site has one dark theme. This runs before CSS to mark that scripts are on. */
 (function () {
-  var theme = "dark";
+  document.documentElement.classList.add("js");
   try {
-    var saved = localStorage.getItem("gt-theme");
-    if (saved === "light" || saved === "dark") theme = saved;
+    localStorage.removeItem("gt-theme");
   } catch (error) {
-    /* Storage can be blocked; the toggle still works for this page. */
+    /* Storage can be blocked; nothing else depends on it. */
   }
-  var root = document.documentElement;
-  root.setAttribute("data-theme", theme);
-  root.classList.add("js");
-  var meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", theme === "light" ? "#F6F3ED" : "#101419");
 })();
