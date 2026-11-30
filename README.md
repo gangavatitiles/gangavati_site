@@ -101,7 +101,9 @@ Home, inspiration, and about use the same catalogue covers — not stock photogr
 
 ## Theme
 
-The site has one dark theme. There is no light mode and no theme switch.
+The site has one theme: navy bands (header, hero, page tops, statement, footer) over ivory pages, with antique gold as the accent and the logo blue for links. There is no theme switch.
+
+The navy bands are listed under "Navy bands" in the stylesheet. That rule re-points the colour variables, so anything placed inside a band picks up light-on-navy colours automatically.
 
 All colours, font sizes, letter spacing, and corner radii are variables at the top of `assets/css/styles.css`. Change a value there and it applies everywhere; do not hardcode sizes or colours in individual rules.
 

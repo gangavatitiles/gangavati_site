@@ -1,24 +1,35 @@
-/* Gangavati Tiles — architectural showroom styles (single dark theme) */
+/* Gangavati Tiles — architectural showroom styles
+   One theme: navy bands (header, hero, page tops, statement, footer) over ivory pages,
+   with antique gold as the accent. */
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 
-  /* Colour */
-  --bg: #090b0e;
-  --surface: #11161c;
-  --surface-2: #19202a;
-  --text: #f1ece2;
-  --text-secondary: #a2abb5;
-  --brand: #185180;
-  --brand-bright: #74acd9;
-  --accent: #d1b488;
-  --accent-strong: #e6cfa9;
-  --accent-text: #0b0d10;
-  --border: rgba(241, 236, 226, 0.1);
-  --border-strong: rgba(241, 236, 226, 0.24);
-  --focus: #d1b488;
-  --danger: #eaa999;
+  /* Brand colours */
+  --navy: #12283d;
+  --navy-deep: #0f2437;
+  --ivory: #f5f1e8;
+  --gold: #c9a96e;
+  --gold-light: #dcc08c;
+  --gold-ink: #7d6232;
+  --brand: #1b5080;
+
+  /* Ivory pages (default) */
+  --bg: var(--ivory);
+  --surface: #ffffff;
+  --surface-2: #ece6d9;
+  --text: #12283d;
+  --text-secondary: #55626e;
+  --accent: var(--gold-ink);
+  --link: var(--brand);
+  --solid: var(--navy);
+  --on-solid: #f4efe6;
+  --border: rgba(18, 40, 61, 0.13);
+  --border-strong: rgba(18, 40, 61, 0.3);
+  --focus: #1b5080;
+  --danger: #a33f30;
   --paper: #ffffff;
+  --accent-text: var(--navy-deep);
 
   /* Type */
   --serif: "Cormorant Garamond", "Palatino Linotype", Palatino, "Times New Roman", serif;
@@ -41,9 +52,10 @@
   --header-h: 5.25rem;
   --gutter: clamp(1.25rem, 4vw, 4.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
-  --glow: 0 14px 40px -14px rgba(209, 180, 136, 0.55);
-  --glass: rgba(9, 11, 14, 0.72);
+  --shadow: 0 22px 48px -28px rgba(18, 40, 61, 0.45);
+  --glow: 0 14px 34px -14px rgba(201, 169, 110, 0.75);
+  --glass: rgba(15, 36, 55, 0.92);
+  --glass-page: rgba(245, 241, 232, 0.9);
   --catalogue-aspect: 2232 / 1087;
 }
 
@@ -57,11 +69,32 @@
   display: none !important;
 }
 
+/* Navy bands */
+.site-header,
+.mobile-menu,
+.hero,
+.page-hero,
+.statement,
+.site-footer,
+.space,
+.mosaic a {
+  --text: #f4efe6;
+  --text-secondary: #b9c9d8;
+  --accent: var(--gold);
+  --link: var(--gold);
+  --solid: var(--gold);
+  --on-solid: var(--navy-deep);
+  --border: rgba(244, 239, 230, 0.14);
+  --border-strong: rgba(244, 239, 230, 0.32);
+  --focus: var(--gold);
+  color: var(--text);
+}
+
 html {
   background: var(--bg);
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 1rem);
-  scrollbar-color: #2a323c var(--bg);
+  scrollbar-color: #b9b1a0 var(--bg);
 }
 
 body {
@@ -88,18 +121,17 @@ body::after {
 
 body::before {
   background:
-    radial-gradient(62rem 40rem at 88% -12%, rgba(24, 81, 128, 0.34), transparent 62%),
-    radial-gradient(46rem 34rem at -12% 38%, rgba(209, 180, 136, 0.09), transparent 62%),
-    radial-gradient(50rem 36rem at 70% 112%, rgba(24, 81, 128, 0.16), transparent 62%);
+    radial-gradient(60rem 38rem at 92% 8%, rgba(27, 80, 128, 0.07), transparent 62%),
+    radial-gradient(46rem 34rem at -10% 55%, rgba(201, 169, 110, 0.12), transparent 62%);
 }
 
 body::after {
   background-image:
-    linear-gradient(to right, rgba(241, 236, 226, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(241, 236, 226, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(18, 40, 61, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 40, 61, 0.045) 1px, transparent 1px);
   background-size: 7.5rem 7.5rem;
-  -webkit-mask-image: radial-gradient(90rem 46rem at 80% 0%, #000 0%, transparent 72%);
-  mask-image: radial-gradient(90rem 46rem at 80% 0%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(80rem 60rem at 100% 30%, #000 0%, transparent 70%);
+  mask-image: radial-gradient(80rem 60rem at 100% 30%, #000 0%, transparent 70%);
 }
 
 img {
@@ -145,8 +177,8 @@ p {
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--accent-text);
+  background: var(--brand);
+  color: #ffffff;
 }
 
 .skip-link {
@@ -154,7 +186,7 @@ p {
   left: 1rem;
   top: -4rem;
   z-index: 80;
-  background: var(--accent);
+  background: var(--gold);
   color: var(--accent-text);
   padding: 0.75rem 1rem;
   text-decoration: none;
@@ -419,7 +451,7 @@ p {
   position: fixed;
   z-index: 35;
   inset: var(--header-h) 0 0 0;
-  background: var(--bg);
+  background: var(--navy-deep);
   color: var(--text);
   padding: 2.5rem var(--gutter) 2rem;
   visibility: hidden;
@@ -480,7 +512,7 @@ p {
 }
 
 .btn--primary {
-  background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
   color: var(--accent-text);
 }
 
@@ -498,8 +530,8 @@ p {
 }
 
 .btn--header:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--gold);
+  border-color: var(--gold);
   color: var(--accent-text);
 }
 
@@ -579,13 +611,7 @@ img.catalogue-img {
   object-fit: contain;
   object-position: center;
   background: var(--paper);
-  filter: brightness(0.9);
-  transition: filter 400ms ease, transform 700ms var(--ease);
-}
-
-a:hover img.catalogue-img,
-button:hover img.catalogue-img {
-  filter: none;
+  transition: transform 700ms var(--ease);
 }
 
 .catalogue-card__media,
@@ -628,7 +654,7 @@ button:hover img.catalogue-img {
   position: relative;
   height: calc(100svh - var(--header-h));
   min-height: 36rem;
-  background: var(--bg);
+  background: var(--navy-deep);
   color: var(--text);
   overflow: hidden;
 }
@@ -657,7 +683,7 @@ button:hover img.catalogue-img {
 .hero__slide img.catalogue-img {
   object-fit: cover;
   object-position: center;
-  background: var(--bg);
+  background: var(--navy-deep);
   filter: none;
 }
 
@@ -666,8 +692,8 @@ button:hover img.catalogue-img {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(9, 11, 14, 0.9) 0%, rgba(9, 11, 14, 0.55) 46%, rgba(9, 11, 14, 0.12) 100%),
-    linear-gradient(180deg, rgba(9, 11, 14, 0.92) 0%, rgba(9, 11, 14, 0.2) 26%, rgba(9, 11, 14, 0) 45%, rgba(9, 11, 14, 0.88) 100%);
+    linear-gradient(90deg, rgba(15, 36, 55, 0.9) 0%, rgba(15, 36, 55, 0.55) 46%, rgba(15, 36, 55, 0.12) 100%),
+    linear-gradient(180deg, rgba(15, 36, 55, 0.92) 0%, rgba(15, 36, 55, 0.2) 26%, rgba(15, 36, 55, 0) 45%, rgba(15, 36, 55, 0.88) 100%);
   pointer-events: none;
 }
 
@@ -716,7 +742,7 @@ button:hover img.catalogue-img {
 }
 
 .hero__btn {
-  background: rgba(9, 11, 14, 0.45);
+  background: rgba(15, 36, 55, 0.45);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
@@ -866,7 +892,7 @@ button:hover img.catalogue-img {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(9, 11, 14, 0) 35%, rgba(9, 11, 14, 0.88) 100%);
+  background: linear-gradient(180deg, rgba(15, 36, 55, 0) 35%, rgba(15, 36, 55, 0.88) 100%);
 }
 
 .space__label {
@@ -991,7 +1017,7 @@ button:hover img.catalogue-img {
 }
 
 .statement__media img.catalogue-img {
-  filter: grayscale(0.35) brightness(0.8);
+  filter: grayscale(0.5) brightness(0.75);
 }
 
 .statement__media::after {
@@ -999,8 +1025,7 @@ button:hover img.catalogue-img {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(60rem 30rem at 50% 50%, rgba(9, 11, 14, 0.9), rgba(9, 11, 14, 0.72)),
-    linear-gradient(180deg, var(--bg) 0%, rgba(9, 11, 14, 0) 22%, rgba(9, 11, 14, 0) 78%, var(--bg) 100%);
+    radial-gradient(60rem 30rem at 50% 50%, rgba(15, 36, 55, 0.96), rgba(15, 36, 55, 0.86));
 }
 
 .statement__copy {
@@ -1149,8 +1174,7 @@ button:hover img.catalogue-img {
 
 .site-footer {
   margin-top: clamp(2rem, 5vw, 4rem);
-  border-top: 1px solid var(--border);
-  background: linear-gradient(180deg, rgba(17, 22, 28, 0.85), var(--bg));
+  background: var(--navy-deep);
   padding: 4rem 0 2rem;
 }
 
@@ -1232,7 +1256,7 @@ button:hover img.catalogue-img {
   font-weight: 500;
   letter-spacing: var(--track);
   text-transform: uppercase;
-  box-shadow: 0 8px 24px rgba(9, 11, 14, 0.28);
+  box-shadow: 0 8px 24px rgba(15, 36, 55, 0.28);
 }
 
 .whatsapp-float:hover {
@@ -1252,7 +1276,11 @@ body.is-locked .whatsapp-float {
 /* Inner pages */
 
 .page-hero {
-  padding: clamp(3rem, 7vw, 6rem) 0 1rem;
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  background:
+    radial-gradient(50rem 24rem at 90% 0%, rgba(27, 80, 128, 0.55), transparent 70%),
+    var(--navy);
 }
 
 .page-hero h1 {
@@ -1337,7 +1365,7 @@ body.is-locked .whatsapp-float {
   top: var(--header-h);
   z-index: 20;
   padding: 1rem 0;
-  background: var(--glass);
+  background: var(--glass-page);
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
 }
@@ -1388,9 +1416,9 @@ body.is-locked .whatsapp-float {
 
 .filter-group button[aria-pressed="true"],
 .gallery-filters button[aria-pressed="true"] {
-  color: var(--accent-text);
-  background: var(--accent);
-  border-color: var(--accent);
+  color: var(--on-solid);
+  background: var(--solid);
+  border-color: var(--solid);
 }
 
 .filter-meta {
@@ -1648,8 +1676,9 @@ address { font-style: normal; }
 }
 
 .related a {
+  color: var(--link);
   text-decoration: none;
-  border-bottom: 1px solid var(--accent);
+  border-bottom: 1px solid currentColor;
   font-size: var(--fs-sm);
 }
 
@@ -1718,7 +1747,7 @@ address { font-style: normal; }
 }
 
 .lightbox::backdrop {
-  background: rgba(9, 11, 14, 0.82);
+  background: rgba(15, 36, 55, 0.82);
 }
 
 .lightbox__frame {
@@ -2023,7 +2052,7 @@ select[aria-invalid="true"] {
     inset: 0;
     z-index: 45;
     border: 0;
-    background: rgba(9, 11, 14, 0.55);
+    background: rgba(15, 36, 55, 0.55);
   }
   .js .drawer-backdrop[hidden] { display: none; }
   .filter-bar { position: static; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -2062,4 +2091,80 @@ select[aria-invalid="true"] {
     height: 100%;
     transform: none;
   }
+}
+
+/* Small fixes that depend on rules above */
+.site-footer .footer-label {
+  color: var(--accent);
+}
+
+.visit-block img.catalogue-img {
+  object-fit: cover;
+}
+
+/* Phone and small tablet refinements */
+
+@media (max-width: 1023px) {
+  .intro__figure .catalogue-img {
+    height: auto;
+    min-height: 0;
+  }
+
+  .visit-block img {
+    height: 56vw;
+    min-height: 0;
+    max-height: 22rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .section { padding: 3.75rem 0; }
+
+  .intro__copy { order: -1; }
+
+  .reasons__list .reason,
+  .reasons__list .reason:nth-child(n) {
+    margin-top: 0;
+    padding: 1.5rem 0 1rem;
+  }
+
+  .reason span { margin-bottom: 0.75rem; }
+
+  .statement { min-height: 70vh; }
+
+  .statement__media img.catalogue-img {
+    filter: grayscale(0.6) brightness(0.6) blur(2px);
+  }
+
+  .page-hero { padding-top: 2.75rem; }
+
+  .feature,
+  .catalogue-card { padding: 1.75rem 0; }
+
+  .site-footer { padding-top: 3rem; }
+
+  .fine-print { padding-right: 4.5rem; }
+}
+
+@media (max-width: 560px) {
+  .hero__actions,
+  .catalogue-actions,
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn,
+  .catalogue-actions .btn,
+  .form-actions .btn,
+  .visit-copy .btn,
+  .mobile-menu .btn {
+    width: 100%;
+  }
+
+  .mobile-menu .btn { align-self: stretch; }
+
+  .hero__content { bottom: 16%; }
+
+  .filter-bar { align-items: center; }
 }
