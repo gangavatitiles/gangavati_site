@@ -17,7 +17,7 @@ window.GT = {
     "Shop No.6, New Poonam Regency CHS, MTNL Rd, nr. DCB BANK, Sai Baba Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107",
   social: {
     instagram: "https://www.instagram.com/gangavati_tilesmumbai",
-    facebook: ""
+    facebook: "https://www.facebook.com/share/1HMBx5BT1r/"
   },
   formEndpoint: "",
   catalogue: [
