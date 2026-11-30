@@ -169,7 +169,7 @@ def build_panels() -> str:
             <dl class="spec-list">
               <div><dt>Format</dt><dd>{c["size"]}</dd></div>
               <div><dt>Catalogue</dt><dd>{c["file"]}</dd></div>
-              <div><dt>Stock</dt><dd>Confirmed in person at the showroom</dd></div>
+              <div><dt>Stock</dt><dd>Confirm in person or on a call</dd></div>
             </dl>
             <div class="catalogue-actions">
               <a class="btn btn--primary" href="{c["pdf"]}" target="_blank" rel="noopener">Open catalogue</a>

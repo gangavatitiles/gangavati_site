@@ -3884,3 +3884,33 @@ body.is-locked .to-top {
   max-width: 72%;
   max-height: 58%;
 }
+
+/* About: company profile download beside the visit button */
+.profile-download {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn--download svg {
+  width: 18px;
+  height: 18px;
+  transition: translate 300ms var(--ease);
+}
+
+.btn--download small {
+  padding-left: 0.6rem;
+  border-left: 1px solid var(--border-strong);
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+}
+
+.btn--download:hover svg { translate: 0 3px; }
+.btn--download:hover small { color: inherit; }
+
+@media (max-width: 560px) {
+  .profile-download { flex-direction: column; }
+  .profile-download .btn { width: 100%; }
+}
