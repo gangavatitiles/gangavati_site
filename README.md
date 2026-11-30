@@ -107,7 +107,7 @@ The room scenes are renders from the manufacturer's catalogues. They are not pho
 
 ## Social links
 
-The footer shows Instagram, Facebook and LinkedIn icons. Put the profile addresses in `social` in `assets/js/config.js`. An icon with no address does nothing when clicked.
+The footer shows Instagram and Facebook icons. Put the profile addresses in `social` in `assets/js/config.js`. An icon with no address does nothing when clicked.
 
 ## Theme
 
