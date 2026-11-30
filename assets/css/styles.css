@@ -2813,3 +2813,62 @@ body.is-locked .to-top {
     background: linear-gradient(180deg, rgba(15, 36, 55, 0.2) 0%, rgba(15, 36, 55, 0.15) 30%, rgba(15, 36, 55, 0.8) 62%, rgba(15, 36, 55, 0.96) 100%);
   }
 }
+
+/* Page tops: instead of flat navy, slow drifting light over a tiled floor
+   that recedes to the horizon and glides towards the viewer. */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--navy-deep);
+}
+
+.page-hero::before,
+.page-hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.page-hero::before {
+  inset: -25%;
+  z-index: -2;
+  background:
+    radial-gradient(38rem 26rem at 22% 32%, rgba(27, 80, 128, 0.85), transparent 62%),
+    radial-gradient(28rem 20rem at 82% 22%, rgba(201, 169, 110, 0.24), transparent 62%),
+    radial-gradient(34rem 24rem at 68% 88%, rgba(116, 172, 217, 0.28), transparent 62%);
+  filter: blur(12px);
+}
+
+.page-hero::after {
+  left: -60%;
+  right: -60%;
+  bottom: -6%;
+  height: 150%;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(201, 169, 110, 0.7) 3px, transparent 3px),
+    linear-gradient(90deg, rgba(201, 169, 110, 0.7) 2px, transparent 2px);
+  background-size: 7rem 7rem;
+  transform: perspective(30rem) rotateX(58deg);
+  transform-origin: center bottom;
+  -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.55) 40%, transparent 78%);
+  mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.55) 40%, transparent 78%);
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-hero::before { animation: hero-light 22s ease-in-out infinite alternate; }
+  .page-hero::after { animation: hero-floor 9s linear infinite; }
+}
+
+@keyframes hero-light {
+  0% { transform: translate3d(-4%, -2%, 0) rotate(0deg) scale(1); }
+  50% { transform: translate3d(5%, 3%, 0) rotate(8deg) scale(1.08); }
+  100% { transform: translate3d(-2%, 5%, 0) rotate(-6deg) scale(1.04); }
+}
+
+@keyframes hero-floor {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 0 7rem, 0 7rem; }
+}
