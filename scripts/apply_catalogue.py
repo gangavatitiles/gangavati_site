@@ -85,8 +85,8 @@ def build_config_js() -> str:
 window.GT = {{
   name: "Gangavati Tiles",
   productionUrl: "https://www.gangavatitiles.com",
-  phoneDisplay: "093242 10777",
-  phoneTel: "+919324210777",
+  phoneDisplay: "+91 91673 43708",
+  phoneTel: "+919167343708",
   whatsapp: "919167343708",
   email: "aditya@gangavatitiles.co.in",
   hours: "",
