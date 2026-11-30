@@ -97,43 +97,59 @@
     <a class="btn btn--primary" href="/contact">Visit Showroom</a>
   </div>
   <main id="main">
-    <header class="page-hero">
-      <div class="wrap">
-        <p class="eyebrow">Collection</p>
-        <h1 id="collection-heading">Collection</h1>
-        <p class="lede" id="collection-lead">Open the catalogue PDF or enquire with the showroom for current availability.</p>
-        <script>
-          (function () {
-            var names = {
-              "3d": ["3D", "3D catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "book-match": ["Book Match", "Book Match catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "carving-matt": ["Carving Matt", "Carving Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "dc-4x2": ["DC 4×2", "DC 4×2 catalogue (Double charge 2×4). Open the PDF for shades; confirm stock at the showroom."],
-              "decor": ["Decor", "Decor catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "endless-1": ["Endless Vol. 1", "Endless Vol. 1 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "endless-2": ["Endless Vol. 2", "Endless Vol. 2 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "glame": ["Glame", "Glame catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "light-dark": ["Light / Dark", "Light / Dark catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "marble": ["Marble", "Marble catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "matt": ["Matt", "Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "paper-matt": ["Paper Matt", "Paper Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-              "rico": ["Rico", "Rico catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
-            };
-            var mode = document.documentElement.getAttribute("data-collection");
-            var heading = document.getElementById("collection-heading");
-            var lead = document.getElementById("collection-lead");
-            if (mode === "missing") {
-              heading.textContent = "Collection not found";
-              lead.textContent = "That collection is not listed on this site.";
-            } else if (names[mode]) {
-              heading.textContent = names[mode][0];
-              lead.textContent = names[mode][1];
-            } else {
-              heading.textContent = "All collections";
-              lead.textContent = "Every catalogue is listed below. Open one to view the PDF.";
-            }
-          })();
-        </script>
+    <header class="page-hero page-hero--split">
+      <div class="wrap page-hero__split">
+        <div>
+          <p class="eyebrow">Collection</p>
+          <h1 id="collection-heading">Collection</h1>
+          <p class="lede" id="collection-lead">Open the catalogue PDF or enquire with the showroom for current availability.</p>
+          <script>
+            (function () {
+              var names = {
+                "3d": ["3D", "3D catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "book-match": ["Book Match", "Book Match catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "carving-matt": ["Carving Matt", "Carving Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "dc-4x2": ["DC 4×2", "DC 4×2 catalogue (Double charge 2×4). Open the PDF for shades; confirm stock at the showroom."],
+                "decor": ["Decor", "Decor catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "endless-1": ["Endless Vol. 1", "Endless Vol. 1 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "endless-2": ["Endless Vol. 2", "Endless Vol. 2 catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "glame": ["Glame", "Glame catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "light-dark": ["Light / Dark", "Light / Dark catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "marble": ["Marble", "Marble catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "matt": ["Matt", "Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "paper-matt": ["Paper Matt", "Paper Matt catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+                "rico": ["Rico", "Rico catalogue (600×1200 mm). Open the PDF for shades; confirm stock at the showroom."],
+              };
+              var mode = document.documentElement.getAttribute("data-collection");
+              var heading = document.getElementById("collection-heading");
+              var lead = document.getElementById("collection-lead");
+              if (mode === "missing") {
+                heading.textContent = "Collection not found";
+                lead.textContent = "That collection is not listed on this site.";
+              } else if (names[mode]) {
+                heading.textContent = names[mode][0];
+                lead.textContent = names[mode][1];
+                document.addEventListener("DOMContentLoaded", function () {
+                  /* Use this collection's own room scenes in the page-top tiles. */
+                  var heroTiles = document.querySelectorAll(".page-hero__tile");
+                  var rooms = document.querySelectorAll('[id="' + mode + '"] .detail-media__grid--rooms img');
+                  [1, 0, 2].forEach(function (roomIndex, tileIndex) {
+                    var room = rooms[roomIndex];
+                    if (room && heroTiles[tileIndex]) heroTiles[tileIndex].src = room.getAttribute("src").replace("-1600.webp", "-800.webp");
+                  });
+                });
+              } else {
+                heading.textContent = "All collections";
+                lead.textContent = "Every catalogue is listed below. Open one to view the PDF.";
+              }
+            })();
+          </script>
+        </div>
+        <div class="page-hero__art" aria-hidden="true">
+          <img class="page-hero__tile page-hero__tile--1" src="/assets/images/collections/book-match/room-01-800.webp" alt="" data-img="art-book-match" loading="eager">
+          <img class="page-hero__tile page-hero__tile--2" src="/assets/images/collections/glame/room-01-800.webp" alt="" data-img="art-glame" loading="eager">
+          <img class="page-hero__tile page-hero__tile--3" src="/assets/images/collections/marble/room-01-800.webp" alt="" data-img="art-marble" loading="eager">
+        </div>
       </div>
     </header>
 

@@ -107,10 +107,7 @@
         matches(card.getAttribute("data-finishes"), state.finish) &&
         matches(card.getAttribute("data-colours"), state.colour);
       card.hidden = !show;
-      if (show) {
-        card.classList.toggle("is-flip", visible % 2 === 1);
-        visible += 1;
-      }
+      if (show) visible += 1;
     });
     if (count) count.textContent = visible === 1 ? "1 collection" : visible + " collections";
     if (empty) empty.hidden = visible !== 0;

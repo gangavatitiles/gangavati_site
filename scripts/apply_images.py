@@ -25,8 +25,16 @@ def read(name):
     return (ROOT / name).read_text(encoding="utf-8")
 
 
+def hero_art(text):
+    """Point the three page-top tiles at the current cover of the collection they name."""
+    def swap(match):
+        slug = re.search(r'data-img="art-([^"]+)"', match.group(0)).group(1)
+        return re.sub(r'src="[^"]*"', 'src="' + COLLECTIONS[slug]["cover"]["src"] + '-800.webp"', match.group(0))
+    return re.sub(r'<img class="page-hero__tile[^>]*>', swap, text)
+
+
 def write(name, text):
-    (ROOT / name).write_bytes(text.encode("utf-8"))
+    (ROOT / name).write_bytes(hero_art(text).encode("utf-8"))
 
 
 def img(rec, sizes, alt, slot=None, cls=None, eager=False):
@@ -57,7 +65,7 @@ def replace_slots(text, slots):
 
     def swap(match):
         tag = match.group(0)
-        if not MANAGED.search(tag):
+        if not MANAGED.search(tag) or 'data-img="art-' in tag:
             return tag
         named = re.search(r'data-img="([^"]+)"', tag)
         if named:
@@ -118,7 +126,7 @@ def collections():
         block = match.group(0)
         slug = re.search(r'href="/collections/([^"]+)"', block).group(1)
         rec = COLLECTIONS[slug]["cover"]
-        return IMG_TAG.sub(lambda m: img(rec, "(min-width: 1024px) 58vw, 100vw", f"{NAMES[slug]} tiles in a room",
+        return IMG_TAG.sub(lambda m: img(rec, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw", f"{NAMES[slug]} tiles in a room",
                                          slot=f"cover-{slug}"), block, count=1)
 
     text = re.sub(r'<a class="catalogue-card__media[^>]*>.*?</a>', card, text, flags=re.S)
@@ -201,8 +209,13 @@ def about():
     write("about.html", text)
 
 
+def contact():
+    write("contact.html", read("contact.html"))
+
+
 if __name__ == "__main__":
     home()
+    contact()
     collections()
     collection()
     inspiration()
