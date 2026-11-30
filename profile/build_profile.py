@@ -21,7 +21,7 @@ EMAIL = "aditya@gangavatitiles.co.in"
 INSTAGRAM = "@gangavati_tilesmumbai"
 SHOWROOM = "Shop No.6, New Poonam Regency CHS, MTNL Rd, nr. DCB Bank, Sai Baba Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107"
 HEAD_OFFICE = "Near Sunheart Display, Commercial Plot No. 1, NH 27, Dhuva, Morbi - 363621, Gujarat, India"
-LOGO = "../assets/images/logo.png"
+LOGO = "../assets/images/logo-light.png"
 COVER_PHOTO = "../assets/images/collections/glame/room-01-800.webp"
 BACK_PHOTO = "../assets/images/collections/marble/room-01-800.webp"
 
@@ -73,7 +73,7 @@ p { margin: 0; line-height: 1.65; font-size: 10.5pt; color: var(--muted); }
 .navy p { color: #b9c9d8; }
 .navy .eyebrow { color: var(--gold); }
 .navy .eyebrow::before { background: var(--gold); }
-.logo { display: block; filter: brightness(0) invert(0.94) sepia(0.12); }
+.logo { display: block; }
 .gap { margin-top: 0.42in; }
 .lead { margin-top: 12pt; font-size: 11pt; color: var(--text); }
 

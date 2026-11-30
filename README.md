@@ -50,9 +50,13 @@ WhatsApp enquiry links turn on only when `whatsapp` contains digits.
 
 ## Replace the logo
 
-`assets/images/logo.png` is the supplied artwork with the original black field removed. The file itself is still the blue mark; the stylesheet displays it in ivory on the dark site with a CSS filter (`.logo img, .footer-logo`). Remove that filter if you supply a logo already drawn for dark backgrounds.
+The logo is two-colour: blue (or white on dark backgrounds) with a gold bottom bar and a gold "TILES".
 
-Replace that file with a transparent PNG of the same name, or change the `src` on every `.logo img` and `.footer-logo`. Favicon files are `favicon.png` and `assets/images/apple-touch-icon.png`.
+- `assets/images/logo-light.png` is white and gold, for the navy header, footer and company profile.
+- `assets/images/logo-colour.png` is blue and gold, for light backgrounds.
+- `assets/images/logo.png` is the earlier single-colour blue file the other two were made from.
+
+To replace it, supply transparent PNGs with the same names. Favicon files are `favicon.png` and `assets/images/apple-touch-icon.png`.
 
 ## Replace imagery
 

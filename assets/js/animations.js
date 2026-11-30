@@ -33,30 +33,55 @@
   }
 
   function initCounters() {
-    /* Numbers such as "2500+" count up from zero when they scroll into view. */
+    /* Rolling counter: every digit of a figure such as "2500+" is a reel of 0-9
+       that spins to its number when the figure scrolls into view. */
     var items = document.querySelectorAll("[data-count]");
-    if (!items.length || !("IntersectionObserver" in window)) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!items.length) return;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) return;
+
+    Array.prototype.forEach.call(items, function (el) {
+      var text = el.textContent.trim();
+      el.setAttribute("aria-label", text);
+      el.textContent = "";
+      el.classList.add("roll");
+      var index = 0;
+      text.split("").forEach(function (ch) {
+        if (/\d/.test(ch)) {
+          var win = document.createElement("span");
+          win.className = "roll__window";
+          win.setAttribute("aria-hidden", "true");
+          var reel = document.createElement("span");
+          reel.className = "roll__reel";
+          reel.setAttribute("data-digit", ch);
+          reel.style.transitionDelay = (index * 90) + "ms";
+          for (var n = 0; n <= 9; n += 1) {
+            var d = document.createElement("span");
+            d.textContent = String(n);
+            reel.appendChild(d);
+          }
+          win.appendChild(reel);
+          el.appendChild(win);
+          index += 1;
+        } else {
+          var s = document.createElement("span");
+          s.className = "roll__static";
+          s.setAttribute("aria-hidden", "true");
+          s.textContent = ch;
+          el.appendChild(s);
+        }
+      });
+    });
+
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         observer.unobserve(entry.target);
-        var el = entry.target;
-        var match = /^(\d+)(.*)$/.exec(el.textContent.trim());
-        if (!match) return;
-        var target = parseInt(match[1], 10);
-        var suffix = match[2];
-        var start = null;
-        function step(now) {
-          if (start === null) start = now;
-          var progress = Math.min(1, (now - start) / 1400);
-          var eased = 1 - Math.pow(1 - progress, 3);
-          el.textContent = Math.round(target * eased) + suffix;
-          if (progress < 1) window.requestAnimationFrame(step);
-        }
-        window.requestAnimationFrame(step);
+        Array.prototype.forEach.call(entry.target.querySelectorAll(".roll__reel"), function (reel) {
+          reel.style.transform = "translateY(-" + (parseInt(reel.getAttribute("data-digit"), 10) * 10) + "%)";
+        });
       });
-    }, { threshold: 0.6 });
+    }, { threshold: 0.5 });
     Array.prototype.forEach.call(items, function (el) { observer.observe(el); });
   }
 
