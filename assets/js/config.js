@@ -19,124 +19,125 @@ window.GT = {
     instagram: "https://www.instagram.com/gangavati_tilesmumbai",
     facebook: "https://www.facebook.com/share/1HMBx5BT1r/"
   },
-  formEndpoint: "",
+  /* Form-to-email service: enquiries are delivered to the showroom inbox. */
+  formEndpoint: "https://formsubmit.co/ajax/aditya@gangavatitiles.co.in",
   catalogue: [
     {
       id: "3d",
       name: "3D",
       pdf: "/assets/tiles_collections/3D.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige"]
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
     },
     {
       id: "book-match",
       name: "Book Match",
       pdf: "/assets/tiles_collections/BookMatch.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["white", "grey"]
+      uses: ["floor", "wall", "feature"],
+      looks: ["marble", "patterned"],
+      finish: "glossy"
     },
     {
       id: "carving-matt",
       name: "Carving Matt",
       pdf: "/assets/tiles_collections/CarvingMatt.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["matte"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall"],
+      looks: ["marble", "plain"],
+      finish: "matt"
     },
     {
       id: "dc-4x2",
       name: "DC 4×2",
       pdf: "/assets/tiles_collections/DC%204x2.pdf",
       size: "Double charge 2×4",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor"],
+      looks: ["plain"],
+      finish: "glossy"
     },
     {
       id: "decor",
       name: "Decor",
       pdf: "/assets/tiles_collections/Decor%20.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige"]
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
     },
     {
       id: "endless-1",
       name: "Endless Vol. 1",
       pdf: "/assets/tiles_collections/Endless%201.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall"],
+      looks: ["marble", "plain"],
+      finish: "glossy"
     },
     {
       id: "endless-2",
       name: "Endless Vol. 2",
       pdf: "/assets/tiles_collections/Endless%202.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall"],
+      looks: ["marble"],
+      finish: "glossy"
     },
     {
       id: "glame",
       name: "Glame",
       pdf: "/assets/tiles_collections/Glame.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall", "feature"],
+      looks: ["marble", "patterned"],
+      finish: "glossy"
     },
     {
       id: "light-dark",
       name: "Light / Dark",
       pdf: "/assets/tiles_collections/LightDark.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["white", "grey"]
+      uses: ["floor", "wall"],
+      looks: ["marble"],
+      finish: "glossy"
     },
     {
       id: "marble",
       name: "Marble",
       pdf: "/assets/tiles_collections/Marble.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["white", "grey", "beige", "brown"]
+      uses: ["floor", "wall"],
+      looks: ["marble"],
+      finish: "glossy"
     },
     {
       id: "matt",
       name: "Matt",
       pdf: "/assets/tiles_collections/Matt.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["matte"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall"],
+      looks: ["plain", "wood"],
+      finish: "matt"
     },
     {
       id: "paper-matt",
       name: "Paper Matt",
       pdf: "/assets/tiles_collections/PaperMatt.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["matte"],
-      colours: ["grey", "beige", "white"]
+      uses: ["floor", "wall"],
+      looks: ["marble", "plain"],
+      finish: "matt"
     },
     {
       id: "rico",
       name: "Rico",
       pdf: "/assets/tiles_collections/Rico.pdf",
       size: "600×1200 mm",
-      spaces: ["living", "bathroom", "kitchen", "commercial"],
-      finishes: ["polished"],
-      colours: ["grey", "beige"]
+      uses: ["floor", "wall", "feature"],
+      looks: ["marble", "patterned"],
+      finish: "glossy"
     }
   ]
 };

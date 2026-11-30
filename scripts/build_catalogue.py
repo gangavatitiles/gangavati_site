@@ -173,25 +173,149 @@ def parse_page_specs(text: str) -> dict:
     return {"sample": sample, "finish": finish, "blurb": blurb.strip()}
 
 
-def finishes_for(slug: str, name: str) -> list[str]:
-    key = (slug + " " + name).lower()
-    if "matt" in key and "glame" not in key:
-        return ["matte"]
-    if "carving" in key:
-        return ["matte"]
-    return ["polished"]
-
-
-def colours_for(slug: str) -> list[str]:
-    if slug in ("light-dark", "book-match"):
-        return ["white", "grey"]
-    if slug in ("rico", "decor", "3d"):
-        return ["grey", "beige"]
-    return ["grey", "beige", "white"]
-
-
-def spaces_default() -> list[str]:
-    return ["living", "bathroom", "kitchen", "commercial"]
+# What each catalogue holds: where it goes, how it looks, and its finish.
+TAGS = {
+    "3d": [
+        [
+            "wall",
+            "feature"
+        ],
+        [
+            "patterned"
+        ],
+        "glossy"
+    ],
+    "book-match": [
+        [
+            "floor",
+            "wall",
+            "feature"
+        ],
+        [
+            "marble",
+            "patterned"
+        ],
+        "glossy"
+    ],
+    "carving-matt": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble",
+            "plain"
+        ],
+        "matt"
+    ],
+    "dc-4x2": [
+        [
+            "floor"
+        ],
+        [
+            "plain"
+        ],
+        "glossy"
+    ],
+    "decor": [
+        [
+            "wall",
+            "feature"
+        ],
+        [
+            "patterned"
+        ],
+        "glossy"
+    ],
+    "endless-1": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble",
+            "plain"
+        ],
+        "glossy"
+    ],
+    "endless-2": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble"
+        ],
+        "glossy"
+    ],
+    "glame": [
+        [
+            "floor",
+            "wall",
+            "feature"
+        ],
+        [
+            "marble",
+            "patterned"
+        ],
+        "glossy"
+    ],
+    "light-dark": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble"
+        ],
+        "glossy"
+    ],
+    "marble": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble"
+        ],
+        "glossy"
+    ],
+    "matt": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "plain",
+            "wood"
+        ],
+        "matt"
+    ],
+    "paper-matt": [
+        [
+            "floor",
+            "wall"
+        ],
+        [
+            "marble",
+            "plain"
+        ],
+        "matt"
+    ],
+    "rico": [
+        [
+            "floor",
+            "wall",
+            "feature"
+        ],
+        [
+            "marble",
+            "patterned"
+        ],
+        "glossy"
+    ]
+}
+DEFAULT_TAGS = [["floor", "wall"], ["plain"], "glossy"]
 
 
 def main():
@@ -223,9 +347,9 @@ def main():
                 "pdf": rel_pdf,
                 "file": pdf.name,
                 "size": meta["size"],
-                "spaces": spaces_default(),
-                "finishes": finishes_for(slug, name),
-                "colours": colours_for(slug),
+                "uses": TAGS.get(slug, DEFAULT_TAGS)[0],
+                "looks": TAGS.get(slug, DEFAULT_TAGS)[1],
+                "finish": TAGS.get(slug, DEFAULT_TAGS)[2],
                 "cover_w": cover_w,
                 "cover_h": cover_h,
                 "preview_pages": preview_pages,

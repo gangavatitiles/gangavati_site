@@ -212,7 +212,6 @@
     var endpoint = (window.GT.formEndpoint || "").trim();
     var submit = form.querySelector("[type='submit']");
 
-    if (endpoint && note) note.hidden = true;
 
     function fieldError(input, message) {
       var slot = document.getElementById(input.getAttribute("aria-describedby"));
@@ -272,30 +271,47 @@
       fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(payload)
+        body: JSON.stringify({
+          _subject: "Website enquiry from " + payload.name,
+          _template: "table",
+          _captcha: "false",
+          _honey: data.get("_honey") || "",
+          Name: payload.name,
+          Phone: payload.phone,
+          Email: payload.email,
+          Interest: payload.interest,
+          Message: payload.message
+        })
       }).then(function (response) {
         if (!response.ok) throw new Error("Request failed");
+        return response.json().catch(function () { return {}; });
+      }).then(function (result) {
+        if (result && String(result.success) === "false") throw new Error("Request refused");
         if (status) {
           status.hidden = false;
-          status.innerHTML = "<h2>Message received</h2><p>The showroom has received your enquiry.</p>";
+          status.innerHTML = "<h2>Enquiry sent</h2><p>Thank you, " + escapeHtml(payload.name) +
+            ". Your enquiry has been emailed to the showroom and we will call you back.</p>";
+          status.scrollIntoView({ block: "center" });
         }
         form.reset();
       }).catch(function () {
-        if (status) {
-          status.hidden = false;
-          status.innerHTML = "<h2>The message could not be sent</h2><p>Please call or WhatsApp the showroom instead.</p>";
-        }
-        showOfflineResult(payload);
+        showOfflineResult(payload, true);
       }).finally(function () {
         if (submit) {
           submit.removeAttribute("aria-busy");
           submit.disabled = false;
-          submit.textContent = submit.dataset.label || "Prepare enquiry";
+          submit.textContent = submit.dataset.label || "Send enquiry";
         }
       });
     });
 
-    function showOfflineResult(payload) {
+    function escapeHtml(text) {
+      return String(text).replace(/[&<>"']/g, function (ch) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+      });
+    }
+
+    function showOfflineResult(payload, failed) {
       if (!status) return;
       var lines = [
         "Hello Gangavati Tiles, I would like to enquire.",
@@ -320,8 +336,8 @@
       }
       status.hidden = false;
       status.innerHTML =
-        "<h2>Your enquiry is ready</h2>" +
-        "<p>Choose how to send it. Nothing has been sent yet." +
+        (failed ? "<h2>We could not send it automatically</h2>" : "<h2>Your enquiry is ready</h2>") +
+        "<p>" + (failed ? "Please send it one of these ways instead." : "Choose how to send it. Nothing has been sent yet.") +
         (email ? " Email goes to " + email + "." : "") + "</p>" +
         '<div class="form-actions">' + buttons + "</div>" +
         '<p><a href="tel:' + window.GT.phoneTel + '">Or call ' + window.GT.phoneDisplay + "</a></p>";

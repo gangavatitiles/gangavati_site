@@ -201,7 +201,9 @@ def inspiration():
 
 def about():
     text = read("about.html")
+    serve = next(r for r in SITE["spaces"] if r["space"] == "commercial")
     slots = {"about-band": (SITE["spaces"][0], room_alt(SITE["spaces"][0], "living room")),
+             "serve": (serve, ""),
              "about": (SITE["about"], room_alt(SITE["about"], "living room"))}
     text = re.sub(r'<img src="/assets/images/about-interior[^>]*>',
                   lambda m: img(SITE["about"], "(min-width: 1024px) 52vw, 100vw", slots["about"][1], slot="about"), text)

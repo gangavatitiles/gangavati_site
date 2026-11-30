@@ -30,11 +30,13 @@
   var panel = document.querySelector("[data-filter-panel]");
   var openButton = document.querySelector("[data-filter-open]");
   var backdrop = document.querySelector("[data-filter-backdrop]");
-  var state = { space: "all", finish: "all", colour: "all" };
+  var state = { use: "all", look: "all", finish: "all" };
+  var query = "";
+  var searchBox = root.querySelector("[data-search]");
   var labels = {
-    space: "Space",
-    finish: "Finish",
-    colour: "Colour"
+    use: "Tiling",
+    look: "Look",
+    finish: "Finish"
   };
 
   function known(group, value) {
@@ -43,10 +45,12 @@
 
   function readUrl() {
     var params = new URLSearchParams(window.location.search);
-    ["space", "finish", "colour"].forEach(function (key) {
+    Object.keys(state).forEach(function (key) {
       var value = params.get(key);
       if (value && known(key, value)) state[key] = value;
     });
+    query = (params.get("q") || "").trim().toLowerCase();
+    if (searchBox) searchBox.value = params.get("q") || "";
   }
 
   function writeUrl() {
@@ -54,8 +58,9 @@
     Object.keys(state).forEach(function (key) {
       if (state[key] !== "all") params.set(key, state[key]);
     });
-    var query = params.toString();
-    var next = window.location.pathname + (query ? "?" + query : "");
+    if (query) params.set("q", query);
+    var search = params.toString();
+    var next = window.location.pathname + (search ? "?" + search : "");
     window.history.pushState({ filters: state }, "", next);
   }
 
@@ -71,7 +76,8 @@
       if (state[key] === "all") return;
       var chip = document.createElement("span");
       chip.className = "chip";
-      var name = state[key].replace(/-/g, " ");
+      var pressed = root.querySelector('[data-filter="' + key + '"] [data-value="' + state[key] + '"]');
+      var name = pressed ? pressed.textContent : state[key];
       chip.appendChild(document.createTextNode(labels[key] + ": " + name));
       var button = document.createElement("button");
       button.type = "button";
@@ -94,7 +100,7 @@
         button.setAttribute("aria-pressed", on ? "true" : "false");
       });
     });
-    var active = Object.keys(state).filter(function (key) { return state[key] !== "all"; }).length;
+    var active = Object.keys(state).filter(function (key) { return state[key] !== "all"; }).length + (query ? 1 : 0);
     if (openButton) {
       openButton.textContent = active ? "Filters (" + active + ")" : "Filters";
     }
@@ -103,9 +109,10 @@
   function apply(push) {
     var visible = 0;
     cards.forEach(function (card) {
-      var show = matches(card.getAttribute("data-spaces"), state.space) &&
-        matches(card.getAttribute("data-finishes"), state.finish) &&
-        matches(card.getAttribute("data-colours"), state.colour);
+      var show = matches(card.getAttribute("data-use"), state.use) &&
+        matches(card.getAttribute("data-look"), state.look) &&
+        matches(card.getAttribute("data-finish"), state.finish) &&
+        (!query || (card.getAttribute("data-name") || "").indexOf(query) !== -1);
       card.hidden = !show;
       if (show) visible += 1;
     });
@@ -132,17 +139,27 @@
   var resetButtons = document.querySelectorAll("[data-reset-filters]");
   Array.prototype.forEach.call(resetButtons, function (button) {
     button.addEventListener("click", function () {
-      state.space = "all";
+      state.use = "all";
+      state.look = "all";
       state.finish = "all";
-      state.colour = "all";
+      query = "";
+      if (searchBox) searchBox.value = "";
       apply(true);
     });
   });
 
+  if (searchBox) {
+    searchBox.addEventListener("input", function () {
+      query = searchBox.value.trim().toLowerCase();
+      apply(false);
+    });
+    searchBox.addEventListener("change", function () { writeUrl(); });
+  }
+
   window.addEventListener("popstate", function () {
-    state.space = "all";
+    state.use = "all";
+    state.look = "all";
     state.finish = "all";
-    state.colour = "all";
     readUrl();
     apply(false);
   });

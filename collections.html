@@ -82,34 +82,38 @@
               <p id="filter-title" class="footer-label" style="margin:0;">Filters</p>
               <button type="button" class="btn btn--line filter-close" data-close-filters>Close</button>
             </div>
-            <div class="filter-group" data-filter="space">
-              <p id="label-space">Space</p>
-              <div role="group" aria-labelledby="label-space">
+            <div class="filter-group filter-search">
+              <label for="collection-search">Find a collection</label>
+              <span class="filter-search__box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <input id="collection-search" type="search" placeholder="Name, e.g. Marble" autocomplete="off" data-search>
+              </span>
+            </div>
+            <div class="filter-group" data-filter="use">
+              <p id="label-use">I am tiling a</p>
+              <div role="group" aria-labelledby="label-use">
+                <button type="button" data-value="all" aria-pressed="true">Anything</button>
+                <button type="button" data-value="floor" aria-pressed="false">Floor</button>
+                <button type="button" data-value="wall" aria-pressed="false">Wall</button>
+                <button type="button" data-value="feature" aria-pressed="false">Feature wall</button>
+              </div>
+            </div>
+            <div class="filter-group" data-filter="look">
+              <p id="label-look">Look</p>
+              <div role="group" aria-labelledby="label-look">
                 <button type="button" data-value="all" aria-pressed="true">All</button>
-                <button type="button" data-value="living" aria-pressed="false">Living</button>
-                <button type="button" data-value="bathroom" aria-pressed="false">Bathroom</button>
-                <button type="button" data-value="kitchen" aria-pressed="false">Kitchen</button>
-                <button type="button" data-value="outdoor" aria-pressed="false">Outdoor</button>
-                <button type="button" data-value="commercial" aria-pressed="false">Commercial</button>
+                <button type="button" data-value="marble" aria-pressed="false">Marble</button>
+                <button type="button" data-value="plain" aria-pressed="false">Plain and stone</button>
+                <button type="button" data-value="patterned" aria-pressed="false">Patterned</button>
+                <button type="button" data-value="wood" aria-pressed="false">Wood</button>
               </div>
             </div>
             <div class="filter-group" data-filter="finish">
               <p id="label-finish">Finish</p>
               <div role="group" aria-labelledby="label-finish">
                 <button type="button" data-value="all" aria-pressed="true">All</button>
-                <button type="button" data-value="polished" aria-pressed="false">Polished</button>
-                <button type="button" data-value="honed" aria-pressed="false">Honed</button>
-                <button type="button" data-value="matte" aria-pressed="false">Matte</button>
-              </div>
-            </div>
-            <div class="filter-group" data-filter="colour">
-              <p id="label-colour">Colour</p>
-              <div role="group" aria-labelledby="label-colour">
-                <button type="button" data-value="all" aria-pressed="true">All</button>
-                <button type="button" data-value="white" aria-pressed="false">White</button>
-                <button type="button" data-value="grey" aria-pressed="false">Grey</button>
-                <button type="button" data-value="beige" aria-pressed="false">Beige</button>
-                <button type="button" data-value="brown" aria-pressed="false">Brown</button>
+                <button type="button" data-value="glossy" aria-pressed="false">Glossy</button>
+                <button type="button" data-value="matt" aria-pressed="false">Matt</button>
               </div>
             </div>
             <button type="button" class="reset-filters" data-reset-filters>Reset filters</button>
@@ -120,157 +124,157 @@
         </div>
         <div class="filter-chips" data-chips aria-live="polite"></div>
         <div class="catalogue">
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige">
+          <article class="catalogue-card" data-collection-card data-name="3d" data-use="wall feature" data-look="patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/3d" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/3d/room-01-1600.webp" srcset="/assets/images/collections/3d/room-01-800.webp 800w, /assets/images/collections/3d/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="3D tiles in a room" data-img="cover-3d" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
                 <h2><a href="/collections/3d">3D</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="white grey">
+          <article class="catalogue-card" data-collection-card data-name="book match" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/book-match" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/book-match/room-01-1600.webp" srcset="/assets/images/collections/book-match/room-01-800.webp 800w, /assets/images/collections/book-match/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Book Match tiles in a room" data-img="cover-book-match" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look · Patterned</span><span>Glossy</span></p>
                 <h2><a href="/collections/book-match">Book Match</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="matte" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="carving matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/carving-matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/carving-matt/room-01-1600.webp" srcset="/assets/images/collections/carving-matt/room-01-800.webp 800w, /assets/images/collections/carving-matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Carving Matt tiles in a room" data-img="cover-carving-matt" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Matte</span></p>
+                <p class="meta-row"><span>Marble look · Plain and stone</span><span>Matt</span></p>
                 <h2><a href="/collections/carving-matt">Carving Matt</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="dc 4×2" data-use="floor" data-look="plain" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/dc-4x2" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/dc-4x2/room-01-1600.webp" srcset="/assets/images/collections/dc-4x2/room-01-800.webp 800w, /assets/images/collections/dc-4x2/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="907" alt="DC 4×2 tiles in a room" data-img="cover-dc-4x2" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>Double charge 2×4</span><span>Polished</span></p>
+                <p class="meta-row"><span>Plain and stone</span><span>Glossy</span></p>
                 <h2><a href="/collections/dc-4x2">DC 4×2</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige">
+          <article class="catalogue-card" data-collection-card data-name="decor" data-use="wall feature" data-look="patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/decor" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/decor/room-01-1600.webp" srcset="/assets/images/collections/decor/room-01-800.webp 800w, /assets/images/collections/decor/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Decor tiles in a room" data-img="cover-decor" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
                 <h2><a href="/collections/decor">Decor</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="endless vol. 1" data-use="floor wall" data-look="marble plain" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/endless-1" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/endless-1/room-01-1600.webp" srcset="/assets/images/collections/endless-1/room-01-800.webp 800w, /assets/images/collections/endless-1/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Endless Vol. 1 tiles in a room" data-img="cover-endless-1" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look · Plain and stone</span><span>Glossy</span></p>
                 <h2><a href="/collections/endless-1">Endless Vol. 1</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="endless vol. 2" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/endless-2" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/endless-2/room-01-1600.webp" srcset="/assets/images/collections/endless-2/room-01-800.webp 800w, /assets/images/collections/endless-2/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Endless Vol. 2 tiles in a room" data-img="cover-endless-2" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
                 <h2><a href="/collections/endless-2">Endless Vol. 2</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="glame" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/glame" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/glame/room-01-1600.webp" srcset="/assets/images/collections/glame/room-01-800.webp 800w, /assets/images/collections/glame/room-01-1600.webp 1600w, /assets/images/collections/glame/room-01-2400.webp 2400w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="2400" height="1645" alt="Glame tiles in a room" data-img="cover-glame" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look · Patterned</span><span>Glossy</span></p>
                 <h2><a href="/collections/glame">Glame</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="white grey">
+          <article class="catalogue-card" data-collection-card data-name="light / dark" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/light-dark" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/light-dark/room-01-1600.webp" srcset="/assets/images/collections/light-dark/room-01-800.webp 800w, /assets/images/collections/light-dark/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Light / Dark tiles in a room" data-img="cover-light-dark" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
                 <h2><a href="/collections/light-dark">Light / Dark</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="white grey beige brown">
+          <article class="catalogue-card" data-collection-card data-name="marble" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/marble" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/marble/room-01-1600.webp" srcset="/assets/images/collections/marble/room-01-800.webp 800w, /assets/images/collections/marble/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1094" alt="Marble tiles in a room" data-img="cover-marble" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
                 <h2><a href="/collections/marble">Marble</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="matte" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="matt" data-use="floor wall" data-look="plain wood" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/matt/room-01-1600.webp" srcset="/assets/images/collections/matt/room-01-800.webp 800w, /assets/images/collections/matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Matt tiles in a room" data-img="cover-matt" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Matte</span></p>
+                <p class="meta-row"><span>Plain and stone · Wood look</span><span>Matt</span></p>
                 <h2><a href="/collections/matt">Matt</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="matte" data-colours="grey beige white">
+          <article class="catalogue-card" data-collection-card data-name="paper matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/paper-matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/paper-matt/room-01-1600.webp" srcset="/assets/images/collections/paper-matt/room-01-800.webp 800w, /assets/images/collections/paper-matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="Paper Matt tiles in a room" data-img="cover-paper-matt" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Matte</span></p>
+                <p class="meta-row"><span>Marble look · Plain and stone</span><span>Matt</span></p>
                 <h2><a href="/collections/paper-matt">Paper Matt</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-spaces="living bathroom kitchen commercial" data-finishes="polished" data-colours="grey beige">
+          <article class="catalogue-card" data-collection-card data-name="rico" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/rico" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/rico/room-01-1600.webp" srcset="/assets/images/collections/rico/room-01-800.webp 800w, /assets/images/collections/rico/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="Rico tiles in a room" data-img="cover-rico" loading="lazy">
             </a>
             <div class="catalogue-card__body">
               <div>
-                <p class="meta-row"><span>600×1200 mm</span><span>Polished</span></p>
+                <p class="meta-row"><span>Marble look · Patterned</span><span>Glossy</span></p>
                 <h2><a href="/collections/rico">Rico</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
@@ -278,7 +282,7 @@
           </article>
                 <div class="empty-state" data-empty hidden>
           <h2>No collections match</h2>
-          <p class="lede" style="margin-inline:auto;">Try a different space, finish, or colour, or clear the filters.</p>
+          <p class="lede" style="margin-inline:auto;">Try a different name, look or finish, or clear the filters.</p>
           <button type="button" class="btn btn--line" data-reset-filters style="margin-top:1rem;">Reset filters</button>
         </div>
       </div>
@@ -298,6 +302,7 @@
     <div class="wrap footer-grid">
       <div class="footer-brand">
         <img class="footer-logo" src="/assets/images/logo-light.png" alt="Gangavati Tiles" width="927" height="446">
+        <p class="footer-tagline">&ldquo;Amari tile, tamari style&rdquo;</p>
         <p>Manufacturer and retailer of wall, floor, vitrified, elevation and bathroom tiles, and sinks.</p>
         <ul class="social-list" aria-label="Social media">
           <li><a class="social-link" href="https://www.instagram.com/gangavati_tilesmumbai" data-social="instagram" aria-label="Gangavati Tiles on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></li>

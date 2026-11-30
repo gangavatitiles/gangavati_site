@@ -76,9 +76,9 @@ def build_config_js() -> str:
           f'      name: "{c["name"]}",\n'
           f'      pdf: "{c["pdf"]}",\n'
           f'      size: "{c["size"]}",\n'
-          f'      spaces: {json.dumps(c["spaces"])},\n'
-          f'      finishes: {json.dumps(c["finishes"])},\n'
-          f'      colours: {json.dumps(c["colours"])}\n'
+          f'      uses: {json.dumps(c["uses"])},\n'
+          f'      looks: {json.dumps(c["looks"])},\n'
+          f'      finish: "{c["finish"]}"\n'
           "    }"
       )
   return f"""/* Shared business settings and showroom catalogue */
@@ -99,7 +99,8 @@ window.GT = {{
   mapsQuery:
     "Shop No.6, New Poonam Regency CHS, MTNL Rd, nr. DCB BANK, Sai Baba Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107",
   social: {{ instagram: "https://www.instagram.com/gangavati_tilesmumbai", facebook: "https://www.facebook.com/share/1HMBx5BT1r/" }},
-  formEndpoint: "",
+  /* Form-to-email service: enquiries are delivered to the showroom inbox. */
+  formEndpoint: "https://formsubmit.co/ajax/aditya@gangavatitiles.co.in",
   catalogue: [
 {",\n".join(catalog)}
   ]
@@ -124,12 +125,11 @@ def build_catalogue_cards() -> str:
     parts = []
     for i, c in enumerate(DATA):
         flip = ' is-flip' if i % 2 else ""
-        spaces = " ".join(c["spaces"])
-        finishes = " ".join(c["finishes"])
-        colours = " ".join(c["colours"])
+        uses = " ".join(c["uses"])
+        looks = " ".join(c["looks"])
         alt = f'{c["name"]} catalogue cover'
         parts.append(
-            f"""          <article class="catalogue-card{flip}" data-collection-card data-spaces="{spaces}" data-finishes="{finishes}" data-colours="{colours}">
+            f"""          <article class="catalogue-card{flip}" data-collection-card data-name="{c["name"].lower()}" data-use="{uses}" data-look="{looks}" data-finish="{c["finish"]}">
             <a class="catalogue-card__media media-zoom" href="/collections/{c["id"]}">
               {img(c["id"], alt, "(min-width: 800px) 58vw, 100vw", lazy=True)}
             </a>
