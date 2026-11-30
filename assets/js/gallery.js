@@ -28,7 +28,7 @@
       var cap = current.parentElement && current.parentElement.querySelector("figcaption");
       text = cap ? cap.textContent.trim() : (source ? source.alt : "");
     }
-    image.src = source ? source.currentSrc || source.src : "";
+    image.src = current.getAttribute("data-full") || (source ? source.currentSrc || source.src : "");
     image.alt = source ? source.alt : "";
     if (caption) caption.textContent = text;
   }

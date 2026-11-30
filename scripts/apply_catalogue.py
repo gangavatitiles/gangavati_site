@@ -62,7 +62,7 @@ def wa_text(name: str) -> str:
     from urllib.parse import quote
 
     return (
-        "https://wa.me/919324210777?text="
+        "https://wa.me/919167343708?text="
         + quote(f"Hello Gangavati Tiles, I would like to enquire about the {name} collection.")
     )
 
@@ -87,7 +87,7 @@ window.GT = {{
   productionUrl: "https://www.gangavatitiles.com",
   phoneDisplay: "093242 10777",
   phoneTel: "+919324210777",
-  whatsapp: "919324210777",
+  whatsapp: "919167343708",
   email: "",
   hours: "",
   hoursLabel: "Opening hours to be confirmed",
@@ -98,7 +98,7 @@ window.GT = {{
   ],
   mapsQuery:
     "Shop No.6, New Poonam Regency CHS, MTNL Rd, nr. DCB BANK, Sai Baba Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107",
-  social: [],
+  social: {{ instagram: "", facebook: "", linkedin: "" }},
   formEndpoint: "",
   catalogue: [
 {",\n".join(catalog)}

@@ -11,6 +11,24 @@
     });
   }
 
+  function initHeader() {
+    /* Frost the glass header once the page has scrolled a little. */
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    var ticking = false;
+    function update() {
+      header.classList.toggle("is-scrolled", window.scrollY > 24);
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    }, { passive: true });
+    update();
+  }
+
   function initMenu() {
     if (!menuButton || !menu) return;
     var lastFocus = null;
@@ -298,22 +316,21 @@
   }
 
   function initSocial() {
-    var list = document.querySelector("[data-social-list]");
-    if (!list || !window.GT || !window.GT.social || !window.GT.social.length) return;
-    list.hidden = false;
-    window.GT.social.forEach(function (item) {
-      if (!item || !item.href || !item.label) return;
-      var li = document.createElement("li");
-      var a = document.createElement("a");
-      a.href = item.href;
-      a.textContent = item.label;
-      a.target = "_blank";
-      a.rel = "noopener";
-      li.appendChild(a);
-      list.appendChild(li);
+    /* Footer icons point at the profile addresses in config.js (GT.social). */
+    var links = document.querySelectorAll("[data-social]");
+    var social = (window.GT && window.GT.social) || {};
+    Array.prototype.forEach.call(links, function (link) {
+      var url = social[link.getAttribute("data-social")];
+      if (url) {
+        link.href = url;
+      } else {
+        link.removeAttribute("target");
+        link.addEventListener("click", function (event) { event.preventDefault(); });
+      }
     });
   }
 
+  initHeader();
   initMenu();
   initHero();
   initForm();

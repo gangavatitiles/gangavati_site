@@ -4,7 +4,7 @@ window.GT = {
   productionUrl: "https://www.gangavatitiles.com",
   phoneDisplay: "093242 10777",
   phoneTel: "+919324210777",
-  whatsapp: "919324210777",
+  whatsapp: "919167343708",
   email: "",
   hours: "",
   hoursLabel: "Opening hours to be confirmed",
@@ -15,7 +15,11 @@ window.GT = {
   ],
   mapsQuery:
     "Shop No.6, New Poonam Regency CHS, MTNL Rd, nr. DCB BANK, Sai Baba Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107",
-  social: [],
+  social: {
+    instagram: "",
+    facebook: "",
+    linkedin: ""
+  },
   formEndpoint: "",
   catalogue: [
     {
@@ -98,6 +102,15 @@ window.GT = {
       spaces: ["living", "bathroom", "kitchen", "commercial"],
       finishes: ["polished"],
       colours: ["white", "grey"]
+    },
+    {
+      id: "marble",
+      name: "Marble",
+      pdf: "/assets/tiles_collections/Marble.pdf",
+      size: "600×1200 mm",
+      spaces: ["living", "bathroom", "kitchen", "commercial"],
+      finishes: ["polished"],
+      colours: ["white", "grey", "beige", "brown"]
     },
     {
       id: "matt",

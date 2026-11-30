@@ -38,11 +38,11 @@ Edit `assets/js/config.js` for the phone, WhatsApp number, address, hours, email
 Also update the same details where they are written in the HTML, so the site still reads correctly if JavaScript does not run:
 
 - Address, phone, and hours in each page footer
-- WhatsApp links (`https://wa.me/919324210777`)
+- WhatsApp links (`https://wa.me/919167343708`)
 - The contact page and homepage visit block
 - LocalBusiness JSON-LD on `index.html` and `contact.html`
 
-Leave `email` and `hours` empty until real values exist. `social` stays an empty array until real profile URLs are available; empty icons are not shown.
+Leave `email` and `hours` empty until real values exist. See "Social links" below for the footer icons.
 
 `formEndpoint` stays empty on purpose. The contact form explains that it is not connected and will not pretend a message was sent. When a real HTTPS endpoint exists, set `formEndpoint` to that URL. Do not put secret keys in this repository.
 
@@ -86,18 +86,28 @@ Unsplash photo IDs used:
 
 Images are used under the [Unsplash License](https://unsplash.com/license).
 
-## Replace the catalogue
+## Catalogue pictures
 
-PDFs live in `assets/tiles_collections/`. Cover images are generated into `assets/images/catalogues/`:
+PDFs live in `assets/tiles_collections/`. The pictures on the site are taken straight out of those PDFs:
 
 ```bash
-python3 scripts/build_catalogue.py
-python3 scripts/apply_catalogue.py
+python scripts/build_images.py
+python scripts/apply_images.py
 ```
 
-`assets/catalogue.json` is the source list. `apply_catalogue.py` updates `config.js`, collection pages, filters, and the sitemap. After you add or replace a PDF, run both commands.
+`build_images.py` needs only `pypdf`, `Pillow` and `numpy`. For each PDF it saves room scenes and single tile designs to `assets/images/collections/<collection>/` and lists them in `assets/gallery.json`. Tile designs are cropped to the tile faces, so the shade code above and the finish and size text below are left out. Index pages (grids of small swatches with names) are never used.
 
-Home, inspiration, and about use the same catalogue covers — not stock photography.
+`apply_images.py` puts those pictures into the pages: the home hero and sections, the collection cards, the gallery on each collection page, the inspiration page and the about page.
+
+To change which room scene is used for the hero, a space card or a collection cover, edit `scripts/image_picks.json` (collection and PDF page number) and run both commands again.
+
+The room scenes are renders from the manufacturer's catalogues. They are not photographs of the Gangavati showroom or of completed projects, and the captions say so.
+
+`scripts/build_catalogue.py` and `scripts/apply_catalogue.py` are the older pipeline. They need poppler, and `apply_catalogue.py` rewrites `config.js`, so re-enter the social links after running it.
+
+## Social links
+
+The footer shows Instagram, Facebook and LinkedIn icons. Put the profile addresses in `social` in `assets/js/config.js`. An icon with no address does nothing when clicked.
 
 ## Theme
 

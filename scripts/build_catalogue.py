@@ -40,6 +40,7 @@ def display_name(filename: str, title: str) -> str:
         "Endless 2": "Endless Vol. 2",
         "3D": "3D",
         "Glame": "Glame",
+        "Marble": "Marble",
         "Matt": "Matt",
         "Rico": "Rico",
     }

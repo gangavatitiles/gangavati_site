@@ -1,0 +1,214 @@
+{
+  "covers": {
+    "3d": 19,
+    "book-match": 8,
+    "carving-matt": 52,
+    "dc-4x2": 5,
+    "decor": 14,
+    "endless-1": 34,
+    "endless-2": 49,
+    "glame": 7,
+    "light-dark": 26,
+    "matt": 30,
+    "paper-matt": 32,
+    "rico": 47,
+    "marble": 11
+  },
+  "site": {
+    "hero": [
+      {
+        "slug": "glame",
+        "page": 7,
+        "hero": true
+      },
+      {
+        "slug": "endless-2",
+        "page": 79,
+        "hero": true
+      },
+      {
+        "slug": "endless-2",
+        "page": 52,
+        "hero": true
+      }
+    ],
+    "intro": {
+      "slug": "glame",
+      "page": 54
+    },
+    "statement": {
+      "slug": "book-match",
+      "page": 1,
+      "hero": true
+    },
+    "visit": {
+      "slug": "dc-4x2",
+      "page": 5
+    },
+    "about": {
+      "slug": "endless-1",
+      "page": 13
+    },
+    "spaces": [
+      {
+        "slug": "light-dark",
+        "page": 10,
+        "space": "living"
+      },
+      {
+        "slug": "endless-2",
+        "page": 79,
+        "space": "bathroom"
+      },
+      {
+        "slug": "book-match",
+        "page": 16,
+        "space": "kitchen"
+      },
+      {
+        "slug": "endless-2",
+        "page": 74,
+        "space": "outdoor"
+      },
+      {
+        "slug": "carving-matt",
+        "page": 57,
+        "space": "commercial"
+      }
+    ],
+    "mosaic": [
+      {
+        "slug": "rico",
+        "page": 18,
+        "space": "commercial"
+      },
+      {
+        "slug": "book-match",
+        "page": 12,
+        "space": "living"
+      },
+      {
+        "slug": "matt",
+        "page": 54,
+        "space": "kitchen"
+      },
+      {
+        "slug": "endless-1",
+        "page": 93,
+        "space": "living"
+      },
+      {
+        "slug": "light-dark",
+        "page": 71,
+        "space": "living"
+      }
+    ],
+    "inspiration": [
+      {
+        "slug": "light-dark",
+        "page": 10,
+        "space": "living"
+      },
+      {
+        "slug": "endless-2",
+        "page": 79,
+        "space": "bathroom"
+      },
+      {
+        "slug": "book-match",
+        "page": 16,
+        "space": "kitchen"
+      },
+      {
+        "slug": "carving-matt",
+        "page": 57,
+        "space": "commercial"
+      },
+      {
+        "slug": "endless-2",
+        "page": 52,
+        "space": "living"
+      },
+      {
+        "slug": "3d",
+        "page": 19,
+        "space": "bathroom"
+      },
+      {
+        "slug": "endless-2",
+        "page": 74,
+        "space": "outdoor"
+      },
+      {
+        "slug": "glame",
+        "page": 54,
+        "space": "living"
+      },
+      {
+        "slug": "endless-1",
+        "page": 120,
+        "space": "kitchen"
+      },
+      {
+        "slug": "carving-matt",
+        "page": 99,
+        "space": "commercial"
+      },
+      {
+        "slug": "decor",
+        "page": 14,
+        "space": "bathroom"
+      },
+      {
+        "slug": "carving-matt",
+        "page": 52,
+        "space": "living"
+      },
+      {
+        "slug": "carving-matt",
+        "page": 21,
+        "space": "outdoor"
+      },
+      {
+        "slug": "glame",
+        "page": 44,
+        "space": "commercial"
+      },
+      {
+        "slug": "glame",
+        "page": 58,
+        "space": "bathroom"
+      },
+      {
+        "slug": "matt",
+        "page": 30,
+        "space": "living"
+      },
+      {
+        "slug": "endless-1",
+        "page": 68,
+        "space": "kitchen"
+      },
+      {
+        "slug": "dc-4x2",
+        "page": 5,
+        "space": "commercial"
+      },
+      {
+        "slug": "endless-1",
+        "page": 22,
+        "space": "outdoor"
+      },
+      {
+        "slug": "endless-1",
+        "page": 128,
+        "space": "living"
+      },
+      {
+        "slug": "endless-1",
+        "page": 53,
+        "space": "bathroom"
+      }
+    ]
+  }
+}

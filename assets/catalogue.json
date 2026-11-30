@@ -275,6 +275,38 @@
     "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
   },
   {
+    "id": "marble",
+    "name": "Marble",
+    "pdf": "/assets/tiles_collections/Marble.pdf",
+    "file": "Marble.pdf",
+    "size": "600\u00d71200 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [
+      "white",
+      "grey",
+      "beige",
+      "brown"
+    ],
+    "cover_w": 2232,
+    "cover_h": 1087,
+    "preview_pages": [
+      5,
+      6,
+      7
+    ],
+    "sample_product": "",
+    "finish_label": "",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+  },
+  {
     "id": "matt",
     "name": "Matt",
     "pdf": "/assets/tiles_collections/Matt.pdf",
