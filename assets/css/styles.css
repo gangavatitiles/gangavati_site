@@ -4590,3 +4590,77 @@ strong.roll {
 @media (max-width: 767px) {
   .filter-search__box input { width: 100%; }
 }
+
+/* Contact: call, WhatsApp and email as three tappable cards */
+.reach-list {
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.reach {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: translate 350ms var(--ease), border-color 250ms ease, box-shadow 350ms ease;
+}
+
+.reach:hover {
+  translate: 0 -0.15rem;
+  border-color: var(--gold);
+  box-shadow: 0 16px 30px -22px rgba(18, 40, 61, 0.6);
+}
+
+.reach__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+.reach__icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.reach--whatsapp .reach__icon {
+  background: #25d366;
+  color: #fff;
+}
+
+.reach:not(.reach--whatsapp):hover .reach__icon {
+  background: var(--gold);
+  color: var(--navy-deep);
+}
+
+.reach__text {
+  min-width: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.reach__text small {
+  font-size: var(--fs-label);
+  letter-spacing: var(--track);
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.reach__text strong {
+  font-weight: 500;
+  font-size: var(--fs-lg);
+  overflow-wrap: anywhere;
+}
