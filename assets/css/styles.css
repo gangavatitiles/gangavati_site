@@ -3758,9 +3758,8 @@ body.is-locked .to-top {
   border-top: 1px solid var(--border);
 }
 
-/* eleven associates: the last tile spans two columns so every row is full */
+/* twelve associates: full rows of four, or of two on phones */
 .partners .clients { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.partners .client:last-child { grid-column: span 2; aspect-ratio: auto; min-height: 6.5rem; }
 .partners .client img { max-height: 4.5rem; }
 
 @media (max-width: 720px) {
