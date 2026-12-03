@@ -223,8 +223,14 @@ def find_room(rooms, page):
 
 
 def main():
-    if OUT_DIR.exists():
-        shutil.rmtree(OUT_DIR)
+    # Collections whose PDFs are not in SLUGS (those in tiles_collections/2026) have
+    # pictures that were prepared separately: keep their folders and gallery entries.
+    gallery_file = ROOT / "assets" / "gallery.json"
+    old = json.loads(gallery_file.read_text(encoding="utf-8"))["collections"] if gallery_file.exists() else {}
+    kept = {slug: data for slug, data in old.items() if slug not in SLUGS.values()}
+    for slug in SLUGS.values():
+        if (OUT_DIR / slug).exists():
+            shutil.rmtree(OUT_DIR / slug)
     hero_keys = {(p["slug"], p["page"]) for p in PICKS["site"].values() for p in (p if isinstance(p, list) else [p])
                  if p.get("hero")}
     wanted = {}  # (slug, page) -> True for every hand-picked picture
@@ -284,6 +290,7 @@ def main():
             return r
         gallery["site"][name] = [rec(p) for p in value] if isinstance(value, list) else rec(value)
 
+    gallery["collections"].update(kept)
     (ROOT / "assets" / "gallery.json").write_text(json.dumps(gallery, indent=1) + "\n", encoding="utf-8")
     total = sum(f.stat().st_size for f in OUT_DIR.rglob("*.webp"))
     print(f"wrote assets/gallery.json; {sum(1 for _ in OUT_DIR.rglob('*.webp'))} files, {total / 1e6:.1f} MB")

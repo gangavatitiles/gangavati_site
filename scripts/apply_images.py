@@ -126,7 +126,7 @@ def collections():
         block = match.group(0)
         slug = re.search(r'href="/collections/([^"]+)"', block).group(1)
         rec = COLLECTIONS[slug]["cover"]
-        return IMG_TAG.sub(lambda m: img(rec, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw", f"{NAMES[slug]} tiles in a room",
+        return IMG_TAG.sub(lambda m: img(rec, "(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw", f"{NAMES[slug]} tiles in a room" if COLLECTIONS[slug]["rooms"] else f"{NAMES[slug]} tile design",
                                          slot=f"cover-{slug}"), block, count=1)
 
     text = re.sub(r'<a class="catalogue-card__media[^>]*>.*?</a>', card, text, flags=re.S)

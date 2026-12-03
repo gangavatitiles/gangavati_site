@@ -103,6 +103,8 @@ python scripts/apply_images.py
 
 `apply_images.py` puts those pictures into the pages: the home hero and sections, the collection cards, the gallery on each collection page, the inspiration page and the about page.
 
+The newer catalogues in `assets/tiles_collections/2026/` are compressed copies. Their pictures were prepared separately, and `build_images.py` leaves their folders and gallery entries as they are.
+
 To change which room scene is used for the hero, a space card or a collection cover, edit `scripts/image_picks.json` (collection and PDF page number) and run both commands again.
 
 The room scenes are renders from the manufacturer's catalogues. They are not photographs of the Gangavati showroom or of completed projects, and the captions say so.
