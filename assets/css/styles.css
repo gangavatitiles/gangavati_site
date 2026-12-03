@@ -1531,7 +1531,9 @@ img.catalogue-img {
 
 .fine-print p { margin: 0; }
 
-/* WhatsApp: round green button with a soft pulse and a "Talk to us?" label */
+/* WhatsApp: solid green button with a glow, a ripple leaving it every second and a
+   "Talk to us?" label that fades in and out. It follows the owner's sample recording,
+   and runs for every visitor, including when the device asks for reduced motion. */
 
 .whatsapp-float {
   position: fixed;
@@ -1554,7 +1556,7 @@ img.catalogue-img {
   border-radius: 50%;
   background: #25d366;
   color: #ffffff;
-  box-shadow: 0 0 0 9px rgba(37, 211, 102, 0.2), 0 0 0 20px rgba(37, 211, 102, 0.09);
+  box-shadow: 0 0 18px 2px rgba(37, 211, 102, 0.45);
   transition: transform 250ms var(--ease);
 }
 
@@ -1565,12 +1567,13 @@ img.catalogue-img {
   inset: 0;
   z-index: -1;
   border-radius: 50%;
-  background: rgba(37, 211, 102, 0.5);
-  animation: wa-pulse 2.6s ease-out infinite;
+  background: #25d366;
+  opacity: 0;
+  animation: wa-pulse 2s ease-out infinite;
 }
 
 .whatsapp-float__icon::after {
-  animation-delay: 1.3s;
+  animation-delay: 1s;
 }
 
 .whatsapp-float__icon svg {
@@ -1588,6 +1591,7 @@ img.catalogue-img {
   font-weight: 500;
   line-height: 1.4;
   white-space: nowrap;
+  animation: wa-label 1.4s ease-in-out infinite;
 }
 
 .whatsapp-float:hover .whatsapp-float__icon {
@@ -1595,19 +1599,13 @@ img.catalogue-img {
 }
 
 @keyframes wa-pulse {
-  from { transform: scale(1); opacity: 0.65; }
-  to { transform: scale(2.1); opacity: 0; }
+  from { transform: scale(1); opacity: 0.45; }
+  to { transform: scale(2); opacity: 0; }
 }
 
-/* The owner wants the button to blink like a live indicator for every visitor,
-   including when the device asks for reduced motion. */
-.whatsapp-float__icon {
-  animation: wa-blink 1.3s ease-in-out infinite;
-}
-
-@keyframes wa-blink {
-  0%, 100% { background-color: #25d366; box-shadow: 0 0 0 9px rgba(37, 211, 102, 0.34), 0 0 0 20px rgba(37, 211, 102, 0.16); }
-  50% { background-color: #1fae54; box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.1), 0 0 0 8px rgba(37, 211, 102, 0); }
+@keyframes wa-label {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.75; }
 }
 
 body.is-locked .whatsapp-float {
