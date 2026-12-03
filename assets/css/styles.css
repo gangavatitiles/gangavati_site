@@ -3758,8 +3758,10 @@ body.is-locked .to-top {
   border-top: 1px solid var(--border);
 }
 
-/* eight associates: always full rows */
+/* eleven associates: the last tile spans two columns so every row is full */
 .partners .clients { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.partners .client:last-child { grid-column: span 2; aspect-ratio: auto; min-height: 6.5rem; }
+.partners .client img { max-height: 4.5rem; }
 
 @media (max-width: 720px) {
   .partners .clients { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3911,6 +3913,7 @@ body.is-locked .to-top {
 
 /* Home: clients as one moving row of logos */
 .clients-home { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.partners-home { padding-top: 0; }
 
 .inline-link {
   color: var(--link);
