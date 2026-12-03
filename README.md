@@ -56,7 +56,7 @@ The logo is two-colour: blue (or white on dark backgrounds) with a gold bottom b
 - `assets/images/logo-colour.png` is blue and gold, for light backgrounds.
 - `assets/images/logo.png` is the earlier single-colour blue file the other two were made from.
 
-To replace it, supply transparent PNGs with the same names. Favicon files are `favicon.png` and `assets/images/apple-touch-icon.png`.
+To replace it, supply transparent PNGs with the same names. Favicon files are `favicon.ico`, `favicon.png` and `assets/images/apple-touch-icon.png`.
 
 ## Replace imagery
 
