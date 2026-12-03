@@ -1599,9 +1599,15 @@ img.catalogue-img {
   to { transform: scale(2.1); opacity: 0; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .whatsapp-float__icon::before,
-  .whatsapp-float__icon::after { animation: none; opacity: 0; }
+/* The owner wants the button to blink like a live indicator for every visitor,
+   including when the device asks for reduced motion. */
+.whatsapp-float__icon {
+  animation: wa-blink 1.3s ease-in-out infinite;
+}
+
+@keyframes wa-blink {
+  0%, 100% { background-color: #25d366; box-shadow: 0 0 0 9px rgba(37, 211, 102, 0.34), 0 0 0 20px rgba(37, 211, 102, 0.16); }
+  50% { background-color: #1fae54; box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.1), 0 0 0 8px rgba(37, 211, 102, 0); }
 }
 
 body.is-locked .whatsapp-float {
