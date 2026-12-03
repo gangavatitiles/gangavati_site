@@ -25,8 +25,8 @@ LOGO = "../assets/images/logo-light.png"
 COVER_PHOTO = "../assets/images/collections/glame/room-01-800.webp"
 BACK_PHOTO = "../assets/images/collections/marble/room-01-800.webp"
 
-STATS = [("20+", "Years of expertise"), ("12K+", "Sq. ft. display area"), ("200+", "Skilled team members"),
-         ("2500+", "Happy customers"), ("1000+", "Design variants available"), ("33+", "Product categories")]
+STATS = [("20+", "Years of expertise"), ("40K+", "Sq. ft. display area"), ("200+", "Skilled team members"),
+         ("2500+", "Happy customers"), ("1000+", "Design variants available"), ("50+", "Product categories")]
 VALUES = [("quality", "Quality first", "Crafted with precision, for durability and a flawless finish."),
           ("innovation", "Innovation driven", "Modern designs and patterns for how spaces are built today."),
           ("customer", "Customer satisfaction", "A range and a service shaped around what customers need."),
