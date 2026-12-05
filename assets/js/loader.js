@@ -1,4 +1,4 @@
-/* Loading indicators: a spinner on every picture that is still downloading, and the
+/* Loading indicators: a skeleton for every picture that is still downloading, and the
    gold bar at the top while the next page is on its way. The first page load of the
    bar is started in theme-init.js. */
 (function () {
@@ -35,7 +35,7 @@
     if (!img.closest(".site-header, footer")) watch(img);
   });
 
-  /* The lightbox reuses one <img>, so show the spinner each time its picture changes. */
+  /* The lightbox reuses one <img>, so show the skeleton each time its picture changes. */
   var viewer = document.querySelector("[data-lightbox-image]");
   if (viewer && "MutationObserver" in window) {
     new MutationObserver(function () { watch(viewer); })

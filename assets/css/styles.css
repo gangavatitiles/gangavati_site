@@ -4622,11 +4622,40 @@ strong.roll {
   overflow-wrap: anywhere;
 }
 
-/* Loading: a spinner sits where a picture will appear (see loader.js). The class is
-   doubled so it wins over the picture backgrounds set elsewhere. */
+/* Loading: a skeleton (soft block with a passing sheen) holds each picture's place
+   until it arrives (see loader.js). The class is doubled so it wins over the picture
+   backgrounds and animations set elsewhere. */
 img.is-img-loading.is-img-loading {
+  --skeleton-base: rgba(128, 140, 152, 0.18);
+  --skeleton-sheen: rgba(255, 255, 255, 0.65);
   color: transparent;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%23c9a96e' stroke-opacity='.25' stroke-width='3'/%3E%3Cpath d='M20 4a16 16 0 0 1 16 16' fill='none' stroke='%23c9a96e' stroke-width='3' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 20 20' to='360 20 20' dur='.8s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E") center / 40px 40px no-repeat, rgba(128, 140, 152, 0.16);
+  background:
+    linear-gradient(100deg, transparent 30%, var(--skeleton-sheen) 50%, transparent 70%) 0 0 / 200% 100%,
+    var(--skeleton-base);
+  animation: img-skeleton 1.4s linear infinite;
+}
+
+/* Pictures on the navy bands need a much fainter sheen. */
+.hero img.is-img-loading.is-img-loading,
+.page-hero img.is-img-loading.is-img-loading {
+  --skeleton-sheen: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes img-skeleton {
+  from { background-position: 150% 0, 0 0; }
+  to { background-position: -50% 0, 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* No moving sheen; a gentle fade still shows the picture is on its way. */
+  img.is-img-loading.is-img-loading {
+    background: var(--skeleton-base);
+    animation: img-pulse 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes img-pulse {
+  50% { opacity: 0.45; }
 }
 
 img.is-img-in {
