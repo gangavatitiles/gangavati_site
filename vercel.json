@@ -26,5 +26,9 @@
     { "source": "/collections", "destination": "/collections.html" },
     { "source": "/inspiration", "destination": "/inspiration.html" },
     { "source": "/contact", "destination": "/contact.html" }
+  ],
+  "headers": [
+    { "source": "/assets/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }] },
+    { "source": "/assets/tiles_collections/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }] }
   ]
 }

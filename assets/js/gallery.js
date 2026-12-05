@@ -28,6 +28,8 @@
       var cap = current.parentElement && current.parentElement.querySelector("figcaption");
       text = cap ? cap.textContent.trim() : (source ? source.alt : "");
     }
+    /* Drop the old picture first, so the loading spinner shows instead of it. */
+    image.removeAttribute("src");
     image.src = current.getAttribute("data-full") || (source ? source.currentSrc || source.src : "");
     image.alt = source ? source.alt : "";
     if (caption) caption.textContent = text;

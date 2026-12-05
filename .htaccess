@@ -14,3 +14,9 @@ RewriteRule ^collections/?$ collections.html [QSA,L]
 RewriteRule ^collections/([^/]+)/?$ collection.html [L]
 RewriteRule ^inspiration/?$ inspiration.html [QSA,L]
 RewriteRule ^contact/?$ contact.html [L]
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|png|jpg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+  </FilesMatch>
+</IfModule>

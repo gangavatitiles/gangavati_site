@@ -4621,3 +4621,43 @@ strong.roll {
   font-size: var(--fs-lg);
   overflow-wrap: anywhere;
 }
+
+/* Loading: a spinner sits where a picture will appear (see loader.js). The class is
+   doubled so it wins over the picture backgrounds set elsewhere. */
+img.is-img-loading.is-img-loading {
+  color: transparent;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%23c9a96e' stroke-opacity='.25' stroke-width='3'/%3E%3Cpath d='M20 4a16 16 0 0 1 16 16' fill='none' stroke='%23c9a96e' stroke-width='3' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 20 20' to='360 20 20' dur='.8s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E") center / 40px 40px no-repeat, rgba(128, 140, 152, 0.16);
+}
+
+img.is-img-in {
+  animation: img-in 450ms ease;
+}
+
+@keyframes img-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.lightbox img.is-img-loading {
+  min-height: 50vh;
+}
+
+/* Gold progress bar across the top while a page is loading. */
+html.is-page-loading::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 100%;
+  height: 3px;
+  background: var(--gold);
+  transform-origin: left;
+  animation: page-progress 8s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
+  pointer-events: none;
+}
+
+@keyframes page-progress {
+  from { transform: scaleX(0.05); }
+  to { transform: scaleX(0.95); }
+}

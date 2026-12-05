@@ -46,7 +46,9 @@ def img(rec, sizes, alt, slot=None, cls=None, eager=False):
         attrs.insert(0, f'class="{cls}"')
     if slot:
         attrs.append(f'data-img="{slot}"')
-    attrs.append('fetchpriority="high"' if eager else 'loading="lazy"')
+    # Later hero slides load straight away but must not compete with the first one.
+    priority = "low" if slot in ("hero-1", "hero-2") else "high"
+    attrs.append(f'fetchpriority="{priority}"' if eager else 'loading="lazy"')
     return "<img " + " ".join(attrs) + ">"
 
 
@@ -75,7 +77,7 @@ def replace_slots(text, slots):
             seen["n"] += 1
         rec, alt = slots[slot]
         sizes = re.search(r'sizes="([^"]*)"', tag)
-        eager = 'fetchpriority="high"' in tag and slot.startswith("hero")
+        eager = "fetchpriority=" in tag and slot.startswith("hero")
         kept = re.search(r'class="([^"]*)"', tag)
         cls = " ".join(c for c in (kept.group(1).split() if kept else []) if c != "catalogue-img") or None
         return img(rec, sizes.group(1) if sizes else "100vw", alt, slot=slot, cls=cls, eager=eager)
