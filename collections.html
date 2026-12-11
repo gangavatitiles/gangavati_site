@@ -67,7 +67,7 @@
           <h1>Surfaces to compare in person.</h1>
           <p class="lede">Browse every catalogue we stock, see the tiles in real rooms, then confirm shades at the showroom.</p>
           <ul class="hero-stats">
-            <li><strong>49</strong><span>Collections</span></li>
+            <li><strong>87</strong><span>Collections</span></li>
             <li><strong>1000+</strong><span>Design variants</span></li>
             <li><strong>2</strong><span>Finishes</span></li>
           </ul>
@@ -90,6 +90,18 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
                 <input id="collection-search" type="search" placeholder="Name, e.g. Marble" autocomplete="off" data-search>
               </span>
+            </div>
+            <div class="filter-group" data-filter="category">
+              <p id="label-category">Category</p>
+              <div role="group" aria-labelledby="label-category">
+                <button type="button" data-value="all" aria-pressed="true">All</button>
+                <button type="button" data-value="vitrified" aria-pressed="false">Vitrified</button>
+                <button type="button" data-value="ceramic-wall" aria-pressed="false">Ceramic wall</button>
+                <button type="button" data-value="double-charged" aria-pressed="false">Double charged</button>
+                <button type="button" data-value="full-body" aria-pressed="false">Full body</button>
+                <button type="button" data-value="floor" aria-pressed="false">Floor tiles</button>
+                <button type="button" data-value="kitchen-sink" aria-pressed="false">Kitchen sinks</button>
+              </div>
             </div>
             <div class="filter-group" data-filter="use">
               <p id="label-use">I am tiling a</p>
@@ -121,12 +133,12 @@
             <button type="button" class="reset-filters" data-reset-filters>Reset filters</button>
           </div>
           <div class="filter-meta">
-            <p data-results-count aria-live="polite">49 collections</p>
+            <p data-results-count aria-live="polite">87 collections</p>
           </div>
         </div>
         <div class="filter-chips" data-chips aria-live="polite"></div>
         <div class="catalogue">
-          <article class="catalogue-card" data-collection-card data-name="3d" data-use="wall feature" data-look="patterned" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="3d" data-use="wall feature" data-look="patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/3d" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/3d/room-01-1600.webp" srcset="/assets/images/collections/3d/room-01-800.webp 800w, /assets/images/collections/3d/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="3D tiles in a room" data-img="cover-3d" loading="lazy">
             </a>
@@ -138,7 +150,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="book match" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="book match" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/book-match" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/book-match/room-01-1600.webp" srcset="/assets/images/collections/book-match/room-01-800.webp 800w, /assets/images/collections/book-match/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Book Match tiles in a room" data-img="cover-book-match" loading="lazy">
             </a>
@@ -150,7 +162,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="carving matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="carving matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/carving-matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/carving-matt/room-01-1600.webp" srcset="/assets/images/collections/carving-matt/room-01-800.webp 800w, /assets/images/collections/carving-matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Carving Matt tiles in a room" data-img="cover-carving-matt" loading="lazy">
             </a>
@@ -162,7 +174,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="dc 4×2" data-use="floor" data-look="plain" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="double-charged" data-name="dc 4×2" data-use="floor" data-look="plain" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/dc-4x2" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/dc-4x2/room-01-1600.webp" srcset="/assets/images/collections/dc-4x2/room-01-800.webp 800w, /assets/images/collections/dc-4x2/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="907" alt="DC 4×2 tiles in a room" data-img="cover-dc-4x2" loading="lazy">
             </a>
@@ -174,7 +186,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="decor" data-use="wall feature" data-look="patterned" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="decor" data-use="wall feature" data-look="patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/decor" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/decor/room-01-1600.webp" srcset="/assets/images/collections/decor/room-01-800.webp 800w, /assets/images/collections/decor/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Decor tiles in a room" data-img="cover-decor" loading="lazy">
             </a>
@@ -186,7 +198,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="endless vol. 1" data-use="floor wall" data-look="marble plain" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="endless vol. 1" data-use="floor wall" data-look="marble plain" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/endless-1" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/endless-1/room-01-1600.webp" srcset="/assets/images/collections/endless-1/room-01-800.webp 800w, /assets/images/collections/endless-1/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Endless Vol. 1 tiles in a room" data-img="cover-endless-1" loading="lazy">
             </a>
@@ -198,7 +210,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="endless vol. 2" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="endless vol. 2" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/endless-2" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/endless-2/room-01-1600.webp" srcset="/assets/images/collections/endless-2/room-01-800.webp 800w, /assets/images/collections/endless-2/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Endless Vol. 2 tiles in a room" data-img="cover-endless-2" loading="lazy">
             </a>
@@ -210,7 +222,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="glame" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="glame" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/glame" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/glame/room-01-1600.webp" srcset="/assets/images/collections/glame/room-01-800.webp 800w, /assets/images/collections/glame/room-01-1600.webp 1600w, /assets/images/collections/glame/room-01-2400.webp 2400w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="2400" height="1645" alt="Glame tiles in a room" data-img="cover-glame" loading="lazy">
             </a>
@@ -222,7 +234,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="light / dark" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="light / dark" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/light-dark" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/light-dark/room-01-1600.webp" srcset="/assets/images/collections/light-dark/room-01-800.webp 800w, /assets/images/collections/light-dark/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Light / Dark tiles in a room" data-img="cover-light-dark" loading="lazy">
             </a>
@@ -234,7 +246,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="marble" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="marble" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/marble" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/marble/room-01-1600.webp" srcset="/assets/images/collections/marble/room-01-800.webp 800w, /assets/images/collections/marble/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1094" alt="Marble tiles in a room" data-img="cover-marble" loading="lazy">
             </a>
@@ -246,7 +258,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="matt" data-use="floor wall" data-look="plain wood" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="matt" data-use="floor wall" data-look="plain wood" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/matt/room-01-1600.webp" srcset="/assets/images/collections/matt/room-01-800.webp 800w, /assets/images/collections/matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1095" alt="Matt tiles in a room" data-img="cover-matt" loading="lazy">
             </a>
@@ -258,7 +270,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="paper matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="paper matt" data-use="floor wall" data-look="marble plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/paper-matt" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/paper-matt/room-01-1600.webp" srcset="/assets/images/collections/paper-matt/room-01-800.webp 800w, /assets/images/collections/paper-matt/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="Paper Matt tiles in a room" data-img="cover-paper-matt" loading="lazy">
             </a>
@@ -270,7 +282,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="rico" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="rico" data-use="floor wall feature" data-look="marble patterned" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/rico" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/rico/room-01-1600.webp" srcset="/assets/images/collections/rico/room-01-800.webp 800w, /assets/images/collections/rico/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1097" alt="Rico tiles in a room" data-img="cover-rico" loading="lazy">
             </a>
@@ -282,7 +294,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="endless &amp; gold carving 600×1200 endless &amp; gold carving 600x1200" data-use="floor wall" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="endless &amp; gold carving 600×1200 endless &amp; gold carving 600x1200" data-use="floor wall" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/endless-gold-carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/endless-gold-carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/endless-gold-carving-600x1200/room-01-800.webp 800w, /assets/images/collections/endless-gold-carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Endless &amp; Gold Carving 600×1200 tiles in a room" data-img="cover-endless-gold-carving-600x1200" loading="lazy">
             </a>
@@ -294,7 +306,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="carving 600×1200 carving 600x1200" data-use="floor wall" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="carving 600×1200 carving 600x1200" data-use="floor wall" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/carving-600x1200/room-01-800.webp 800w, /assets/images/collections/carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Carving 600×1200 tiles in a room" data-img="cover-carving-600x1200" loading="lazy">
             </a>
@@ -306,7 +318,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="pastel carving 600×1200 pastel carving 600x1200" data-use="floor wall" data-look="plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="pastel carving 600×1200 pastel carving 600x1200" data-use="floor wall" data-look="plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/pastel-carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/pastel-carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/pastel-carving-600x1200/room-01-800.webp 800w, /assets/images/collections/pastel-carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Pastel Carving 600×1200 tiles in a room" data-img="cover-pastel-carving-600x1200" loading="lazy">
             </a>
@@ -318,7 +330,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="decor &amp; 3d carving 600×1200 decor &amp; 3d carving 600x1200" data-use="wall feature" data-look="patterned" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="decor &amp; 3d carving 600×1200 decor &amp; 3d carving 600x1200" data-use="wall feature" data-look="patterned" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/decor-3d-carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/decor-3d-carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/decor-3d-carving-600x1200/room-01-800.webp 800w, /assets/images/collections/decor-3d-carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Decor &amp; 3D Carving 600×1200 tiles in a room" data-img="cover-decor-3d-carving-600x1200" loading="lazy">
             </a>
@@ -330,7 +342,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="wood art carving 600×1200 wood art carving 600x1200" data-use="floor wall feature" data-look="wood patterned" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="wood art carving 600×1200 wood art carving 600x1200" data-use="floor wall feature" data-look="wood patterned" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/wood-art-carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/wood-art-carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/wood-art-carving-600x1200/room-01-800.webp 800w, /assets/images/collections/wood-art-carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Wood Art Carving 600×1200 tiles in a room" data-img="cover-wood-art-carving-600x1200" loading="lazy">
             </a>
@@ -342,7 +354,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="wood carving 600×1200 wood carving 600x1200" data-use="floor wall" data-look="wood" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="wood carving 600×1200 wood carving 600x1200" data-use="floor wall" data-look="wood" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/wood-carving-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/wood-carving-600x1200/room-01-1600.webp" srcset="/assets/images/collections/wood-carving-600x1200/room-01-800.webp 800w, /assets/images/collections/wood-carving-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Wood Carving 600×1200 tiles in a room" data-img="cover-wood-carving-600x1200" loading="lazy">
             </a>
@@ -354,7 +366,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="chiron &amp; forge punch 600×1200 chiron &amp; forge punch 600x1200" data-use="floor wall" data-look="wood plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="chiron &amp; forge punch 600×1200 chiron &amp; forge punch 600x1200" data-use="floor wall" data-look="wood plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/chiron-forge-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/chiron-forge-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/chiron-forge-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/chiron-forge-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Chiron &amp; Forge Punch 600×1200 tiles in a room" data-img="cover-chiron-forge-punch-600x1200" loading="lazy">
             </a>
@@ -366,7 +378,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="diamond &amp; sense punch 600×1200 diamond &amp; sense punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="diamond &amp; sense punch 600×1200 diamond &amp; sense punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/diamond-sense-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/diamond-sense-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/diamond-sense-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/diamond-sense-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Diamond &amp; Sense Punch 600×1200 tiles in a room" data-img="cover-diamond-sense-punch-600x1200" loading="lazy">
             </a>
@@ -378,7 +390,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="monostone &amp; fort punch 600×1200 monostone &amp; fort punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="monostone &amp; fort punch 600×1200 monostone &amp; fort punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/monostone-fort-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/monostone-fort-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/monostone-fort-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/monostone-fort-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Monostone &amp; Fort Punch 600×1200 tiles in a room" data-img="cover-monostone-fort-punch-600x1200" loading="lazy">
             </a>
@@ -390,7 +402,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="prestige &amp; gemstone punch 600×1200 prestige &amp; gemstone punch 600x1200" data-use="floor wall" data-look="plain" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="prestige &amp; gemstone punch 600×1200 prestige &amp; gemstone punch 600x1200" data-use="floor wall" data-look="plain" data-finish="">
             <a class="catalogue-card__media" href="/collections/prestige-gemstone-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/prestige-gemstone-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/prestige-gemstone-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/prestige-gemstone-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Prestige &amp; Gemstone Punch 600×1200 tiles in a room" data-img="cover-prestige-gemstone-punch-600x1200" loading="lazy">
             </a>
@@ -402,7 +414,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="cotto &amp; mozo punch 600×1200 cotto &amp; mozo punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="cotto &amp; mozo punch 600×1200 cotto &amp; mozo punch 600x1200" data-use="floor wall feature" data-look="plain patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/cotto-mozo-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/cotto-mozo-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/cotto-mozo-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/cotto-mozo-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Cotto &amp; Mozo Punch 600×1200 tiles in a room" data-img="cover-cotto-mozo-punch-600x1200" loading="lazy">
             </a>
@@ -414,7 +426,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="glow 600×1200 glow 600x1200" data-use="floor wall feature" data-look="marble patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="glow 600×1200 glow 600x1200" data-use="floor wall feature" data-look="marble patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/glow-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/glow-600x1200/room-01-1600.webp" srcset="/assets/images/collections/glow-600x1200/room-01-800.webp 800w, /assets/images/collections/glow-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Glow 600×1200 tiles in a room" data-img="cover-glow-600x1200" loading="lazy">
             </a>
@@ -426,7 +438,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="fab, diamond &amp; subway punch 600×1200 fab, diamond &amp; subway punch 600x1200" data-use="floor wall feature" data-look="plain marble patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="fab, diamond &amp; subway punch 600×1200 fab, diamond &amp; subway punch 600x1200" data-use="floor wall feature" data-look="plain marble patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/fab-diamond-subway-punch-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/fab-diamond-subway-punch-600x1200/room-01-1600.webp" srcset="/assets/images/collections/fab-diamond-subway-punch-600x1200/room-01-800.webp 800w, /assets/images/collections/fab-diamond-subway-punch-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Fab, Diamond &amp; Subway Punch 600×1200 tiles in a room" data-img="cover-fab-diamond-subway-punch-600x1200" loading="lazy">
             </a>
@@ -438,7 +450,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="mood board 600×1200 mood board 600x1200" data-use="wall feature" data-look="plain patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="mood board 600×1200 mood board 600x1200" data-use="wall feature" data-look="plain patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/mood-board-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/mood-board-600x1200/design-01-1600.webp" srcset="/assets/images/collections/mood-board-600x1200/design-01-800.webp 800w, /assets/images/collections/mood-board-600x1200/design-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1597" height="800" alt="Mood Board 600×1200 tile design" data-img="cover-mood-board-600x1200" loading="lazy">
             </a>
@@ -450,7 +462,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="sparkle 600×1200 sparkle 600x1200" data-use="floor wall feature" data-look="marble" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="sparkle 600×1200 sparkle 600x1200" data-use="floor wall feature" data-look="marble" data-finish="">
             <a class="catalogue-card__media" href="/collections/sparkle-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/sparkle-600x1200/room-02-1600.webp" srcset="/assets/images/collections/sparkle-600x1200/room-02-800.webp 800w, /assets/images/collections/sparkle-600x1200/room-02-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1598" height="1198" alt="Sparkle 600×1200 tiles in a room" data-img="cover-sparkle-600x1200" loading="lazy">
             </a>
@@ -462,7 +474,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="sparkle decor 600×1200 sparkle decor 600x1200" data-use="wall feature" data-look="patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="sparkle decor 600×1200 sparkle decor 600x1200" data-use="wall feature" data-look="patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/sparkle-decor-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/sparkle-decor-600x1200/room-01-1600.webp" srcset="/assets/images/collections/sparkle-decor-600x1200/room-01-800.webp 800w, /assets/images/collections/sparkle-decor-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1599" height="1193" alt="Sparkle Decor 600×1200 tiles in a room" data-img="cover-sparkle-decor-600x1200" loading="lazy">
             </a>
@@ -474,7 +486,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="double charge 600×1200 double charge 600x1200" data-use="floor" data-look="plain marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="double-charged" data-name="double charge 600×1200 double charge 600x1200" data-use="floor" data-look="plain marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/double-charge-600x1200" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/double-charge-600x1200/room-01-1600.webp" srcset="/assets/images/collections/double-charge-600x1200/room-01-800.webp 800w, /assets/images/collections/double-charge-600x1200/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="2132" alt="Double Charge 600×1200 tiles in a room" data-img="cover-double-charge-600x1200" loading="lazy">
             </a>
@@ -486,7 +498,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="light high gloss 800×1600 light high gloss 800x1600" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="light high gloss 800×1600 light high gloss 800x1600" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/light-high-gloss-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/light-high-gloss-800x1600/room-01-1600.webp" srcset="/assets/images/collections/light-high-gloss-800x1600/room-01-800.webp 800w, /assets/images/collections/light-high-gloss-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1029" alt="Light High Gloss 800×1600 tiles in a room" data-img="cover-light-high-gloss-800x1600" loading="lazy">
             </a>
@@ -498,7 +510,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="dark high gloss 800×1600 dark high gloss 800x1600" data-use="floor wall feature" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="dark high gloss 800×1600 dark high gloss 800x1600" data-use="floor wall feature" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/dark-high-gloss-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/dark-high-gloss-800x1600/room-01-1600.webp" srcset="/assets/images/collections/dark-high-gloss-800x1600/room-01-800.webp 800w, /assets/images/collections/dark-high-gloss-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1029" alt="Dark High Gloss 800×1600 tiles in a room" data-img="cover-dark-high-gloss-800x1600" loading="lazy">
             </a>
@@ -510,7 +522,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="matt 800×1600 matt 800x1600" data-use="floor wall" data-look="plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="matt 800×1600 matt 800x1600" data-use="floor wall" data-look="plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/matt-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/matt-800x1600/room-01-1600.webp" srcset="/assets/images/collections/matt-800x1600/room-01-800.webp 800w, /assets/images/collections/matt-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1595" height="1029" alt="Matt 800×1600 tiles in a room" data-img="cover-matt-800x1600" loading="lazy">
             </a>
@@ -522,7 +534,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="matt carving 800×1600 matt carving 800x1600" data-use="floor wall" data-look="marble plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="matt carving 800×1600 matt carving 800x1600" data-use="floor wall" data-look="marble plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/matt-carving-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/matt-carving-800x1600/room-01-1600.webp" srcset="/assets/images/collections/matt-carving-800x1600/room-01-800.webp 800w, /assets/images/collections/matt-carving-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1029" alt="Matt Carving 800×1600 tiles in a room" data-img="cover-matt-carving-800x1600" loading="lazy">
             </a>
@@ -534,7 +546,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="paper matt 800×1600 paper matt 800x1600" data-use="floor wall" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="paper matt 800×1600 paper matt 800x1600" data-use="floor wall" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/paper-matt-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/paper-matt-800x1600/room-01-1600.webp" srcset="/assets/images/collections/paper-matt-800x1600/room-01-800.webp 800w, /assets/images/collections/paper-matt-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1029" alt="Paper Matt 800×1600 tiles in a room" data-img="cover-paper-matt-800x1600" loading="lazy">
             </a>
@@ -546,7 +558,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="porse with luster 800×1600 porse with luster 800x1600" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="porse with luster 800×1600 porse with luster 800x1600" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/porse-luster-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/porse-luster-800x1600/room-01-1600.webp" srcset="/assets/images/collections/porse-luster-800x1600/room-01-800.webp 800w, /assets/images/collections/porse-luster-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1030" alt="Porse with Luster 800×1600 tiles in a room" data-img="cover-porse-luster-800x1600" loading="lazy">
             </a>
@@ -558,7 +570,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="mozstone 800×1600 mozstone 800x1600" data-use="floor wall" data-look="plain" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="mozstone 800×1600 mozstone 800x1600" data-use="floor wall" data-look="plain" data-finish="">
             <a class="catalogue-card__media" href="/collections/mozstone-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/mozstone-800x1600/room-01-1600.webp" srcset="/assets/images/collections/mozstone-800x1600/room-01-800.webp 800w, /assets/images/collections/mozstone-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1030" alt="Mozstone 800×1600 tiles in a room" data-img="cover-mozstone-800x1600" loading="lazy">
             </a>
@@ -570,7 +582,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="flutone 800×1600 flutone 800x1600" data-use="wall feature" data-look="plain patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="flutone 800×1600 flutone 800x1600" data-use="wall feature" data-look="plain patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/flutone-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/flutone-800x1600/room-01-1600.webp" srcset="/assets/images/collections/flutone-800x1600/room-01-800.webp 800w, /assets/images/collections/flutone-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1240" alt="Flutone 800×1600 tiles in a room" data-img="cover-flutone-800x1600" loading="lazy">
             </a>
@@ -582,7 +594,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="wavion 800×1600 wavion 800x1600" data-use="wall feature" data-look="patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="wavion 800×1600 wavion 800x1600" data-use="wall feature" data-look="patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/wavion-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/wavion-800x1600/room-01-1600.webp" srcset="/assets/images/collections/wavion-800x1600/room-01-800.webp 800w, /assets/images/collections/wavion-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1595" height="1240" alt="Wavion 800×1600 tiles in a room" data-img="cover-wavion-800x1600" loading="lazy">
             </a>
@@ -594,7 +606,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="velvet 800×1600 velvet 800x1600" data-use="floor wall" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="velvet 800×1600 velvet 800x1600" data-use="floor wall" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/velvet-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/velvet-800x1600/room-01-1600.webp" srcset="/assets/images/collections/velvet-800x1600/room-01-800.webp 800w, /assets/images/collections/velvet-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1030" alt="Velvet 800×1600 tiles in a room" data-img="cover-velvet-800x1600" loading="lazy">
             </a>
@@ -606,7 +618,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="gold 800×1600 gold 800x1600" data-use="floor wall feature" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="gold 800×1600 gold 800x1600" data-use="floor wall feature" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/gold-800x1600" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/gold-800x1600/room-01-1600.webp" srcset="/assets/images/collections/gold-800x1600/room-01-800.webp 800w, /assets/images/collections/gold-800x1600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1029" alt="Gold 800×1600 tiles in a room" data-img="cover-gold-800x1600" loading="lazy">
             </a>
@@ -618,7 +630,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="crystallo glossy 1200×1800 crystallo glossy 1200x1800" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="crystallo glossy 1200×1800 crystallo glossy 1200x1800" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/crystallo-glossy-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/crystallo-glossy-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/crystallo-glossy-1200x1800/room-01-800.webp 800w, /assets/images/collections/crystallo-glossy-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1010" alt="Crystallo Glossy 1200×1800 tiles in a room" data-img="cover-crystallo-glossy-1200x1800" loading="lazy">
             </a>
@@ -630,7 +642,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="matte 1200×1800 matte 1200x1800" data-use="floor wall" data-look="plain" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="matte 1200×1800 matte 1200x1800" data-use="floor wall" data-look="plain" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/matte-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/matte-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/matte-1200x1800/room-01-800.webp 800w, /assets/images/collections/matte-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1595" height="1011" alt="Matte 1200×1800 tiles in a room" data-img="cover-matte-1200x1800" loading="lazy">
             </a>
@@ -642,7 +654,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="veinarte carving 1200×1800 veinarte carving 1200x1800" data-use="floor wall feature" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="veinarte carving 1200×1800 veinarte carving 1200x1800" data-use="floor wall feature" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/veinarte-carving-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/veinarte-carving-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/veinarte-carving-1200x1800/room-01-800.webp 800w, /assets/images/collections/veinarte-carving-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1011" alt="Veinarte Carving 1200×1800 tiles in a room" data-img="cover-veinarte-carving-1200x1800" loading="lazy">
             </a>
@@ -654,7 +666,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="silken paper matt 1200×1800 silken paper matt 1200x1800" data-use="floor wall" data-look="marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="silken paper matt 1200×1800 silken paper matt 1200x1800" data-use="floor wall" data-look="marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/silken-paper-matt-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/silken-paper-matt-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/silken-paper-matt-1200x1800/room-01-800.webp 800w, /assets/images/collections/silken-paper-matt-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1595" height="1010" alt="Silken Paper Matt 1200×1800 tiles in a room" data-img="cover-silken-paper-matt-1200x1800" loading="lazy">
             </a>
@@ -666,7 +678,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="inlay decor 1200×1800 inlay decor 1200x1800" data-use="floor feature" data-look="marble patterned" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="inlay decor 1200×1800 inlay decor 1200x1800" data-use="floor feature" data-look="marble patterned" data-finish="">
             <a class="catalogue-card__media" href="/collections/inlay-decor-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/inlay-decor-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/inlay-decor-1200x1800/room-01-800.webp 800w, /assets/images/collections/inlay-decor-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="720" alt="Inlay Decor 1200×1800 tiles in a room" data-img="cover-inlay-decor-1200x1800" loading="lazy">
             </a>
@@ -678,7 +690,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="lush dg matt 1200×1800 lush dg matt 1200x1800" data-use="floor wall" data-look="plain marble" data-finish="matt">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="lush dg matt 1200×1800 lush dg matt 1200x1800" data-use="floor wall" data-look="plain marble" data-finish="matt">
             <a class="catalogue-card__media" href="/collections/lush-dg-matt-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/lush-dg-matt-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/lush-dg-matt-1200x1800/room-01-800.webp 800w, /assets/images/collections/lush-dg-matt-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1011" alt="Lush DG Matt 1200×1800 tiles in a room" data-img="cover-lush-dg-matt-1200x1800" loading="lazy">
             </a>
@@ -690,7 +702,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="naturale marble 1200×1800 naturale marble 1200x1800" data-use="floor wall" data-look="marble" data-finish="">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="naturale marble 1200×1800 naturale marble 1200x1800" data-use="floor wall" data-look="marble" data-finish="">
             <a class="catalogue-card__media" href="/collections/naturale-marble-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/naturale-marble-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/naturale-marble-1200x1800/room-01-800.webp 800w, /assets/images/collections/naturale-marble-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1596" height="1011" alt="Naturale Marble 1200×1800 tiles in a room" data-img="cover-naturale-marble-1200x1800" loading="lazy">
             </a>
@@ -702,7 +714,7 @@
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
           </article>
-          <article class="catalogue-card" data-collection-card data-name="earth 15 mm 1200×1800 earth 15 mm 1200x1800" data-use="floor wall" data-look="marble" data-finish="glossy">
+          <article class="catalogue-card" data-collection-card data-category="vitrified" data-name="earth 15 mm 1200×1800 earth 15 mm 1200x1800" data-use="floor wall" data-look="marble" data-finish="glossy">
             <a class="catalogue-card__media" href="/collections/earth-15mm-1200x1800" tabindex="-1" aria-hidden="true">
               <img src="/assets/images/collections/earth-15mm-1200x1800/room-01-1600.webp" srcset="/assets/images/collections/earth-15mm-1200x1800/room-01-800.webp 800w, /assets/images/collections/earth-15mm-1200x1800/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1595" height="1011" alt="Earth 15 mm 1200×1800 tiles in a room" data-img="cover-earth-15mm-1200x1800" loading="lazy">
             </a>
@@ -710,6 +722,486 @@
               <div>
                 <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
                 <h2><a href="/collections/earth-15mm-1200x1800">Earth 15 mm 1200×1800</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="espania 300×600 espania 300x600 ceramic wall" data-use="wall feature" data-look="patterned wood" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/espania-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/espania-300x600/room-01-1600.webp" srcset="/assets/images/collections/espania-300x600/room-01-800.webp 800w, /assets/images/collections/espania-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1332" height="1449" alt="Espania 300×600 tiles in a room" data-img="cover-espania-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Wood</span><span>Matt</span></p>
+                <h2><a href="/collections/espania-300x600">Espania 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-fusion glossy 300×600 i-fusion glossy 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/i-fusion-glossy-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-fusion-glossy-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-fusion-glossy-300x600/room-01-800.webp 800w, /assets/images/collections/i-fusion-glossy-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1408" height="1256" alt="I-Fusion Glossy 300×600 tiles in a room" data-img="cover-i-fusion-glossy-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/i-fusion-glossy-300x600">I-Fusion Glossy 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-fusion matt 300×600 i-fusion matt 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-fusion-matt-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-fusion-matt-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-fusion-matt-300x600/room-01-800.webp 800w, /assets/images/collections/i-fusion-matt-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1408" height="1256" alt="I-Fusion Matt 300×600 tiles in a room" data-img="cover-i-fusion-matt-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/i-fusion-matt-300x600">I-Fusion Matt 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-arch 300×600 i-arch 300x600 ceramic wall" data-use="wall feature" data-look="plain" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-arch-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-arch-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-arch-300x600/room-01-800.webp 800w, /assets/images/collections/i-arch-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1028" alt="I-Arch 300×600 tiles in a room" data-img="cover-i-arch-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Matt</span></p>
+                <h2><a href="/collections/i-arch-300x600">I-Arch 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-catch 2 glossy 300×600 i-catch 2 glossy 300x600 ceramic wall" data-use="wall" data-look="plain" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/i-catch-2-glossy-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-catch-2-glossy-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-catch-2-glossy-300x600/room-01-800.webp 800w, /assets/images/collections/i-catch-2-glossy-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1414" height="927" alt="I-Catch 2 Glossy 300×600 tiles in a room" data-img="cover-i-catch-2-glossy-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Glossy</span></p>
+                <h2><a href="/collections/i-catch-2-glossy-300x600">I-Catch 2 Glossy 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-catch 2 matt 300×600 i-catch 2 matt 300x600 ceramic wall" data-use="wall" data-look="plain" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-catch-2-matt-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-catch-2-matt-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-catch-2-matt-300x600/room-01-800.webp 800w, /assets/images/collections/i-catch-2-matt-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1414" height="927" alt="I-Catch 2 Matt 300×600 tiles in a room" data-img="cover-i-catch-2-matt-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Matt</span></p>
+                <h2><a href="/collections/i-catch-2-matt-300x600">I-Catch 2 Matt 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-fusion 2 glossy 300×600 i-fusion 2 glossy 300x600 ceramic wall" data-use="wall feature" data-look="patterned marble" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/i-fusion-2-glossy-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-fusion-2-glossy-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-fusion-2-glossy-300x600/room-01-800.webp 800w, /assets/images/collections/i-fusion-2-glossy-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1434" alt="I-Fusion 2 Glossy 300×600 tiles in a room" data-img="cover-i-fusion-2-glossy-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Marble look</span><span>Glossy</span></p>
+                <h2><a href="/collections/i-fusion-2-glossy-300x600">I-Fusion 2 Glossy 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-fusion 2 matt 300×600 i-fusion 2 matt 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-fusion-2-matt-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-fusion-2-matt-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-fusion-2-matt-300x600/room-01-800.webp 800w, /assets/images/collections/i-fusion-2-matt-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1434" alt="I-Fusion 2 Matt 300×600 tiles in a room" data-img="cover-i-fusion-2-matt-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/i-fusion-2-matt-300x600">I-Fusion 2 Matt 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-punch 300×600 i-punch 300x600 ceramic wall" data-use="wall feature" data-look="patterned plain" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-punch-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-punch-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-punch-300x600/room-01-800.webp 800w, /assets/images/collections/i-punch-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1446" height="1719" alt="I-Punch 300×600 tiles in a room" data-img="cover-i-punch-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Plain and stone</span><span>Matt</span></p>
+                <h2><a href="/collections/i-punch-300x600">I-Punch 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-rico 300×600 i-rico 300x600 ceramic wall" data-use="wall" data-look="plain" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-rico-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-rico-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-rico-300x600/room-01-800.webp 800w, /assets/images/collections/i-rico-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1600" alt="I-Rico 300×600 tile design" data-img="cover-i-rico-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Matt</span></p>
+                <h2><a href="/collections/i-rico-300x600">I-Rico 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-marble 300×600 i-marble 300x600 ceramic wall" data-use="wall" data-look="marble" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/i-marble-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-marble-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-marble-300x600/room-01-800.webp 800w, /assets/images/collections/i-marble-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="1687" alt="I-Marble 300×600 tiles in a room" data-img="cover-i-marble-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
+                <h2><a href="/collections/i-marble-300x600">I-Marble 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-touch 300×600 i-touch 300x600 ceramic wall" data-use="wall" data-look="plain patterned" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-touch-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-touch-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-touch-300x600/room-01-800.webp 800w, /assets/images/collections/i-touch-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1428" height="1335" alt="I-Touch 300×600 tiles in a room" data-img="cover-i-touch-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone · Patterned</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-touch-300x600">I-Touch 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-wood 300×600 i-wood 300x600 ceramic wall" data-use="wall feature" data-look="wood" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-wood-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-wood-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-wood-300x600/room-01-800.webp 800w, /assets/images/collections/i-wood-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1550" alt="I-Wood 300×600 tiles in a room" data-img="cover-i-wood-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Wood</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-wood-300x600">I-Wood 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-catch 300×600 i-catch 300x600 ceramic wall" data-use="wall" data-look="plain" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-catch-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-catch-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-catch-300x600/room-01-800.webp 800w, /assets/images/collections/i-catch-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="1412" alt="I-Catch 300×600 tiles in a room" data-img="cover-i-catch-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-catch-300x600">I-Catch 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="dimora rustic 300×600 dimora rustic 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/dimora-rustic-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/dimora-rustic-300x600/room-01-1600.webp" srcset="/assets/images/collections/dimora-rustic-300x600/room-01-800.webp 800w, /assets/images/collections/dimora-rustic-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1562" alt="Dimora Rustic 300×600 tiles in a room" data-img="cover-dimora-rustic-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/dimora-rustic-300x600">Dimora Rustic 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-granulic 300×600 i-granulic 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/i-granulic-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-granulic-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-granulic-300x600/room-01-800.webp 800w, /assets/images/collections/i-granulic-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="1968" alt="I-Granulic 300×600 tiles in a room" data-img="cover-i-granulic-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/i-granulic-300x600">I-Granulic 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="granula effect 300×600 granula effect 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/granula-effect-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/granula-effect-300x600/design-01-1600.webp" srcset="/assets/images/collections/granula-effect-300x600/design-01-800.webp 800w, /assets/images/collections/granula-effect-300x600/design-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1583" height="772" alt="Granula Effect 300×600 tile design" data-img="cover-granula-effect-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/granula-effect-300x600">Granula Effect 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-mesmerize 300×600 i-mesmerize 300x600 ceramic wall" data-use="wall feature" data-look="patterned marble" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-mesmerize-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-mesmerize-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-mesmerize-300x600/room-01-800.webp 800w, /assets/images/collections/i-mesmerize-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="1873" alt="I-Mesmerize 300×600 tiles in a room" data-img="cover-i-mesmerize-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Marble look</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-mesmerize-300x600">I-Mesmerize 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-lithic 300×600 i-lithic 300x600 ceramic wall" data-use="wall feature" data-look="patterned marble" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-lithic-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-lithic-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-lithic-300x600/room-01-800.webp 800w, /assets/images/collections/i-lithic-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="2254" alt="I-Lithic 300×600 tiles in a room" data-img="cover-i-lithic-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Marble look</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-lithic-300x600">I-Lithic 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-spectra 300×600 i-spectra 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-spectra-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-spectra-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-spectra-300x600/room-01-800.webp 800w, /assets/images/collections/i-spectra-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="2254" alt="I-Spectra 300×600 tiles in a room" data-img="cover-i-spectra-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-spectra-300x600">I-Spectra 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="lucente glossy 300×600 lucente glossy 300x600 ceramic wall" data-use="wall feature" data-look="marble patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/lucente-glossy-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/lucente-glossy-300x600/room-01-1600.webp" srcset="/assets/images/collections/lucente-glossy-300x600/room-01-800.webp 800w, /assets/images/collections/lucente-glossy-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1562" alt="Lucente Glossy 300×600 tiles in a room" data-img="cover-lucente-glossy-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Marble look · Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/lucente-glossy-300x600">Lucente Glossy 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="re-active effect 300×600 re-active effect 300x600 ceramic wall" data-use="wall feature" data-look="patterned marble" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/re-active-effect-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/re-active-effect-300x600/design-01-1600.webp" srcset="/assets/images/collections/re-active-effect-300x600/design-01-800.webp 800w, /assets/images/collections/re-active-effect-300x600/design-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1583" height="772" alt="Re-Active Effect 300×600 tile design" data-img="cover-re-active-effect-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned · Marble look</span><span>Glossy</span></p>
+                <h2><a href="/collections/re-active-effect-300x600">Re-Active Effect 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-pearl statuario 300×600 i-pearl statuario 300x600 ceramic wall" data-use="wall" data-look="marble" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/i-pearl-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-pearl-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-pearl-300x600/room-01-800.webp 800w, /assets/images/collections/i-pearl-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1588" height="1361" alt="I-Pearl Statuario 300×600 tiles in a room" data-img="cover-i-pearl-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
+                <h2><a href="/collections/i-pearl-300x600">I-Pearl Statuario 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="statuario 300×600 statuario 300x600 ceramic wall" data-use="wall" data-look="marble" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/statuario-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/statuario-300x600/room-01-1600.webp" srcset="/assets/images/collections/statuario-300x600/room-01-800.webp 800w, /assets/images/collections/statuario-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="765" height="1495" alt="Statuario 300×600 tiles in a room" data-img="cover-statuario-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Marble look</span><span>Glossy</span></p>
+                <h2><a href="/collections/statuario-300x600">Statuario 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway abstract 300×600 subway abstract 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/subway-abstract-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-abstract-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-abstract-300x600/room-01-800.webp 800w, /assets/images/collections/subway-abstract-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Abstract 300×600 tiles in a room" data-img="cover-subway-abstract-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/subway-abstract-300x600">Subway Abstract 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway caja 300×600 subway caja 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/subway-caja-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-caja-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-caja-300x600/room-01-800.webp 800w, /assets/images/collections/subway-caja-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Caja 300×600 tiles in a room" data-img="cover-subway-caja-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/subway-caja-300x600">Subway Caja 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway crescent 300×600 subway crescent 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/subway-crescent-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-crescent-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-crescent-300x600/room-01-800.webp 800w, /assets/images/collections/subway-crescent-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Crescent 300×600 tiles in a room" data-img="cover-subway-crescent-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/subway-crescent-300x600">Subway Crescent 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway marine 300×600 subway marine 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/subway-marine-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-marine-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-marine-300x600/room-01-800.webp 800w, /assets/images/collections/subway-marine-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Marine 300×600 tiles in a room" data-img="cover-subway-marine-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/subway-marine-300x600">Subway Marine 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway muralstone 300×600 subway muralstone 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/subway-muralstone-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-muralstone-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-muralstone-300x600/room-01-800.webp 800w, /assets/images/collections/subway-muralstone-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Muralstone 300×600 tiles in a room" data-img="cover-subway-muralstone-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/subway-muralstone-300x600">Subway Muralstone 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway prism 300×600 subway prism 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="matt">
+            <a class="catalogue-card__media" href="/collections/subway-prism-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-prism-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-prism-300x600/room-01-800.webp 800w, /assets/images/collections/subway-prism-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Prism 300×600 tiles in a room" data-img="cover-subway-prism-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Matt</span></p>
+                <h2><a href="/collections/subway-prism-300x600">Subway Prism 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway square 300×600 subway square 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/subway-square-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-square-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-square-300x600/room-01-800.webp 800w, /assets/images/collections/subway-square-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Square 300×600 tiles in a room" data-img="cover-subway-square-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/subway-square-300x600">Subway Square 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="subway framebox 300×600 subway framebox 300x600 ceramic wall" data-use="wall feature" data-look="patterned" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/subway-framebox-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/subway-framebox-300x600/room-01-1600.webp" srcset="/assets/images/collections/subway-framebox-300x600/room-01-800.webp 800w, /assets/images/collections/subway-framebox-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1131" alt="Subway Framebox 300×600 tiles in a room" data-img="cover-subway-framebox-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Patterned</span><span>Glossy</span></p>
+                <h2><a href="/collections/subway-framebox-300x600">Subway Framebox 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="ceramic-wall" data-name="i-core subway 300×600 i-core subway 300x600 ceramic wall" data-use="wall feature" data-look="plain" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/i-core-300x600" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/i-core-300x600/room-01-1600.webp" srcset="/assets/images/collections/i-core-300x600/room-01-800.webp 800w, /assets/images/collections/i-core-300x600/room-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1600" height="1080" alt="I-Core Subway 300×600 tiles in a room" data-img="cover-i-core-300x600" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Plain and stone</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/i-core-300x600">I-Core Subway 300×600</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-enquiry-only data-category="full-body" data-name="full body tiles 600x600">
+            <a class="catalogue-card__media" href="https://wa.me/919167343708?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20Full%20Body%20Tiles." target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/categories/full-body.webp" width="696" height="900" alt="Full Body Tiles" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>600×600 mm</span><span>Enquire on WhatsApp</span></p>
+                <h2><a href="https://wa.me/919167343708?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20Full%20Body%20Tiles." target="_blank" rel="noopener">Full Body Tiles</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-enquiry-only data-category="floor" data-name="floor tiles 600x600">
+            <a class="catalogue-card__media" href="https://wa.me/919167343708?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20Floor%20Tiles." target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/categories/floor.webp" width="696" height="900" alt="Floor Tiles" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>600×600 mm</span><span>Enquire on WhatsApp</span></p>
+                <h2><a href="https://wa.me/919167343708?text=Hello%20Gangavati%20Tiles%2C%20I%20would%20like%20to%20enquire%20about%20Floor%20Tiles." target="_blank" rel="noopener">Floor Tiles</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="kitchen-sink" data-name="single bowl sink kitchen sink suncore" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/sink-single-bowl" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/sink-single-bowl/design-01-1600.webp" srcset="/assets/images/collections/sink-single-bowl/design-01-800.webp 800w, /assets/images/collections/sink-single-bowl/design-01-1600.webp 1200w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1200" height="900" alt="Single Bowl Sink" data-img="cover-sink-single-bowl" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Stainless steel</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/sink-single-bowl">Single Bowl Sink</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="kitchen-sink" data-name="double bowl sink kitchen sink suncore" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/sink-double-bowl" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/sink-double-bowl/design-01-1600.webp" srcset="/assets/images/collections/sink-double-bowl/design-01-800.webp 800w, /assets/images/collections/sink-double-bowl/design-01-1600.webp 1200w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1200" height="900" alt="Double Bowl Sink" data-img="cover-sink-double-bowl" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Stainless steel</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/sink-double-bowl">Double Bowl Sink</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="kitchen-sink" data-name="vegetable bowl sink kitchen sink suncore" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/sink-vegetable-bowl" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/sink-vegetable-bowl/design-01-1600.webp" srcset="/assets/images/collections/sink-vegetable-bowl/design-01-800.webp 800w, /assets/images/collections/sink-vegetable-bowl/design-01-1600.webp 1200w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1200" height="900" alt="Vegetable Bowl Sink" data-img="cover-sink-vegetable-bowl" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Stainless steel</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/sink-vegetable-bowl">Vegetable Bowl Sink</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="kitchen-sink" data-name="sink with drain board kitchen sink suncore" data-finish="glossy matt">
+            <a class="catalogue-card__media" href="/collections/sink-drain-board" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/sink-drain-board/design-01-1600.webp" srcset="/assets/images/collections/sink-drain-board/design-01-800.webp 800w, /assets/images/collections/sink-drain-board/design-01-1600.webp 1200w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1200" height="900" alt="Sink with Drain Board" data-img="cover-sink-drain-board" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Stainless steel</span><span>Glossy &amp; Matt</span></p>
+                <h2><a href="/collections/sink-drain-board">Sink with Drain Board</a></h2>
+              </div>
+              <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            </div>
+          </article>
+          <article class="catalogue-card" data-collection-card data-category="kitchen-sink" data-name="steel wash basin kitchen sink suncore" data-finish="glossy">
+            <a class="catalogue-card__media" href="/collections/sink-wash-basin" tabindex="-1" aria-hidden="true">
+              <img src="/assets/images/collections/sink-wash-basin/design-01-1600.webp" srcset="/assets/images/collections/sink-wash-basin/design-01-800.webp 800w, /assets/images/collections/sink-wash-basin/design-01-1600.webp 1200w" sizes="(min-width: 1100px) 33vw, (min-width: 640px) 50vw, 100vw" width="1200" height="900" alt="Steel Wash Basin" data-img="cover-sink-wash-basin" loading="lazy">
+            </a>
+            <div class="catalogue-card__body">
+              <div>
+                <p class="meta-row"><span>Stainless steel</span><span>Glossy</span></p>
+                <h2><a href="/collections/sink-wash-basin">Steel Wash Basin</a></h2>
               </div>
               <span class="catalogue-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </div>
@@ -763,7 +1255,7 @@
             <li><a href="/collections/glame">Glame</a></li>
             <li><a href="/collections/endless-1">Endless Vol. 1</a></li>
             <li><a href="/collections/carving-matt">Carving Matt</a></li>
-            <li><a href="/collections">View all 49</a></li>
+            <li><a href="/collections">View all 87</a></li>
           </ul>
         </nav>
       </div>

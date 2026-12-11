@@ -111,6 +111,10 @@ The room scenes are renders from the manufacturer's catalogues. They are not pho
 
 `scripts/build_catalogue.py` and `scripts/apply_catalogue.py` are the older pipeline. They need poppler, and `apply_catalogue.py` rewrites `config.js`, so re-enter the social links after running it.
 
+The 300×600 ceramic wall catalogues in `assets/tiles_collections/300x600/` are compressed copies too. Each collection has a `category` in `assets/catalogue.json` and a matching `data-category` on its card, which drives the Category filter and the home page's "Shop by category" section.
+
+The Suncore sink pages (`sink-*`) share one compressed PDF in `assets/tiles_collections/sinks/`; their size tables are written into `collection.html`.
+
 ## Social links
 
 The footer shows Instagram and Facebook icons. Put the profile addresses in `social` in `assets/js/config.js`. An icon with no address does nothing when clicked.

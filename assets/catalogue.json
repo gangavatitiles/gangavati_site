@@ -27,7 +27,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "book-match",
@@ -57,7 +58,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "carving-matt",
@@ -88,7 +90,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "dc-4x2",
@@ -119,7 +122,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "double-charged"
   },
   {
     "id": "decor",
@@ -149,7 +153,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "endless-1",
@@ -180,7 +185,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "endless-2",
@@ -211,7 +217,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "glame",
@@ -242,7 +249,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "light-dark",
@@ -272,7 +280,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "marble",
@@ -304,7 +313,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "matt",
@@ -335,7 +345,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "paper-matt",
@@ -366,7 +377,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "rico",
@@ -396,7 +408,8 @@
     ],
     "sample_product": "",
     "finish_label": "",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "endless-gold-carving-600x1200",
@@ -419,7 +432,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "carving-600x1200",
@@ -442,7 +456,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "pastel-carving-600x1200",
@@ -465,7 +480,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "decor-3d-carving-600x1200",
@@ -488,7 +504,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "wood-art-carving-600x1200",
@@ -511,7 +528,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "wood-carving-600x1200",
@@ -534,7 +552,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "chiron-forge-punch-600x1200",
@@ -557,7 +576,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Punch with carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "diamond-sense-punch-600x1200",
@@ -578,7 +598,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "monostone-fort-punch-600x1200",
@@ -599,7 +620,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "prestige-gemstone-punch-600x1200",
@@ -620,7 +642,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "cotto-mozo-punch-600x1200",
@@ -641,7 +664,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "glow-600x1200",
@@ -662,7 +686,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "fab-diamond-subway-punch-600x1200",
@@ -683,7 +708,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "mood-board-600x1200",
@@ -704,7 +730,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "POS punch",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "sparkle-600x1200",
@@ -725,7 +752,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Sparkle",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "sparkle-decor-600x1200",
@@ -746,7 +774,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Sparkle",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "double-charge-600x1200",
@@ -769,7 +798,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "High glossy",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "double-charged"
   },
   {
     "id": "light-high-gloss-800x1600",
@@ -792,7 +822,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "High gloss",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "dark-high-gloss-800x1600",
@@ -815,7 +846,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "High gloss",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "matt-800x1600",
@@ -838,7 +870,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Matt",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "matt-carving-800x1600",
@@ -861,7 +894,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Matt carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "paper-matt-800x1600",
@@ -884,7 +918,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Paper matt",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "porse-luster-800x1600",
@@ -907,7 +942,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Porse with luster",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "mozstone-800x1600",
@@ -928,7 +964,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Punch with glue",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "flutone-800x1600",
@@ -949,7 +986,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Punch with glue",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "wavion-800x1600",
@@ -970,7 +1008,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Punch with glue",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "velvet-800x1600",
@@ -993,7 +1032,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Velvet",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "gold-800x1600",
@@ -1016,7 +1056,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Glossy",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "crystallo-glossy-1200x1800",
@@ -1039,7 +1080,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Glossy",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "matte-1200x1800",
@@ -1062,7 +1104,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Matt",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "veinarte-carving-1200x1800",
@@ -1085,7 +1128,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Carving",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "silken-paper-matt-1200x1800",
@@ -1108,7 +1152,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Paper matt",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "inlay-decor-1200x1800",
@@ -1129,7 +1174,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Decor",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "lush-dg-matt-1200x1800",
@@ -1152,7 +1198,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "DG matt",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "naturale-marble-1200x1800",
@@ -1173,7 +1220,8 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Marble surface",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
   },
   {
     "id": "earth-15mm-1200x1800",
@@ -1196,6 +1244,915 @@
     "preview_pages": [],
     "sample_product": "",
     "finish_label": "Glossy",
-    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom."
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "vitrified"
+  },
+  {
+    "id": "espania-300x600",
+    "name": "Espania 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/espania-300x600.pdf",
+    "file": "espania-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1332,
+    "cover_h": 1449,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-fusion-glossy-300x600",
+    "name": "I-Fusion Glossy 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-fusion-glossy-300x600.pdf",
+    "file": "i-fusion-glossy-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1408,
+    "cover_h": 1256,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-fusion-matt-300x600",
+    "name": "I-Fusion Matt 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-fusion-matt-300x600.pdf",
+    "file": "i-fusion-matt-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1408,
+    "cover_h": 1256,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-arch-300x600",
+    "name": "I-Arch 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-arch-300x600.pdf",
+    "file": "i-arch-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1028,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-catch-2-glossy-300x600",
+    "name": "I-Catch 2 Glossy 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-catch-2-glossy-300x600.pdf",
+    "file": "i-catch-2-glossy-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1414,
+    "cover_h": 927,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-catch-2-matt-300x600",
+    "name": "I-Catch 2 Matt 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-catch-2-matt-300x600.pdf",
+    "file": "i-catch-2-matt-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1414,
+    "cover_h": 927,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-fusion-2-glossy-300x600",
+    "name": "I-Fusion 2 Glossy 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-fusion-2-glossy-300x600.pdf",
+    "file": "i-fusion-2-glossy-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1434,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-fusion-2-matt-300x600",
+    "name": "I-Fusion 2 Matt 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-fusion-2-matt-300x600.pdf",
+    "file": "i-fusion-2-matt-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1434,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-punch-300x600",
+    "name": "I-Punch 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-punch-300x600.pdf",
+    "file": "i-punch-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1446,
+    "cover_h": 1719,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-rico-300x600",
+    "name": "I-Rico 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-rico-300x600.pdf",
+    "file": "i-rico-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1600,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-marble-300x600",
+    "name": "I-Marble 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-marble-300x600.pdf",
+    "file": "i-marble-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 1687,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-touch-300x600",
+    "name": "I-Touch 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-touch-300x600.pdf",
+    "file": "i-touch-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1428,
+    "cover_h": 1335,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-wood-300x600",
+    "name": "I-Wood 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-wood-300x600.pdf",
+    "file": "i-wood-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1550,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-catch-300x600",
+    "name": "I-Catch 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-catch-300x600.pdf",
+    "file": "i-catch-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 1412,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "dimora-rustic-300x600",
+    "name": "Dimora Rustic 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/dimora-rustic-300x600.pdf",
+    "file": "dimora-rustic-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1562,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-granulic-300x600",
+    "name": "I-Granulic 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-granulic-300x600.pdf",
+    "file": "i-granulic-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 1968,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "granula-effect-300x600",
+    "name": "Granula Effect 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/granula-effect-300x600.pdf",
+    "file": "granula-effect-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1583,
+    "cover_h": 772,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-mesmerize-300x600",
+    "name": "I-Mesmerize 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-mesmerize-300x600.pdf",
+    "file": "i-mesmerize-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 1873,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-lithic-300x600",
+    "name": "I-Lithic 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-lithic-300x600.pdf",
+    "file": "i-lithic-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 2254,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-spectra-300x600",
+    "name": "I-Spectra 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-spectra-300x600.pdf",
+    "file": "i-spectra-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 2254,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "lucente-glossy-300x600",
+    "name": "Lucente Glossy 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/lucente-glossy-300x600.pdf",
+    "file": "lucente-glossy-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1562,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "re-active-effect-300x600",
+    "name": "Re-Active Effect 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/re-active-effect-300x600.pdf",
+    "file": "re-active-effect-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1583,
+    "cover_h": 772,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-pearl-300x600",
+    "name": "I-Pearl Statuario 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-pearl-300x600.pdf",
+    "file": "i-pearl-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1588,
+    "cover_h": 1361,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "statuario-300x600",
+    "name": "Statuario 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/statuario-300x600.pdf",
+    "file": "statuario-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 765,
+    "cover_h": 1495,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-abstract-300x600",
+    "name": "Subway Abstract 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-abstract-300x600.pdf",
+    "file": "subway-abstract-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-caja-300x600",
+    "name": "Subway Caja 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-caja-300x600.pdf",
+    "file": "subway-caja-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-crescent-300x600",
+    "name": "Subway Crescent 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-crescent-300x600.pdf",
+    "file": "subway-crescent-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-marine-300x600",
+    "name": "Subway Marine 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-marine-300x600.pdf",
+    "file": "subway-marine-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-muralstone-300x600",
+    "name": "Subway Muralstone 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-muralstone-300x600.pdf",
+    "file": "subway-muralstone-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-prism-300x600",
+    "name": "Subway Prism 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-prism-300x600.pdf",
+    "file": "subway-prism-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-square-300x600",
+    "name": "Subway Square 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-square-300x600.pdf",
+    "file": "subway-square-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "subway-framebox-300x600",
+    "name": "Subway Framebox 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/subway-framebox-300x600.pdf",
+    "file": "subway-framebox-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1131,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "i-core-300x600",
+    "name": "I-Core Subway 300\u00d7600",
+    "pdf": "/assets/tiles_collections/300x600/i-core-300x600.pdf",
+    "file": "i-core-300x600.pdf",
+    "size": "300\u00d7600 mm",
+    "spaces": [
+      "living",
+      "bathroom",
+      "kitchen",
+      "commercial"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1600,
+    "cover_h": 1080,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Tile patterns and shade codes are in the PDF. Confirm availability at the showroom.",
+    "category": "ceramic-wall"
+  },
+  {
+    "id": "sink-single-bowl",
+    "name": "Single Bowl Sink",
+    "pdf": "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+    "file": "suncore-sinks.pdf",
+    "size": "Several sizes",
+    "spaces": [
+      "kitchen"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1200,
+    "cover_h": 900,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Stainless steel. Sizes are listed here; confirm price and availability at the showroom.",
+    "category": "kitchen-sink"
+  },
+  {
+    "id": "sink-double-bowl",
+    "name": "Double Bowl Sink",
+    "pdf": "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+    "file": "suncore-sinks.pdf",
+    "size": "Several sizes",
+    "spaces": [
+      "kitchen"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1200,
+    "cover_h": 900,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Stainless steel. Sizes are listed here; confirm price and availability at the showroom.",
+    "category": "kitchen-sink"
+  },
+  {
+    "id": "sink-vegetable-bowl",
+    "name": "Vegetable Bowl Sink",
+    "pdf": "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+    "file": "suncore-sinks.pdf",
+    "size": "Several sizes",
+    "spaces": [
+      "kitchen"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1200,
+    "cover_h": 900,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Stainless steel. Sizes are listed here; confirm price and availability at the showroom.",
+    "category": "kitchen-sink"
+  },
+  {
+    "id": "sink-drain-board",
+    "name": "Sink with Drain Board",
+    "pdf": "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+    "file": "suncore-sinks.pdf",
+    "size": "Several sizes",
+    "spaces": [
+      "kitchen"
+    ],
+    "finishes": [
+      "polished",
+      "matte"
+    ],
+    "colours": [],
+    "cover_w": 1200,
+    "cover_h": 900,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy & Matt",
+    "description": "Stainless steel. Sizes are listed here; confirm price and availability at the showroom.",
+    "category": "kitchen-sink"
+  },
+  {
+    "id": "sink-wash-basin",
+    "name": "Steel Wash Basin",
+    "pdf": "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+    "file": "suncore-sinks.pdf",
+    "size": "Several sizes",
+    "spaces": [
+      "kitchen"
+    ],
+    "finishes": [
+      "polished"
+    ],
+    "colours": [],
+    "cover_w": 1200,
+    "cover_h": 900,
+    "preview_pages": [],
+    "sample_product": "",
+    "finish_label": "Glossy",
+    "description": "Stainless steel. Sizes are listed here; confirm price and availability at the showroom.",
+    "category": "kitchen-sink"
   }
 ]

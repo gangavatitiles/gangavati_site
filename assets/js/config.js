@@ -462,6 +462,348 @@ window.GT = {
       uses: ["floor", "wall"],
       looks: ["marble"],
       finish: "glossy"
+    },
+    {
+      id: "espania-300x600",
+      name: "Espania 300×600",
+      pdf: "/assets/tiles_collections/300x600/espania-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "wood"],
+      finish: "matt"
+    },
+    {
+      id: "i-fusion-glossy-300x600",
+      name: "I-Fusion Glossy 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-fusion-glossy-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "i-fusion-matt-300x600",
+      name: "I-Fusion Matt 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-fusion-matt-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "i-arch-300x600",
+      name: "I-Arch 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-arch-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["plain"],
+      finish: "matt"
+    },
+    {
+      id: "i-catch-2-glossy-300x600",
+      name: "I-Catch 2 Glossy 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-catch-2-glossy-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["plain"],
+      finish: "glossy"
+    },
+    {
+      id: "i-catch-2-matt-300x600",
+      name: "I-Catch 2 Matt 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-catch-2-matt-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["plain"],
+      finish: "matt"
+    },
+    {
+      id: "i-fusion-2-glossy-300x600",
+      name: "I-Fusion 2 Glossy 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-fusion-2-glossy-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "marble"],
+      finish: "glossy"
+    },
+    {
+      id: "i-fusion-2-matt-300x600",
+      name: "I-Fusion 2 Matt 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-fusion-2-matt-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "i-punch-300x600",
+      name: "I-Punch 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-punch-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "plain"],
+      finish: "matt"
+    },
+    {
+      id: "i-rico-300x600",
+      name: "I-Rico 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-rico-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["plain"],
+      finish: "matt"
+    },
+    {
+      id: "i-marble-300x600",
+      name: "I-Marble 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-marble-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["marble"],
+      finish: "glossy"
+    },
+    {
+      id: "i-touch-300x600",
+      name: "I-Touch 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-touch-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["plain", "patterned"],
+      finish: ""
+    },
+    {
+      id: "i-wood-300x600",
+      name: "I-Wood 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-wood-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["wood"],
+      finish: ""
+    },
+    {
+      id: "i-catch-300x600",
+      name: "I-Catch 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-catch-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["plain"],
+      finish: ""
+    },
+    {
+      id: "dimora-rustic-300x600",
+      name: "Dimora Rustic 300×600",
+      pdf: "/assets/tiles_collections/300x600/dimora-rustic-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "i-granulic-300x600",
+      name: "I-Granulic 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-granulic-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "granula-effect-300x600",
+      name: "Granula Effect 300×600",
+      pdf: "/assets/tiles_collections/300x600/granula-effect-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "i-mesmerize-300x600",
+      name: "I-Mesmerize 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-mesmerize-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "marble"],
+      finish: ""
+    },
+    {
+      id: "i-lithic-300x600",
+      name: "I-Lithic 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-lithic-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "marble"],
+      finish: ""
+    },
+    {
+      id: "i-spectra-300x600",
+      name: "I-Spectra 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-spectra-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: ""
+    },
+    {
+      id: "lucente-glossy-300x600",
+      name: "Lucente Glossy 300×600",
+      pdf: "/assets/tiles_collections/300x600/lucente-glossy-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["marble", "patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "re-active-effect-300x600",
+      name: "Re-Active Effect 300×600",
+      pdf: "/assets/tiles_collections/300x600/re-active-effect-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned", "marble"],
+      finish: "glossy"
+    },
+    {
+      id: "i-pearl-300x600",
+      name: "I-Pearl Statuario 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-pearl-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["marble"],
+      finish: "glossy"
+    },
+    {
+      id: "statuario-300x600",
+      name: "Statuario 300×600",
+      pdf: "/assets/tiles_collections/300x600/statuario-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall"],
+      looks: ["marble"],
+      finish: "glossy"
+    },
+    {
+      id: "subway-abstract-300x600",
+      name: "Subway Abstract 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-abstract-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "subway-caja-300x600",
+      name: "Subway Caja 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-caja-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "subway-crescent-300x600",
+      name: "Subway Crescent 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-crescent-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "subway-marine-300x600",
+      name: "Subway Marine 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-marine-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "subway-muralstone-300x600",
+      name: "Subway Muralstone 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-muralstone-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "subway-prism-300x600",
+      name: "Subway Prism 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-prism-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "matt"
+    },
+    {
+      id: "subway-square-300x600",
+      name: "Subway Square 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-square-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "subway-framebox-300x600",
+      name: "Subway Framebox 300×600",
+      pdf: "/assets/tiles_collections/300x600/subway-framebox-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["patterned"],
+      finish: "glossy"
+    },
+    {
+      id: "i-core-300x600",
+      name: "I-Core Subway 300×600",
+      pdf: "/assets/tiles_collections/300x600/i-core-300x600.pdf",
+      size: "300×600 mm",
+      uses: ["wall", "feature"],
+      looks: ["plain"],
+      finish: ""
+    },
+    {
+      id: "sink-single-bowl",
+      name: "Single Bowl Sink",
+      pdf: "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+      size: "Several sizes",
+      uses: [],
+      looks: [],
+      finish: ""
+    },
+    {
+      id: "sink-double-bowl",
+      name: "Double Bowl Sink",
+      pdf: "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+      size: "Several sizes",
+      uses: [],
+      looks: [],
+      finish: ""
+    },
+    {
+      id: "sink-vegetable-bowl",
+      name: "Vegetable Bowl Sink",
+      pdf: "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+      size: "Several sizes",
+      uses: [],
+      looks: [],
+      finish: ""
+    },
+    {
+      id: "sink-drain-board",
+      name: "Sink with Drain Board",
+      pdf: "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+      size: "Several sizes",
+      uses: [],
+      looks: [],
+      finish: ""
+    },
+    {
+      id: "sink-wash-basin",
+      name: "Steel Wash Basin",
+      pdf: "/assets/tiles_collections/sinks/suncore-sinks.pdf",
+      size: "Several sizes",
+      uses: [],
+      looks: [],
+      finish: "glossy"
     }
   ]
 };
